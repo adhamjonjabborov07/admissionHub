@@ -1,0 +1,195 @@
+{
+  "slug": "kyoto-university",
+  "nameUz": "Kioto Universiteti (Kyoto University)",
+  "nameRu": "Киотский университет (Kyoto University)",
+  "nameEn": "Kyoto University",
+  "country": "Japan",
+  "city": "Kyoto",
+  "website": "https://www.kyoto-u.ac.jp",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1897,
+  "studentsCount": null,
+  "descriptionUz": "Yaponiyaning yetakchi tadqiqot universiteti. Ingliz tilida boshlanadigan Kyoto iUP dasturi (ariza Nov 2–Dec 3, to‘lov JPY 9,800) grantlar taklif etadi.",
+  "descriptionRu": "Ведущий университет Японии. Программа Kyoto iUP (приём 2 нояб – 3 дек, сбор JPY 9,800) со стипендиями и освобождением от платы.",
+  "descriptionEn": "Top Japanese research university offering the English-pathway Kyoto iUP (Nov 2–Dec 3 online application, JPY 9,800 fee, full/partial tuition waiver + JPY 120k/mo prep stipend).",
+  "rankPosition": 57,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": null,
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #57",
+  "languageOfInstruction": "Japanese, English",
+  "scholarshipsText": "Kyoto iUP app fee JPY 9,800 on kyoto-u.ac.jp; iUP includes admission fee waiver and full/partial tuition waivers for 4.5 years + MEXT awards.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.kyoto-u.ac.jp/en/education-campus/education-and-admissions/undergraduate-degree-programs",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.kyoto-u.ac.jp/en/education-campus/education-and-admissions/undergraduate-degree-programs",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Kyoto iUP requires TOEFL/IELTS and transcripts (no prior Japanese required); regular faculties require EJU."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.kyoto-u.ac.jp/en/education-campus/education-and-admissions/undergraduate-degree-programs",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Kyoto iUP JPY 9,800 fee verified on kyoto-u.ac.jp; JPY 535,800 standard rate subject to waivers."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.kyoto-u.ac.jp/en/education-campus/education-and-admissions/undergraduate-degree-programs",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": null,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "Kyoto iUP two-stage screening (documents + online interview); EJU for standard Japanese faculties.",
+    "requiredDocuments": [
+      "Kyoto iUP Online Application + JPY 9,800",
+      "Transcripts, Form C / English proficiency",
+      "Personal essays & evaluation"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.kyoto-u.ac.jp/en/education-campus/education-and-admissions/undergraduate-degree-programs",
+    "evidenceNote": "Kyoto iUP requires TOEFL/IELTS and transcripts (no prior Japanese required); regular faculties require EJU."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "Kyoto iUP Engineering & Informatics",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "Japanese, English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.kyoto-u.ac.jp/en/education-campus/education-and-admissions/undergraduate-degree-programs",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Kyoto iUP Integrated Science",
+      "majorCategory": "Natural Sciences",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "Japanese, English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.kyoto-u.ac.jp/en/education-campus/education-and-admissions/undergraduate-degree-programs",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Kyoto iUP Economics",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "Japanese, English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.kyoto-u.ac.jp/en/education-campus/education-and-admissions/undergraduate-degree-programs",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Kyoto iUP Online Application (Oct 2027 Entry)",
+      "intake": "October 2027",
+      "academicYear": "2026/2027",
+      "opensAt": "2026-11-02T00:00:00.000Z",
+      "closesAt": "2026-12-03T08:00:00.000Z",
+      "decisionDate": "2027-04-06T00:00:00.000Z",
+      "notes": "5:00 PM JST Dec 3",
+      "sourceUrl": "https://www.kyoto-u.ac.jp/en/education-campus/education-and-admissions/undergraduate-degree-programs"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Rasmiy talablarni tekshirish va ariza topshirish",
+      "titleRu": "Проверка требований и подача заявки",
+      "titleEn": "Verify Official Criteria & Submit Application",
+      "descriptionUz": "Kyoto University rasmiy qabul portalidan hujjatlar ro‘yxati, til sertifikati va muddatlarni tekshirib onlayn topshiring.",
+      "descriptionRu": "Проверьте требования к документам, языковым тестам и дедлайнам на официальном портале Kyoto University и подайте заявку.",
+      "descriptionEn": "Confirm programme prerequisites, language proficiency, and deadlines directly on Kyoto University's official portal before applying."
+    }
+  ],
+  "location": {
+    "address": "京都大学, 近衛通, 吉田下阿達町, 吉田上大路町, 左京区, 京都市, 京都府, 606-8315, 日本",
+    "city": "Kyoto",
+    "country": "Japan",
+    "latitude": 35.02293,
+    "longitude": 135.777149,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.kyoto-u.ac.jp",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/kyoto-university/campus-1-full.webp",
+      "cardPath": "/media/universities/kyoto-university/campus-1-card.webp",
+      "thumbPath": "/media/universities/kyoto-university/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "Kyoto University kampusi ko'rinishi",
+      "altTextRu": "Кампус Kyoto University",
+      "altTextEn": "Kyoto University campus view",
+      "caption": "Kyoto University, Kyoto",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kyoto_University.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "authorCredit": "Wikimedia Commons contributor",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Yaponiyaning yetakchi tadqiqot universiteti. Ingliz tilida boshlanadigan Kyoto iUP dasturi (ariza Nov 2–Dec 3, to‘lov JPY 9,800) grantlar taklif etadi.",
+    "shortSummaryRu": "Ведущий университет Японии. Программа Kyoto iUP (приём 2 нояб – 3 дек, сбор JPY 9,800) со стипендиями и освобождением от платы.",
+    "shortSummaryEn": "Top Japanese research university offering the English-pathway Kyoto iUP (Nov 2–Dec 3 online application, JPY 9,800 fee, full/partial tuition waiver + JPY 120k/mo prep stipend).",
+    "languageOfInstruction": "Japanese, English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.kyoto-u.ac.jp/en/education-campus/education-and-admissions/undergraduate-degree-programs",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://www.kyoto-u.ac.jp/en/education-campus/education-and-admissions/undergraduate-degree-programs",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

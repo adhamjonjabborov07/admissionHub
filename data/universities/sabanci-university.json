@@ -1,0 +1,302 @@
+{
+  "slug": "sabanci-university",
+  "nameUz": "Sabanchi Universiteti",
+  "nameRu": "Университет Сабанджи",
+  "nameEn": "Sabancı University",
+  "country": "Turkey",
+  "city": "Istanbul",
+  "website": "https://www.sabanciuniv.edu",
+  "logoUrl": null,
+  "type": "PRIVATE",
+  "foundedYear": 1994,
+  "studentsCount": null,
+  "descriptionUz": "Istanbuldagi 100% ingliz tilida ta’lim beruvchi xususiy universitet. Muhim: IELTS qabul qilinmaydi — TOEFL iBT 85 yoki ELAE talab etiladi.",
+  "descriptionRu": "Частный университет в Стамбуле со 100% обучением на английском. Важно: IELTS не принимается — требуется TOEFL iBT 85 или экзамен ELAE.",
+  "descriptionEn": "100% English-medium private university in Istanbul. Note: IELTS is NOT accepted per YÖK ruling; TOEFL iBT 85, PTE 71, or Sabancı ELAE is required.",
+  "rankPosition": null,
+  "rankingName": null,
+  "rankingYear": null,
+  "rankingSourceUrl": null,
+  "tuitionMinUSD": 36500,
+  "tuitionMaxUSD": 36500,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": 36500,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": 30,
+  "applicationFeeUSDAcademicYear": "2026/2027",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": null,
+  "languageOfInstruction": "English",
+  "scholarshipsText": "Automatic merit-based tuition waivers: 25%, 40%, 50%, 60%, and 75% tiers, plus campus dormitory accommodation scholarships.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://iro.sabanciuniv.edu/en/required-examdiploma-list",
+  "lastVerifiedAt": "2026-12-01T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://iro.sabanciuniv.edu/en/required-examdiploma-list",
+      "retrievedAt": "2026-12-01",
+      "academicYear": "2026/2027",
+      "evidenceNote": "IELTS NOT ACCEPTED. TOEFL iBT min 85 (no Home/MyBest) or PTE 71 or Sabanci ELAE (70). Uzbekistan Attestat/Shahodatnoma min 70%; SAT 1100 (no superscore); ACT 23; IB 28; TR-YOS 350."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://iro.sabanciuniv.edu/en/required-examdiploma-list",
+      "retrievedAt": "2026-12-01",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://iro.sabanciuniv.edu/en/required-examdiploma-list",
+      "retrievedAt": "2026-12-01",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": null,
+    "minTOEFL": 85,
+    "minDuolingo": null,
+    "minSAT": 1100,
+    "minACT": 23,
+    "minDTM": null,
+    "minGPA": 2.8,
+    "minCEFR": null,
+    "otherExams": "IELTS NOT ACCEPTED. TOEFL iBT min 85 (no Home/MyBest) or PTE 71 or Sabanci ELAE (70). Uzbekistan Attestat/Shahodatnoma min 70%; SAT 1100 (no superscore); ACT 23; IB 28; TR-YOS 350.",
+    "requiredDocuments": [
+      "Online application at https://apply.sabanciuniv.edu + $30 fee",
+      "Accepted exam/diploma score (SAT code 7100 or Attestat >=70%)",
+      "High school diploma & official transcript (+ notarized translation)",
+      "High school equivalency certificate (for registration)",
+      "TOEFL iBT 85 / PTE 71 (if exempting ELAE)"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://iro.sabanciuniv.edu/en/required-examdiploma-list",
+    "evidenceNote": "IELTS NOT ACCEPTED. TOEFL iBT min 85 (no Home/MyBest) or PTE 71 or Sabanci ELAE (70). Uzbekistan Attestat/Shahodatnoma min 70%; SAT 1100 (no superscore); ACT 23; IB 28; TR-YOS 350."
+  },
+  "scoreRules": [
+    {
+      "criterion": "TOEFL",
+      "minValue": 85,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": null,
+      "sourceUrl": "https://iro.sabanciuniv.edu/en/required-examdiploma-list",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum TOEFL iBT 85 stated on official admissions page."
+    },
+    {
+      "criterion": "SAT",
+      "minValue": 1100,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": null,
+      "sourceUrl": "https://iro.sabanciuniv.edu/en/required-examdiploma-list",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum SAT 1100 stated on official admissions page."
+    },
+    {
+      "criterion": "ACT",
+      "minValue": 23,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": null,
+      "sourceUrl": "https://iro.sabanciuniv.edu/en/required-examdiploma-list",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum ACT 23 stated on official admissions page."
+    },
+    {
+      "criterion": "GPA",
+      "minValue": 2.8,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": null,
+      "sourceUrl": "https://iro.sabanciuniv.edu/en/required-examdiploma-list",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum GPA 2.8/4.0 equivalent stated on official admissions page."
+    }
+  ],
+  "programs": [
+    {
+      "name": "Computer Science and Engineering",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Data Science and Analytics",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Electronics Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Industrial Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Economics",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Management",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Early Application (Priority Scholarship)",
+      "intake": null,
+      "academicYear": "2026/2027",
+      "opensAt": "2025-12-15T00:00:00.000Z",
+      "closesAt": "2026-03-14T00:00:00.000Z",
+      "decisionDate": null,
+      "notes": "Priority scholarship review.",
+      "sourceUrl": "https://iro.sabanciuniv.edu/en/required-examdiploma-list"
+    },
+    {
+      "roundName": "Final Application Deadline (2026/2027)",
+      "intake": null,
+      "academicYear": "2026/2027",
+      "opensAt": null,
+      "closesAt": "2026-08-28T00:00:00.000Z",
+      "decisionDate": null,
+      "notes": "Closes 16:00 Turkish time.",
+      "sourceUrl": "https://iro.sabanciuniv.edu/en/required-examdiploma-list"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Onlayn ariza (apply.sabanciuniv.edu)",
+      "titleRu": "Онлайн-заявка (apply.sabanciuniv.edu)",
+      "titleEn": "Submit Online Application",
+      "descriptionUz": "Hujjatlarni yuklang, stipendiya so‘rovini belgilang va $30 to‘lang.",
+      "descriptionRu": "Загрузите документы, отметьте заявку на стипендию и оплатите $30.",
+      "descriptionEn": "Apply via apply.sabanciuniv.edu, indicate scholarship expectation, and pay $30 fee."
+    },
+    {
+      "order": 2,
+      "titleUz": "2,000 USD depozit va ELAE",
+      "titleRu": "Депозит $2 000 и экзамен ELAE",
+      "titleEn": "Prepayment & ELAE Registration",
+      "descriptionUz": "Qabuldan so‘ng $2,000 depozit to‘lang va ELAE (yoki TOEFL 85) topshiring.",
+      "descriptionRu": "Внесите депозит $2 000 и сдайте ELAE (или предоставьте TOEFL 85).",
+      "descriptionEn": "Pay $2,000 prepayment to secure seat, complete registration, and take ELAE unless exempt."
+    }
+  ],
+  "location": {
+    "address": "Sabancı Üniversitesi, OSB 7. Yol Sk., İstanbul Deri Organize Sanayi Bölgesi, Orhanlı, Orhanlı Mahallesi, Tuzla, İstanbul, Marmara Bölgesi, 34956, Türkiye",
+    "city": "Istanbul",
+    "country": "Turkey",
+    "latitude": 40.892716,
+    "longitude": 29.378633,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.sabanciuniv.edu",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/sabanci-university/campus-1-full.webp",
+      "cardPath": "/media/universities/sabanci-university/campus-1-card.webp",
+      "thumbPath": "/media/universities/sabanci-university/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "Sabancı University kampusi ko'rinishi",
+      "altTextRu": "Кампус Sabancı University",
+      "altTextEn": "Sabancı University campus view",
+      "caption": "View from B2 dormitories; Faculty of Management, Performing Arts Center, Lake, Sports Center, Amphitheatre.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SabanciUniversity_DormView.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "authorCredit": "Cerian",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Istanbuldagi 100% ingliz tilida ta’lim beruvchi xususiy universitet. Muhim: IELTS qabul qilinmaydi — TOEFL iBT 85 yoki ELAE talab etiladi.",
+    "shortSummaryRu": "Частный университет в Стамбуле со 100% обучением на английском. Важно: IELTS не принимается — требуется TOEFL iBT 85 или экзамен ELAE.",
+    "shortSummaryEn": "100% English-medium private university in Istanbul. Note: IELTS is NOT accepted per YÖK ruling; TOEFL iBT 85, PTE 71, or Sabancı ELAE is required.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://iro.sabanciuniv.edu/en/required-examdiploma-list",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://iro.sabanciuniv.edu/en/required-examdiploma-list",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

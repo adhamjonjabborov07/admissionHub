@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 48 24% 95%; /* #F6F5F1 */
+    --foreground: 0 0% 5.5%; /* #0E0E0E */
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 5.5%;
+    --primary: 13 100% 56%; /* #FF4F1F signal orange */
+    --primary-foreground: 0 0% 5.5%; /* #0E0E0E for WCAG AA contrast on #FF4F1F */
+    --secondary: 48 16% 90%;
+    --secondary-foreground: 0 0% 5.5%;
+    --muted: 48 15% 91%;
+    --muted-foreground: 45 4% 33%;
+    --accent: 48 16% 90%;
+    --accent-foreground: 0 0% 5.5%;
+    --border: 45 13% 84%;
+    --input: 45 12% 80%;
+    --ring: 13 100% 56%;
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 0 0% 5.5%; /* #0E0E0E */
+    --foreground: 48 24% 95%; /* #F6F5F1 */
+    --card: 60 5% 8.5%; /* #171715 */
+    --card-foreground: 48 24% 95%;
+    --primary: 13 100% 56%; /* #FF4F1F */
+    --primary-foreground: 0 0% 5.5%;
+    --secondary: 60 4% 13%;
+    --secondary-foreground: 48 24% 95%;
+    --muted: 60 4% 13%;
+    --muted-foreground: 45 8% 66%;
+    --accent: 60 4% 13%;
+    --accent-foreground: 48 24% 95%;
+    --border: 60 4% 18%;
+    --input: 60 4% 22%;
+    --ring: 13 100% 56%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-inter-tight), var(--font-inter), sans-serif;
+    letter-spacing: -0.025em;
+  }
+
+  svg.lucide {
+    stroke-width: 1.5;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-ring ring-offset-2 ring-offset-background;
+  }
+}
+
+@layer components {
+  .bento-tile {
+    @apply rounded-3xl border border-border bg-card p-5 transition-transform duration-150;
+  }
+
+  .bento-tile-hover:hover {
+    transform: translateY(-2px);
+  }
+
+  .bento-label {
+    @apply text-[11px] font-semibold uppercase tracking-[0.08em] text-muted-foreground;
+  }
+
+  .swiss-rule {
+    @apply border-t border-border;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .bento-tile-hover:hover {
+    transform: none !important;
+  }
+}

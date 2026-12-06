@@ -1,0 +1,206 @@
+{
+  "slug": "fudan-university",
+  "nameUz": "Fudan Universiteti (Fudan University)",
+  "nameRu": "Фуданьский университет (Fudan University)",
+  "nameEn": "Fudan University",
+  "country": "China",
+  "city": "Shanghai",
+  "website": "https://www.fudan.edu.cn",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1905,
+  "studentsCount": null,
+  "descriptionUz": "Shanxaydagi yetakchi Xitoy universiteti. Xalqaro bakalavriat qabuli Round 1 (1-dekabr — 26-fevral) va Round 2 (1–15-aprel) orqali CSCA imtihoni bilan o‘tadi.",
+  "descriptionRu": "Ведущий университет в Шанхае (Китай). Для поступающих в 2027 году предусмотрены 2 раунда заявок (до 26 фев и до 15 апр) и экзамен CSCA.",
+  "descriptionEn": "Premier Shanghai research university. 2027 international undergraduate admissions feature Round 1 (Dec 1–Feb 26) and Round 2 (Apr 1–15) plus the CSCA assessment.",
+  "rankPosition": 30,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": "2026/2027",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #30",
+  "languageOfInstruction": "Chinese, English",
+  "scholarshipsText": "Tuition in RMB on fudan.edu.cn ISO (Chinese-taught ~23k–42k RMB; English-taught MBBS/Econ/DS 75k–140k RMB). CGS & Shanghai Government Scholarships available.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://iso.fudan.edu.cn/isoenglish/",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://iso.fudan.edu.cn/isoenglish/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "CSCA assessment + HSK/English proficiency required for 2027 entry per fudan.edu.cn."
+    },
+    "tuition": {
+      "status": "NULL",
+      "sourceUrl": "https://iso.fudan.edu.cn/isoenglish/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "2027 Round dates verified on fudan.edu.cn; RMB tuition ranges vary by program track."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://iso.fudan.edu.cn/isoenglish/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": null,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "China Scholastic Competency Assessment (CSCA) required for 2027 international undergraduate applicants; HSK / English proof.",
+    "requiredDocuments": [
+      "Fudan ISO Online Application + RMB application fee",
+      "Passport, high school diploma & notarized transcripts",
+      "CSCA score + HSK / English proficiency report",
+      "Personal statement & two recommendations"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://iso.fudan.edu.cn/isoenglish/",
+    "evidenceNote": "CSCA assessment + HSK/English proficiency required for 2027 entry per fudan.edu.cn."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "Data Science & Big Data / Software Engineering",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "Chinese, English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "CSCA + Math",
+      "programUrl": "https://iso.fudan.edu.cn/isoenglish/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Economics / Business (English-taught track)",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "CSCA + English proof",
+      "programUrl": "https://iso.fudan.edu.cn/isoenglish/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "MBBS in English",
+      "majorCategory": "Medicine",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "CSCA + Biology/Chemistry",
+      "programUrl": "https://iso.fudan.edu.cn/isoenglish/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Round 1 (All Programs)",
+      "intake": "September 2027",
+      "academicYear": "2026/2027",
+      "opensAt": "2026-12-01T00:00:00.000Z",
+      "closesAt": "2027-02-26T23:59:00.000Z",
+      "decisionDate": null,
+      "notes": "All undergraduate programs open",
+      "sourceUrl": "https://iso.fudan.edu.cn/isoenglish/"
+    },
+    {
+      "roundName": "Round 2 (Selected Programs)",
+      "intake": "September 2027",
+      "academicYear": "2026/2027",
+      "opensAt": "2027-04-01T00:00:00.000Z",
+      "closesAt": "2027-04-15T23:59:00.000Z",
+      "decisionDate": null,
+      "notes": "Subject to seat availability",
+      "sourceUrl": "https://iso.fudan.edu.cn/isoenglish/"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "CSCA imtihoni va ISO ariza",
+      "titleRu": "Экзамен CSCA и заявка ISO",
+      "titleEn": "Take CSCA & Apply via Fudan ISO",
+      "descriptionUz": "Round 1 (26-fevralgacha) muddatda ariza va CSCA natijasini topshiring.",
+      "descriptionRu": "Сдайте CSCA и подайте заявку в Round 1 до 26 февраля.",
+      "descriptionEn": "Register for CSCA and submit Fudan ISO online application in Round 1 or Round 2."
+    }
+  ],
+  "location": {
+    "address": "复旦大学, 220, 邯郸路, 五角场, 五角场街道, 杨浦区, 上海市, 200433, 中国",
+    "city": "Shanghai",
+    "country": "China",
+    "latitude": 31.301175,
+    "longitude": 121.49747,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.fudan.edu.cn",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/fudan-university/campus-1-full.webp",
+      "cardPath": "/media/universities/fudan-university/campus-1-card.webp",
+      "thumbPath": "/media/universities/fudan-university/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "Fudan University kampusi ko'rinishi",
+      "altTextRu": "Кампус Fudan University",
+      "altTextEn": "Fudan University campus view",
+      "caption": "Fudan University, Shanghai, China.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fudan_university.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "authorCredit": "Andrew Lih",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Shanxaydagi yetakchi Xitoy universiteti. Xalqaro bakalavriat qabuli Round 1 (1-dekabr — 26-fevral) va Round 2 (1–15-aprel) orqali CSCA imtihoni bilan o‘tadi.",
+    "shortSummaryRu": "Ведущий университет в Шанхае (Китай). Для поступающих в 2027 году предусмотрены 2 раунда заявок (до 26 фев и до 15 апр) и экзамен CSCA.",
+    "shortSummaryEn": "Premier Shanghai research university. 2027 international undergraduate admissions feature Round 1 (Dec 1–Feb 26) and Round 2 (Apr 1–15) plus the CSCA assessment.",
+    "languageOfInstruction": "Chinese, English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://iso.fudan.edu.cn/isoenglish/",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://iso.fudan.edu.cn/isoenglish/",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

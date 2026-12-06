@@ -1,0 +1,262 @@
+{
+  "slug": "stanford-university",
+  "nameUz": "Stenford Universiteti (Stanford University)",
+  "nameRu": "Стэнфордский университет (Stanford University)",
+  "nameEn": "Stanford University",
+  "country": "USA",
+  "city": "Stanford, CA",
+  "website": "https://www.stanford.edu",
+  "logoUrl": null,
+  "type": "PRIVATE",
+  "foundedYear": 1885,
+  "studentsCount": null,
+  "descriptionUz": "Kremniy vodiysidagi AQSh tadqiqot universiteti. SAT yoki ACT talab qilinadi; minimal GPA qo‘yilmaydi, yaxlit baholash qo‘llanadi.",
+  "descriptionRu": "Ведущий исследовательский университет США в Кремниевой долине. Требуется SAT или ACT; целостный отбор без фиксированного минимального GPA.",
+  "descriptionEn": "Premier US research university in Silicon Valley. Requires SAT or ACT for first-year applicants using holistic admission with no minimum GPA cutoff.",
+  "rankPosition": 3,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": 67731,
+  "tuitionMaxUSD": 67731,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": 67731,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": 22944,
+  "applicationFeeUSD": 100,
+  "applicationFeeUSDAcademicYear": "2026/2027",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #3",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "2026/2027 Undergraduate tuition $67,731; housing & food $22,944; total COA $97,545. Need-based financial aid available (need-aware for international applicants unless noted).",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://admission.stanford.edu/apply/first-year/",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admission.stanford.edu/apply/first-year/testing.html",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "SAT/ACT required (Class of 2029 middle 50%: SAT 1520-1570, ACT 34-36). No minimum GPA or English test cutoff."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://financialaid.stanford.edu/undergrad/budget/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "2026-2027 official student budget: tuition $67,731, housing/food $22,944, total $97,545."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admission.stanford.edu/apply/first-year/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": null,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "SAT or ACT required (no cutoff published; Class of 2029 middle 50% SAT 1520–1570, ACT 34–36).",
+    "requiredDocuments": [
+      "Common Application + $100 nonrefundable fee (or fee waiver)",
+      "ACT or SAT scores (self-reported, official on enrollment)",
+      "School Report & counselor recommendation",
+      "Official secondary transcripts + Midyear transcript (by Feb 15)",
+      "Two letters of recommendation from academic teachers"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://admission.stanford.edu/apply/first-year/testing.html",
+    "evidenceNote": "SAT/ACT required (Class of 2029 middle 50%: SAT 1520-1570, ACT 34-36). No minimum GPA or English test cutoff."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "B.S. Computer Science",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "SAT or ACT required",
+      "programUrl": "https://admission.stanford.edu/apply/first-year/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.S. Mechanical Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "SAT or ACT required",
+      "programUrl": "https://admission.stanford.edu/apply/first-year/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.A. Economics",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "SAT or ACT required",
+      "programUrl": "https://admission.stanford.edu/apply/first-year/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.S. Physics / Mathematics",
+      "majorCategory": "Natural Sciences",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "SAT or ACT required",
+      "programUrl": "https://admission.stanford.edu/apply/first-year/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Restrictive Early Action (REA)",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2026-11-01T23:59:00.000Z",
+      "decisionDate": "2026-12-15T00:00:00.000Z",
+      "notes": "Optional Arts Portfolio due Oct 15",
+      "sourceUrl": "https://admission.stanford.edu/apply/first-year/"
+    },
+    {
+      "roundName": "Regular Decision (RD)",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2027-01-05T23:59:00.000Z",
+      "decisionDate": "2027-04-01T00:00:00.000Z",
+      "notes": "Optional Arts Portfolio due Dec 5; Midyear Feb 15",
+      "sourceUrl": "https://admission.stanford.edu/apply/first-year/"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "SAT/ACT topshirish",
+      "titleRu": "Сдача SAT/ACT",
+      "titleEn": "Complete SAT or ACT",
+      "descriptionUz": "REA uchun sentabr/oktabr, RD uchun dekabr oxirigacha test topshiring.",
+      "descriptionRu": "Сдайте SAT или ACT до конца октября (REA) или декабря (RD).",
+      "descriptionEn": "Sit for SAT or ACT before testing deadlines."
+    },
+    {
+      "order": 2,
+      "titleUz": "Common App topshirish",
+      "titleRu": "Подача Common App",
+      "titleEn": "Submit Common Application",
+      "descriptionUz": "$100 to‘lov (yoki imtiyoz), esselar, transkript va 2 ta tavsiyanoma yuboring.",
+      "descriptionRu": "Подайте Common App, эссе, транскрипт и рекомендации.",
+      "descriptionEn": "Submit Common App, essays, counselor report, transcripts, and teacher letters."
+    }
+  ],
+  "location": {
+    "address": "Stanford University, 450, Jane Stanford Way, Escondido Village, Stanford, Santa Clara County, California, 94305, United States",
+    "city": "Stanford, CA",
+    "country": "USA",
+    "latitude": 37.431314,
+    "longitude": -122.169365,
+    "nearestAirport": "San Jose Mineta (SJC) / San Francisco International (SFO)",
+    "gettingThereNotes": null,
+    "campusType": "SUBURBAN",
+    "sourceUrl": "https://www.stanford.edu",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/stanford-university/campus-1-full.webp",
+      "cardPath": "/media/universities/stanford-university/campus-1-card.webp",
+      "thumbPath": "/media/universities/stanford-university/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "Stanford University kampusi ko'rinishi",
+      "altTextRu": "Кампус Stanford University",
+      "altTextEn": "Stanford University campus view",
+      "caption": "California ground squirrel ( Otospermophilus_beecheyi ) in hills surrounding The Dish, Stanford, CA .",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Otospermophilus_beecheyi_Stanford_April_2011_001.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "authorCredit": "King of Hearts",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Kremniy vodiysidagi AQSh tadqiqot universiteti. SAT yoki ACT talab qilinadi; minimal GPA qo‘yilmaydi, yaxlit baholash qo‘llanadi.",
+    "shortSummaryRu": "Ведущий исследовательский университет США в Кремниевой долине. Требуется SAT или ACT; целостный отбор без фиксированного минимального GPA.",
+    "shortSummaryEn": "Premier US research university in Silicon Valley. Requires SAT or ACT for first-year applicants using holistic admission with no minimum GPA cutoff.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://admission.stanford.edu/apply/first-year/",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "foundedYear": 1885,
+    "accreditation": "WASC Senior College and University Commission",
+    "internationalOfficeUrl": "https://admission.stanford.edu/apply/international/",
+    "housingUrl": "https://rde.stanford.edu/studenthousing",
+    "contactAddress": "450 Jane Stanford Way, Stanford, CA 94305, USA",
+    "sourceUrl": "https://admission.stanford.edu/apply/first-year/",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  },
+  "campusLife": {
+    "housingAvailable": true,
+    "housingAcademicYear": "2025/2026",
+    "housingUrl": "https://rde.stanford.edu/studenthousing",
+    "cityClimateSummary": "Mediterranean climate with mild winters (6 to 15C) and dry warm summers (18 to 27C).",
+    "sourceUrl": "https://admission.stanford.edu/apply/first-year/",
+    "retrievedAt": "2026-12-02T11:27:34.240Z"
+  },
+  "essayPrompts": [
+    {
+      "title": "Stanford Intellectual Engagement Essay",
+      "promptText": "Reflect on an idea or experience that makes you genuinely excited about learning (100-250 words).",
+      "wordLimit": 250,
+      "academicYear": "2025/2026",
+      "required": true,
+      "sourceUrl": "https://admission.stanford.edu/apply/first-year/essays.html",
+      "retrievedAt": "2026-12-02T11:32:26.169Z"
+    },
+    {
+      "title": "Stanford Roommate Note",
+      "promptText": "Virtually all of Stanford undergraduates live on campus. Write a note to your future roommate that reveals something about you (100-250 words).",
+      "wordLimit": 250,
+      "academicYear": "2025/2026",
+      "required": true,
+      "sourceUrl": "https://admission.stanford.edu/apply/first-year/essays.html",
+      "retrievedAt": "2026-12-02T11:32:26.169Z"
+    }
+  ]
+}

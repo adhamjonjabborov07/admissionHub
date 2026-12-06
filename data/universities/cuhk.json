@@ -1,0 +1,224 @@
+{
+  "slug": "cuhk",
+  "nameUz": "Gonkong Xitoy Universiteti (CUHK)",
+  "nameRu": "Китайский университет Гонконга (CUHK)",
+  "nameEn": "The Chinese University of Hong Kong (CUHK)",
+  "country": "Hong Kong SAR",
+  "city": "Hong Kong",
+  "website": "https://www.cuhk.edu.hk",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1963,
+  "studentsCount": null,
+  "descriptionUz": "Gonkongning yetakchi tadqiqot universiteti. Non-local kontrakt HK$230,000/yil; ariza HK$500; IELTS 6.0 yoki TOEFL 80 (Advance Round 12-noyabr, Regular 7-yanvar).",
+  "descriptionRu": "Ведущий университет Гонконга. Контракт HK$230,000/год, сбор HK$500; IELTS 6.0 или TOEFL 80; дедлайны 12 ноября и 7 января.",
+  "descriptionEn": "Top Hong Kong collegiate university. Publishes HK$230,000/yr non-local tuition, HK$500 app fee, IELTS 6.0 / TOEFL 80 minimums, and Nov 12 / Jan 7 deadlines.",
+  "rankPosition": 32,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2027/2028",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": "2027/2028",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #32",
+  "languageOfInstruction": "English, Chinese",
+  "scholarshipsText": "2027/28 HKD (cuhk.edu.hk): Tuition HK$230,000/yr; App fee HK$500; Hostel ~HK$17,000. Full/half admission scholarships available.",
+  "financialAidAvailable": true,
+  "academicYear": "2027/2028",
+  "sourceUrl": "https://admission.cuhk.edu.hk/",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admission.cuhk.edu.hk/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2027/2028",
+      "evidenceNote": "IELTS min 6.0 or TOEFL 80 (pre-Jan 2026) / 4.5 (from Jan 2026); SAT ERW 590 noted on cuhk.edu.hk."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admission.cuhk.edu.hk/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2027/2028",
+      "evidenceNote": "HK$230,000/yr non-local tuition and HK$500 app fee verified on cuhk.edu.hk."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admission.cuhk.edu.hk/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2027/2028",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 6,
+    "minTOEFL": 80,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "IB / GCE A-Level / SAT+AP or international national diplomas; OSR/home-edition IELTS & TOEFL not accepted.",
+    "requiredDocuments": [
+      "CUHK International Undergraduate Application + HK$500 fee",
+      "Academic transcripts & exam results",
+      "IELTS (6.0+) or TOEFL (80+) score report"
+    ],
+    "academicYear": "2027/2028",
+    "sourceUrl": "https://admission.cuhk.edu.hk/",
+    "evidenceNote": "IELTS min 6.0 or TOEFL 80 (pre-Jan 2026) / 4.5 (from Jan 2026); SAT ERW 590 noted on cuhk.edu.hk."
+  },
+  "scoreRules": [
+    {
+      "criterion": "IELTS",
+      "minValue": 6,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "CUHK_ENG",
+      "sourceUrl": "https://admission.cuhk.edu.hk/",
+      "academicYear": "2027/2028",
+      "evidenceNote": "CUHK university minimum IELTS Academic 6.0."
+    },
+    {
+      "criterion": "TOEFL",
+      "minValue": 80,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "CUHK_ENG",
+      "sourceUrl": "https://admission.cuhk.edu.hk/",
+      "academicYear": "2027/2028",
+      "evidenceNote": "TOEFL iBT min 80 (pre-21 Jan 2026) or 4.5 on new 1-6 scale."
+    }
+  ],
+  "programs": [
+    {
+      "name": "B.Eng. Computer Science & AI",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Strong Math & Sciences",
+      "programUrl": "https://admission.cuhk.edu.hk/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "BBA Global Business Studies / IBBA",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Interview required for selective tracks",
+      "programUrl": "https://admission.cuhk.edu.hk/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.Eng. Electronic & Mechanical Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Physics & Mathematics",
+      "programUrl": "https://admission.cuhk.edu.hk/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Advance Offer Round",
+      "intake": "September 2027",
+      "academicYear": "2027/2028",
+      "closesAt": "2026-11-12T23:59:00.000Z",
+      "decisionDate": null,
+      "notes": "Excluding Medicine MBChB",
+      "sourceUrl": "https://admission.cuhk.edu.hk/"
+    },
+    {
+      "roundName": "Regular Round",
+      "intake": "September 2027",
+      "academicYear": "2027/2028",
+      "closesAt": "2027-01-07T23:59:00.000Z",
+      "decisionDate": null,
+      "notes": "Main international round",
+      "sourceUrl": "https://admission.cuhk.edu.hk/"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "CUHK onlayn arizasi (HK$500)",
+      "titleRu": "Заявка на портале CUHK (HK$500)",
+      "titleEn": "Submit CUHK Online Application",
+      "descriptionUz": "12-noyabr yoki 7-yanvargacha ariza topshiring.",
+      "descriptionRu": "Подайте форму до 12 ноября или 7 января.",
+      "descriptionEn": "Apply in Advance (Nov 12) or Regular (Jan 7) round."
+    }
+  ],
+  "location": {
+    "address": "香港 Hong Kong, 中国",
+    "city": "Hong Kong",
+    "country": "Hong Kong SAR",
+    "latitude": 22.281833,
+    "longitude": 114.158283,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.cuhk.edu.hk",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/cuhk/campus-1-full.webp",
+      "cardPath": "/media/universities/cuhk/campus-1-card.webp",
+      "thumbPath": "/media/universities/cuhk/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "The Chinese University of Hong Kong (CUHK) kampusi ko'rinishi",
+      "altTextRu": "Кампус The Chinese University of Hong Kong (CUHK)",
+      "altTextEn": "The Chinese University of Hong Kong (CUHK) campus view",
+      "caption": "Art Museum The Chinese University of Hong Kong",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Art_Museum_The_Chinese_University_of_Hong_Kong_201607.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "authorCredit": "Wpcpey",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Gonkongning yetakchi tadqiqot universiteti. Non-local kontrakt HK$230,000/yil; ariza HK$500; IELTS 6.0 yoki TOEFL 80 (Advance Round 12-noyabr, Regular 7-yanvar).",
+    "shortSummaryRu": "Ведущий университет Гонконга. Контракт HK$230,000/год, сбор HK$500; IELTS 6.0 или TOEFL 80; дедлайны 12 ноября и 7 января.",
+    "shortSummaryEn": "Top Hong Kong collegiate university. Publishes HK$230,000/yr non-local tuition, HK$500 app fee, IELTS 6.0 / TOEFL 80 minimums, and Nov 12 / Jan 7 deadlines.",
+    "languageOfInstruction": "English, Chinese",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://admission.cuhk.edu.hk/",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://admission.cuhk.edu.hk/",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

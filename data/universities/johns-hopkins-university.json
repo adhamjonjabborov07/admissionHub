@@ -1,0 +1,246 @@
+{
+  "slug": "johns-hopkins-university",
+  "nameUz": "Jons Xopkins Universiteti (Johns Hopkins University)",
+  "nameRu": "Университет Джонса Хопкинса (JHU)",
+  "nameEn": "Johns Hopkins University",
+  "country": "USA",
+  "city": "Baltimore, MD",
+  "website": "https://www.jhu.edu",
+  "logoUrl": null,
+  "type": "PRIVATE",
+  "foundedYear": 1876,
+  "studentsCount": null,
+  "descriptionUz": "AQShning tibbiyot, biomuhandislik va ilmiy tadqiqot universiteti. 2026-27 o‘quv to‘lovi $68,670; SAT/ACT talab qilinadi; $200 minggacha daromadli oilalarga bepul o‘qish va‘dasi.",
+  "descriptionRu": "Ведущий исследовательский университет США (биомедицина и инженерия). Контракт 2026-27: $68,670; требуется SAT/ACT; 100% покрытие нужды без займов.",
+  "descriptionEn": "Leading US research university renowned for biomedical engineering and medicine. 2026-27 tuition $68,670; SAT/ACT required; meets 100% of need without loans.",
+  "rankPosition": 24,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": 68670,
+  "tuitionMaxUSD": 68670,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": 68670,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": 21967,
+  "applicationFeeUSD": 70,
+  "applicationFeeUSDAcademicYear": "2026/2027",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #24",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "2026-2027 COA (jhu.edu): Tuition $68,670, Housing $13,073, Meals $8,894, Total $94,858. App fee $70. Meets 100% demonstrated need without loans; tuition-free under $200k family income (must apply for aid at admission).",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.jhu.edu",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.jhu.edu",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "SAT/ACT required; IELTS 7.0+ recommended if non-English instruction."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.jhu.edu",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "2026-2027 official tuition $68,670, housing $13,073, meals $8,894 on jhu.edu; app fee $70."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.jhu.edu",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": null,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "SAT or ACT required; IELTS (7.0 recommended) / TOEFL / DET / Cambridge recommended for non-English secondary school applicants.",
+    "requiredDocuments": [
+      "Common Application or Coalition on Scoir + $70 fee/waiver",
+      "Secondary School Report & transcripts",
+      "Two teacher recommendations",
+      "SAT/ACT score report + CSS Profile (if seeking aid)"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.jhu.edu",
+    "evidenceNote": "SAT/ACT required; IELTS 7.0+ recommended if non-English instruction."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "B.S. Biomedical Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Direct admission required into BME program",
+      "programUrl": "https://www.jhu.edu",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.S./B.A. Computer Science",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "SAT/ACT required",
+      "programUrl": "https://www.jhu.edu",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.A. Public Health Studies",
+      "majorCategory": "Medicine",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "SAT/ACT required",
+      "programUrl": "https://www.jhu.edu",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Early Decision I",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2026-11-01T23:59:00.000Z",
+      "decisionDate": "2026-12-15T00:00:00.000Z",
+      "notes": "Aid due Nov 15",
+      "sourceUrl": "https://www.jhu.edu"
+    },
+    {
+      "roundName": "Early Decision II / Regular Decision",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2027-01-02T23:59:00.000Z",
+      "decisionDate": "2027-03-20T00:00:00.000Z",
+      "notes": "Aid due Jan 15",
+      "sourceUrl": "https://www.jhu.edu"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "SAT/ACT va ariza",
+      "titleRu": "SAT/ACT и заявка",
+      "titleEn": "Submit Application & Test Scores",
+      "descriptionUz": "1-noyabr (EDI) yoki 2-yanvar (EDII/RD) gacha ariza va SAT/ACT topshiring.",
+      "descriptionRu": "Подайте заявку до 1 нояб (EDI) или 2 янв (EDII/RD).",
+      "descriptionEn": "Submit Common/Coalition App with SAT/ACT before deadline."
+    },
+    {
+      "order": 2,
+      "titleUz": "Moliyaviy yordam arizasi",
+      "titleRu": "Заявка на финпомощь",
+      "titleEn": "Submit Aid Documents at Admission",
+      "descriptionUz": "Xalqaro talaba sifatida yordamni faqat qabul vaqtida so‘rash shart (Nov 15 / Jan 15).",
+      "descriptionRu": "Иностранцам важно подать на финпомощь сразу при поступлении.",
+      "descriptionEn": "International students seeking need-based aid must submit CSS Profile by Nov 15 or Jan 15."
+    }
+  ],
+  "location": {
+    "address": "Johns Hopkins University, 3400, North Charles Street, Charles Village, Northwood, Baltimore, Maryland, 21218, United States",
+    "city": "Baltimore, MD",
+    "country": "USA",
+    "latitude": 39.330202,
+    "longitude": -76.621854,
+    "nearestAirport": "Baltimore/Washington International Thurgood Marshall Airport (BWI)",
+    "gettingThereNotes": null,
+    "campusType": "URBAN",
+    "sourceUrl": "https://www.jhu.edu",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/johns-hopkins-university/campus-1-full.webp",
+      "cardPath": "/media/universities/johns-hopkins-university/campus-1-card.webp",
+      "thumbPath": "/media/universities/johns-hopkins-university/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "Johns Hopkins University kampusi ko'rinishi",
+      "altTextRu": "Кампус Johns Hopkins University",
+      "altTextEn": "Johns Hopkins University campus view",
+      "caption": "Johns Hopkins Monument, Johns Hopkins University, Baltimore, Maryland, USA. Sculpted by Hans Schuler, 1935.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Johns_Hopkins_Monument,_Johns_Hopkins_University,_Baltimore,_MD_-_man.jpg",
+      "licenseName": "Public Domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "authorCredit": "Daderot",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "AQShning tibbiyot, biomuhandislik va ilmiy tadqiqot universiteti. 2026-27 o‘quv to‘lovi $68,670; SAT/ACT talab qilinadi; $200 minggacha daromadli oilalarga bepul o‘qish va‘dasi.",
+    "shortSummaryRu": "Ведущий исследовательский университет США (биомедицина и инженерия). Контракт 2026-27: $68,670; требуется SAT/ACT; 100% покрытие нужды без займов.",
+    "shortSummaryEn": "Leading US research university renowned for biomedical engineering and medicine. 2026-27 tuition $68,670; SAT/ACT required; meets 100% of need without loans.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.jhu.edu",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "foundedYear": 1876,
+    "accreditation": "Middle States Commission on Higher Education",
+    "internationalOfficeUrl": "https://apply.jhu.edu/apply/international-applicants/",
+    "contactAddress": "3400 N. Charles Street, Baltimore, MD 21218, USA",
+    "sourceUrl": "https://www.jhu.edu",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  },
+  "campusLife": {
+    "housingAvailable": true,
+    "housingAcademicYear": "2025/2026",
+    "cityClimateSummary": "Humid subtropical four-season climate (-2 to 6C winters, 24 to 31C summers).",
+    "sourceUrl": "https://www.jhu.edu",
+    "retrievedAt": "2026-12-02T11:27:34.240Z"
+  },
+  "essayPrompts": [
+    {
+      "title": "JHU Engaging Across Differences Supplement",
+      "promptText": "Drawing on your own experiences, what have you learned about engaging across differences and how has it shaped how you collaborate and build community?",
+      "wordLimit": 350,
+      "academicYear": "2025/2026",
+      "required": true,
+      "sourceUrl": "https://apply.jhu.edu/application-requirements/",
+      "retrievedAt": "2026-12-02T11:32:26.169Z"
+    }
+  ],
+  "essaySamples": [
+    {
+      "title": "Johns Hopkins Official \"Essays That Worked\" Archive",
+      "sourceUrl": "https://apply.jhu.edu/application-requirements/essays-that-worked/",
+      "summaryUz": "Johns Hopkins qabul komissiyasi tomonidan e'lon qilingan qabul qilingan abituriyentlarning haqiqiy essay namunalari va qabul maslahatchilarining tahliliy izohlari.",
+      "summaryRu": "Официальная подборка реальных эссе зачисленных абитуриентов с комментариями приёмной комиссии Johns Hopkins.",
+      "summaryEn": "Official JHU Admissions collection of admitted student essays paired with admissions committee commentary.",
+      "commentaryNote": "Highlights reflection process, authentic voice, and intellectual curiosity.",
+      "retrievedAt": "2026-12-02T11:32:26.169Z"
+    }
+  ]
+}

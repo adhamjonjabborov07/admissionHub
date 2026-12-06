@@ -1,0 +1,204 @@
+{
+  "slug": "mcgill-university",
+  "nameUz": "MakGill Universiteti (McGill University)",
+  "nameRu": "Университет Макгилла (McGill University)",
+  "nameEn": "McGill University",
+  "country": "Canada",
+  "city": "Montreal",
+  "website": "https://www.mcgill.ca",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1821,
+  "studentsCount": null,
+  "descriptionUz": "Kanadaning Monreal shahridagi yetakchi tadqiqot universiteti. IELTS min 6.5 (har bir bo‘lim >= 6.0) yoki TOEFL 90; ariza to‘lovi CAD $140.16.",
+  "descriptionRu": "Ведущий исследовательский университет Канады (Монреаль). IELTS мин. 6.5 (по 6.0 в секциях) или TOEFL 90; регистрационный сбор CAD $140.16.",
+  "descriptionEn": "Leading Canadian research university in Montreal. Requires IELTS 6.5 (min 6.0 each) or TOEFL 90; international tuition ranges CAD $55,155–$75,300+ by faculty; app fee CAD $140.16.",
+  "rankPosition": 27,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": "2026/2027",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #27",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "2026/2027 CAD (mcgill.ca): Arts/Science ~CAD $55,155, Engineering/Management up to CAD $75,300+. App fee CAD $140.16 (covers up to 2 apps). Entrance Scholarships available.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.mcgill.ca/undergraduate-admissions/apply/requirements/international",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.mcgill.ca/undergraduate-admissions/apply/requirements/international",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "IELTS Academic 6.5 (no component < 6.0); TOEFL updated scale min 4.5 (4.5 R/L/W, 4.0 S) verified on mcgill.ca."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.mcgill.ca/undergraduate-admissions/apply/requirements/international",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "2026/27 CAD fees and CAD $140.16 app fee published on mcgill.ca (USD not published)."
+    },
+    "deadlines": {
+      "status": "NULL",
+      "sourceUrl": "https://www.mcgill.ca/undergraduate-admissions/apply/requirements/international",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 6.5,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "Direct country-specific secondary credentials or IB/A-Level/SAT+AP; IELTS One Skill Retake not accepted.",
+    "requiredDocuments": [
+      "McGill Online Undergraduate Application + CAD $140.16 fee",
+      "Official high school transcripts & graduation/predicted grades",
+      "Direct electronic IELTS Academic (6.5) or TOEFL score report"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.mcgill.ca/undergraduate-admissions/apply/requirements/international",
+    "evidenceNote": "IELTS Academic 6.5 (no component < 6.0); TOEFL updated scale min 4.5 (4.5 R/L/W, 4.0 S) verified on mcgill.ca."
+  },
+  "scoreRules": [
+    {
+      "criterion": "IELTS",
+      "minValue": 6.5,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "MCGILL_ENG",
+      "sourceUrl": "https://www.mcgill.ca/undergraduate-admissions/apply/requirements/international",
+      "academicYear": "2026/2027",
+      "evidenceNote": "IELTS 6.5 overall with no individual component below 6.0."
+    }
+  ],
+  "programs": [
+    {
+      "name": "B.Sc. Computer Science",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Calculus & Science prerequisites",
+      "programUrl": "https://www.mcgill.ca/undergraduate-admissions/apply/requirements/international",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.Eng. Mechanical & Electrical Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Mathematics, Physics & Chemistry",
+      "programUrl": "https://www.mcgill.ca/undergraduate-admissions/apply/requirements/international",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.Com. Desautels Commerce",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Calculus prerequisite",
+      "programUrl": "https://www.mcgill.ca/undergraduate-admissions/apply/requirements/international",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Hujjat va til talablarini tekshirish",
+      "titleRu": "Проверка требований",
+      "titleEn": "Check Country & English Requirements",
+      "descriptionUz": "Mamlakat shahodatnomasi va IELTS 6.5 (6.0+) talabini tasdiqlang.",
+      "descriptionRu": "Убедитесь в соответствии диплома и IELTS 6.5 (мин 6.0).",
+      "descriptionEn": "Verify country credential rules and IELTS 6.5 / TOEFL score."
+    },
+    {
+      "order": 2,
+      "titleUz": "McGill onlayn arizasi",
+      "titleRu": "Заявка McGill",
+      "titleEn": "Submit McGill Application",
+      "descriptionUz": "CAD $140.16 to‘lab ikkita dasturgacha ariza bering.",
+      "descriptionRu": "Подайте до 2 программ с оплатой CAD $140.16.",
+      "descriptionEn": "Submit up to two program choices with CAD $140.16 fee and transcripts."
+    }
+  ],
+  "location": {
+    "address": "Université McGill, 21111, Rue Lakeshore, Sainte-Anne-de-Bellevue, Agglomération de Montréal, Montréal (région administrative), Québec, H9X 3V9, Canada",
+    "city": "Montreal",
+    "country": "Canada",
+    "latitude": 45.431843,
+    "longitude": -73.945286,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.mcgill.ca",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/mcgill-university/campus-1-full.webp",
+      "cardPath": "/media/universities/mcgill-university/campus-1-card.webp",
+      "thumbPath": "/media/universities/mcgill-university/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "McGill University kampusi ko'rinishi",
+      "altTextRu": "Кампус McGill University",
+      "altTextEn": "McGill University campus view",
+      "caption": "Photo of the McGill University Arts Building, in Montreal, Quebec, Canada. taken by en.wikipedia user Beltz.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mcgill_University_Arts_Building.jpg",
+      "licenseName": "Public Domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "authorCredit": "No machine-readable author provided. Beltz~commonswiki assumed (based on copyright claims).",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Kanadaning Monreal shahridagi yetakchi tadqiqot universiteti. IELTS min 6.5 (har bir bo‘lim >= 6.0) yoki TOEFL 90; ariza to‘lovi CAD $140.16.",
+    "shortSummaryRu": "Ведущий исследовательский университет Канады (Монреаль). IELTS мин. 6.5 (по 6.0 в секциях) или TOEFL 90; регистрационный сбор CAD $140.16.",
+    "shortSummaryEn": "Leading Canadian research university in Montreal. Requires IELTS 6.5 (min 6.0 each) or TOEFL 90; international tuition ranges CAD $55,155–$75,300+ by faculty; app fee CAD $140.16.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.mcgill.ca/undergraduate-admissions/apply/requirements/international",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://www.mcgill.ca/undergraduate-admissions/apply/requirements/international",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

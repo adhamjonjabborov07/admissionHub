@@ -1,0 +1,193 @@
+{
+  "slug": "university-of-sydney",
+  "nameUz": "Sidney Universiteti (The University of Sydney)",
+  "nameRu": "Сиднейский университет (University of Sydney)",
+  "nameEn": "The University of Sydney",
+  "country": "Australia",
+  "city": "Sydney",
+  "website": "https://www.sydney.edu.au",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1850,
+  "studentsCount": null,
+  "descriptionUz": "Avstraliyaning eng qadimiy universiteti. Xalqaro talabalar bevosita onlayn ariza topshiradi va kursga ko‘ra ingliz tili (odatda IELTS 6.5+) hamda ariza to‘lovini taqdim etadi.",
+  "descriptionRu": "Старейший университет Австралии (Сидней). Иностранцы подают документы онлайн напрямую через сайт университета с оплатой сбора и подтверждением английского.",
+  "descriptionEn": "Australia’s first university. Overseas qualification holders apply directly online via course pages, pay an application processing fee, and meet course-specific English thresholds.",
+  "rankPosition": 25,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": null,
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #25",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "Tuition & processing fee published in AUD per course on sydney.edu.au. Vice-Chancellor’s International Scholarships & Sydney Scholars India/Regional awards available.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.sydney.edu.au/study/applying/how-to-apply/international-students.html",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "NULL",
+      "sourceUrl": "https://www.sydney.edu.au/study/applying/how-to-apply/international-students.html",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Course-specific ATAR/IB/qualification rank and English proficiency requirements published per course page."
+    },
+    "tuition": {
+      "status": "NULL",
+      "sourceUrl": "https://www.sydney.edu.au/study/applying/how-to-apply/international-students.html",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Fees charged in AUD per course; verify exact course tuition and AUD fee on sydney.edu.au."
+    },
+    "deadlines": {
+      "status": "NULL",
+      "sourceUrl": "https://www.sydney.edu.au/study/applying/how-to-apply/international-students.html",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": null,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "Recognized overseas secondary qualifications + Mathematics prerequisites where required.",
+    "requiredDocuments": [
+      "Direct University of Sydney online application + processing fee",
+      "Official academic transcripts & completion certificate",
+      "English proficiency test report"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.sydney.edu.au/study/applying/how-to-apply/international-students.html",
+    "evidenceNote": "Course-specific ATAR/IB/qualification rank and English proficiency requirements published per course page."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "Bachelor of Advanced Computing",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Mathematics prerequisite",
+      "programUrl": "https://www.sydney.edu.au/study/applying/how-to-apply/international-students.html",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Bachelor of Commerce",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Mathematics prerequisite",
+      "programUrl": "https://www.sydney.edu.au/study/applying/how-to-apply/international-students.html",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Bachelor of Engineering (Honours)",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Mathematics prerequisite",
+      "programUrl": "https://www.sydney.edu.au/study/applying/how-to-apply/international-students.html",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Kurs sahifasidan ariza",
+      "titleRu": "Заявка со страницы курса",
+      "titleEn": "Apply via Course Page",
+      "descriptionUz": "Xalqaro kvalifikatsiya egalari bevosita sydney.edu.au orqali topshiradi.",
+      "descriptionRu": "Подайте заявку онлайн со страницы выбранного курса.",
+      "descriptionEn": "Apply directly through the University of Sydney course page and pay processing fee."
+    },
+    {
+      "order": 2,
+      "titleUz": "Taklif va eCoE",
+      "titleRu": "Оффер и eCoE для визы",
+      "titleEn": "Accept Offer & Visa eCoE",
+      "descriptionUz": "Birinchi semestr to‘lovini to‘lab, viza uchun eCoE oling.",
+      "descriptionRu": "Оплатите первый семестр и получите eCoE для студенческой визы.",
+      "descriptionEn": "Accept offer, pay first-semester tuition, and receive eCoE for Australian visa."
+    }
+  ],
+  "location": {
+    "address": "The University of Sydney, University Place, Camperdown, Inner West, Sydney, New South Wales, 2050, Australia",
+    "city": "Sydney",
+    "country": "Australia",
+    "latitude": -33.888907,
+    "longitude": 151.189411,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.sydney.edu.au",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/university-of-sydney/campus-1-full.webp",
+      "cardPath": "/media/universities/university-of-sydney/campus-1-card.webp",
+      "thumbPath": "/media/universities/university-of-sydney/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "The University of Sydney kampusi ko'rinishi",
+      "altTextRu": "Кампус The University of Sydney",
+      "altTextEn": "The University of Sydney campus view",
+      "caption": "Panorama of the Old School Lawns at The University of Sydney. Within the field of view are the Engineering school, the Old School building, and the Biochemistry building.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SydneyUniversity_OldSchoolLawns.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "authorCredit": "Toby Hudson",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Avstraliyaning eng qadimiy universiteti. Xalqaro talabalar bevosita onlayn ariza topshiradi va kursga ko‘ra ingliz tili (odatda IELTS 6.5+) hamda ariza to‘lovini taqdim etadi.",
+    "shortSummaryRu": "Старейший университет Австралии (Сидней). Иностранцы подают документы онлайн напрямую через сайт университета с оплатой сбора и подтверждением английского.",
+    "shortSummaryEn": "Australia’s first university. Overseas qualification holders apply directly online via course pages, pay an application processing fee, and meet course-specific English thresholds.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.sydney.edu.au/study/applying/how-to-apply/international-students.html",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://www.sydney.edu.au/study/applying/how-to-apply/international-students.html",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

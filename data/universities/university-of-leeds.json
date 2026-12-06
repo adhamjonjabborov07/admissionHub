@@ -1,0 +1,195 @@
+{
+  "slug": "university-of-leeds",
+  "nameUz": "Lids Universiteti (University of Leeds)",
+  "nameRu": "Лидский университет (University of Leeds)",
+  "nameEn": "University of Leeds",
+  "country": "UK",
+  "city": "Leeds",
+  "website": "https://www.leeds.ac.uk",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1904,
+  "studentsCount": null,
+  "descriptionUz": "Buyuk Britaniyaning Russell Group universiteti. Standart IELTS 6.0 (5.5 each); Biznes va Huquq yo‘nalishlari IELTS 6.5 (6.0 each).",
+  "descriptionRu": "Университет Russell Group (Лидс). Стандартный IELTS 6.0 (по 5.5); для бизнеса и права — 6.5 (по 6.0).",
+  "descriptionEn": "Russell Group research university in Northern England. Baseline IELTS 6.0 (5.5 each); Business/Law/Politics require IELTS 6.5 (6.0 each).",
+  "rankPosition": 86,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": null,
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #86",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "International GBP course fees & International Excellence Scholarships on leeds.ac.uk.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.leeds.ac.uk",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.leeds.ac.uk",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Baseline IELTS 6.0 (min 5.5) and Business/Law 6.5 (min 6.0) verified on leeds.ac.uk."
+    },
+    "tuition": {
+      "status": "NULL",
+      "sourceUrl": "https://www.leeds.ac.uk",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "GBP tuition published per course on leeds.ac.uk."
+    },
+    "deadlines": {
+      "status": "NULL",
+      "sourceUrl": "https://www.leeds.ac.uk",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 6,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "UCAT for Medicine/Dentistry; International Foundation Year available.",
+    "requiredDocuments": [
+      "UCAS application",
+      "Academic transcripts & predictions",
+      "IELTS 6.0 or 6.5+"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.leeds.ac.uk",
+    "evidenceNote": "Baseline IELTS 6.0 (min 5.5) and Business/Law 6.5 (min 6.0) verified on leeds.ac.uk."
+  },
+  "scoreRules": [
+    {
+      "criterion": "IELTS",
+      "minValue": 6,
+      "recommendedValue": 6.5,
+      "weightingFormula": null,
+      "formulaCode": "LEEDS_ENG",
+      "sourceUrl": "https://www.leeds.ac.uk",
+      "academicYear": "2026/2027",
+      "evidenceNote": "IELTS 6.0 (5.5 each) standard; 6.5 (6.0 each) for Business/Law."
+    }
+  ],
+  "programs": [
+    {
+      "name": "BSc/MEng Computer Science",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.leeds.ac.uk",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "BEng/MEng Mechanical Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.leeds.ac.uk",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "BSc Economics & Business Management",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "IELTS 6.5",
+      "programUrl": "https://www.leeds.ac.uk",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Rasmiy talablarni tekshirish va ariza topshirish",
+      "titleRu": "Проверка требований и подача заявки",
+      "titleEn": "Verify Official Criteria & Submit Application",
+      "descriptionUz": "University of Leeds rasmiy qabul portalidan hujjatlar ro‘yxati, til sertifikati va muddatlarni tekshirib onlayn topshiring.",
+      "descriptionRu": "Проверьте требования к документам, языковым тестам и дедлайнам на официальном портале University of Leeds и подайте заявку.",
+      "descriptionEn": "Confirm programme prerequisites, language proficiency, and deadlines directly on University of Leeds's official portal before applying."
+    }
+  ],
+  "location": {
+    "address": "University of Leeds, Belle Vue Road, Hyde Park, Leeds, West Yorkshire, England, LS3 1DY, United Kingdom",
+    "city": "Leeds",
+    "country": "UK",
+    "latitude": 53.806572,
+    "longitude": -1.555785,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.leeds.ac.uk",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/university-of-leeds/campus-1-full.webp",
+      "cardPath": "/media/universities/university-of-leeds/campus-1-card.webp",
+      "thumbPath": "/media/universities/university-of-leeds/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "University of Leeds kampusi ko'rinishi",
+      "altTextRu": "Кампус University of Leeds",
+      "altTextEn": "University of Leeds campus view",
+      "caption": "University of Leeds, Leeds, West Yorkshire. Taken on the afternoon of Tuesday the 22nd August 2023.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:University_of_Leeds_(22nd_August_2023)_002.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "authorCredit": "Mtaylor848",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Buyuk Britaniyaning Russell Group universiteti. Standart IELTS 6.0 (5.5 each); Biznes va Huquq yo‘nalishlari IELTS 6.5 (6.0 each).",
+    "shortSummaryRu": "Университет Russell Group (Лидс). Стандартный IELTS 6.0 (по 5.5); для бизнеса и права — 6.5 (по 6.0).",
+    "shortSummaryEn": "Russell Group research university in Northern England. Baseline IELTS 6.0 (5.5 each); Business/Law/Politics require IELTS 6.5 (6.0 each).",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.leeds.ac.uk",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://www.leeds.ac.uk",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "slug": "yale-university",
+  "nameUz": "Yel Universiteti (Yale University)",
+  "nameRu": "Йельский университет (Yale University)",
+  "nameEn": "Yale University",
+  "country": "USA",
+  "city": "New Haven, CT",
+  "website": "https://www.yale.edu",
+  "logoUrl": null,
+  "type": "PRIVATE",
+  "foundedYear": 1701,
+  "studentsCount": null,
+  "descriptionUz": "AQShning Ivy League universiteti. Xalqaro abituriyentlar uchun need-blind va 100% ehtiyojga asoslangan yordam; SAT/ACT majburiy, raqobatbardosh TOEFL 100+ / IELTS 7.0+.",
+  "descriptionRu": "Университет Лиги Плюща (США). Need-blind отбор и 100% покрытие нужды для иностранцев; требуется SAT или ACT, конкурентные TOEFL 100+ / IELTS 7.0+.",
+  "descriptionEn": "Ivy League research university. Need-blind and meets 100% of demonstrated need for international students; SAT or ACT required; competitive IELTS 7.0+ / TOEFL 100+.",
+  "rankPosition": 21,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": 72500,
+  "tuitionMaxUSD": 72500,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": 72500,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": 85,
+  "applicationFeeUSDAcademicYear": "2026/2027",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #21",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "2026/2027 Yale College tuition ~$72,500 (yale.edu). Need-blind admissions for all applicants including international; meets 100% need without loans ($0 parent share under $100k income).",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://admissions.yale.edu/international",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admissions.yale.edu/standardized-testing",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "SAT or ACT required (with AP/IB options noted on Yale site); competitive IELTS 7.0+, TOEFL 100+."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admissions.yale.edu/international",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "2026/27 tuition ~$72,500 on yale.edu; need-blind & 100% need met."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admissions.yale.edu/international",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": null,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "SAT or ACT required for all first-year applicants. English tests recommended if < 2 years in English-medium high school (competitive 7.0 IELTS / 100 TOEFL).",
+    "requiredDocuments": [
+      "Common App, Coalition App, or QuestBridge + $85 fee (or waiver)",
+      "School Report + High School Transcript + Mid-Year Report",
+      "Two teacher recommendations + counselor letter",
+      "SAT/ACT score report + English proficiency if applicable"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://admissions.yale.edu/standardized-testing",
+    "evidenceNote": "SAT or ACT required (with AP/IB options noted on Yale site); competitive IELTS 7.0+, TOEFL 100+."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "B.A./B.S. Computer Science",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "SAT or ACT required",
+      "programUrl": "https://admissions.yale.edu/international",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.A. Economics & Political Science",
+      "majorCategory": "Social Sciences",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "SAT or ACT required",
+      "programUrl": "https://admissions.yale.edu/international",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.S. Biomedical Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "SAT or ACT required",
+      "programUrl": "https://admissions.yale.edu/international",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Single-Choice Early Action (SCEA)",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2026-11-01T23:59:00.000Z",
+      "decisionDate": "2026-12-15T00:00:00.000Z",
+      "notes": "SCEA",
+      "sourceUrl": "https://admissions.yale.edu/international"
+    },
+    {
+      "roundName": "Regular Decision (RD)",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2027-01-02T23:59:00.000Z",
+      "decisionDate": "2027-03-27T00:00:00.000Z",
+      "notes": "RD",
+      "sourceUrl": "https://admissions.yale.edu/international"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "SAT/ACT topshirish",
+      "titleRu": "Сдача SAT или ACT",
+      "titleEn": "Take SAT or ACT",
+      "descriptionUz": "SCEA (1-noyabr) yoki RD (2-yanvar) muddatigacha test topshiring.",
+      "descriptionRu": "Сдайте SAT или ACT до дедлайна SCEA или RD.",
+      "descriptionEn": "Complete SAT or ACT ahead of SCEA or RD application."
+    },
+    {
+      "order": 2,
+      "titleUz": "Common App va yordam",
+      "titleRu": "Common App и финпомощь",
+      "titleEn": "Submit Common App & Need Aid Forms",
+      "descriptionUz": "Ariza va moliyaviy yordam hujjatlarini topshiring.",
+      "descriptionRu": "Отправьте заявку и CSS Profile.",
+      "descriptionEn": "Submit Common Application, teacher evaluations, and financial aid profile."
+    }
+  ],
+  "location": {
+    "address": "Yale University, Trumbull Street, Dixwell, New Haven, South Central Connecticut Planning Region, Connecticut, 06511, United States",
+    "city": "New Haven, CT",
+    "country": "USA",
+    "latitude": 41.313573,
+    "longitude": -72.923173,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.yale.edu",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/yale-university/campus-1-full.webp",
+      "cardPath": "/media/universities/yale-university/campus-1-card.webp",
+      "thumbPath": "/media/universities/yale-university/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "Yale University kampusi ko'rinishi",
+      "altTextRu": "Кампус Yale University",
+      "altTextEn": "Yale University campus view",
+      "caption": "Yale University - Outside Woolsey Hall - New Haven CT - USA",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yale_University_-_Outside_the_Law_School_-_New_Haven_CT_-_USA.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "authorCredit": "Adam Jones, Ph.D.",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "AQShning Ivy League universiteti. Xalqaro abituriyentlar uchun need-blind va 100% ehtiyojga asoslangan yordam; SAT/ACT majburiy, raqobatbardosh TOEFL 100+ / IELTS 7.0+.",
+    "shortSummaryRu": "Университет Лиги Плюща (США). Need-blind отбор и 100% покрытие нужды для иностранцев; требуется SAT или ACT, конкурентные TOEFL 100+ / IELTS 7.0+.",
+    "shortSummaryEn": "Ivy League research university. Need-blind and meets 100% of demonstrated need for international students; SAT or ACT required; competitive IELTS 7.0+ / TOEFL 100+.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://admissions.yale.edu/international",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://admissions.yale.edu/international",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

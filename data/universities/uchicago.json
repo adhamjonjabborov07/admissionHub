@@ -1,0 +1,228 @@
+{
+  "slug": "uchicago",
+  "nameUz": "Chikago Universiteti (University of Chicago)",
+  "nameRu": "Чикагский университет (University of Chicago)",
+  "nameEn": "University of Chicago",
+  "country": "USA",
+  "city": "Chicago, IL",
+  "website": "https://www.uchicago.edu",
+  "logoUrl": null,
+  "type": "PRIVATE",
+  "foundedYear": 1890,
+  "studentsCount": null,
+  "descriptionUz": "AQShning iqtisodiyot, huquq va asosiy fanlar bo‘yicha kuchli tadqiqot universiteti. Test-optional (SAT/ACT); ingliz tili testi ixtiyoriy va aniq minimal chegara qo‘yilmaydi; moliyaviy yordam so‘raganlar uchun ariza bepul.",
+  "descriptionRu": "Ведущий исследовательский университет США (Чикаго). Сбор $75 автоматически отменяется при запросе финансовой помощи; строгих минимумов по IELTS/TOEFL нет.",
+  "descriptionEn": "Top private US research university known for economics and the Core Curriculum. Automatically waives the $75 application fee for aid applicants; no strict minimum English cutoff published.",
+  "rankPosition": 13,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": 75960,
+  "tuitionMaxUSD": 75960,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": 75960,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": 75,
+  "applicationFeeUSDAcademicYear": "2026/2027",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #13",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "2026/2027 tuition ~$75,960 (total COA ~$101k–103k). $75 fee waived automatically if requesting need-based financial aid. Need-based aid available for international applicants.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://collegeadmissions.uchicago.edu/apply/international-applicants/",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://collegeadmissions.uchicago.edu/apply/international-applicants/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "No strict minimum IELTS/TOEFL cutoff published; English scores optional if coursework demonstrates fluency."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://financialaid.uchicago.edu/undergraduate/how-aid-works/undergraduate-costs/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Flat undergraduate tuition ~$75,960 (2026/27); $75 fee waived for financial aid applicants."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://collegeadmissions.uchicago.edu/apply/application/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": null,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "Test-optional for SAT/ACT; English proficiency scores accepted but no strict cutoff published.",
+    "requiredDocuments": [
+      "Common App or Coalition App + UChicago Supplement + $75 (auto-waived for aid)",
+      "Secondary School Report & high school transcript",
+      "Two teacher recommendations",
+      "Self-reported test scores (optional)"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://collegeadmissions.uchicago.edu/apply/international-applicants/",
+    "evidenceNote": "No strict minimum IELTS/TOEFL cutoff published; English scores optional if coursework demonstrates fluency."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "B.A. Economics",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Test-optional holistic review",
+      "programUrl": "https://collegeadmissions.uchicago.edu/apply/international-applicants/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.S. Computer Science & Data Science",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Test-optional holistic review",
+      "programUrl": "https://collegeadmissions.uchicago.edu/apply/international-applicants/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.S. Physics & Mathematics",
+      "majorCategory": "Natural Sciences",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Test-optional holistic review",
+      "programUrl": "https://collegeadmissions.uchicago.edu/apply/international-applicants/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.A. Public Policy & Political Science",
+      "majorCategory": "Social Sciences",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Test-optional holistic review",
+      "programUrl": "https://collegeadmissions.uchicago.edu/apply/international-applicants/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Early Action / Early Decision I",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2026-11-02T23:59:00.000Z",
+      "decisionDate": "2026-12-18T00:00:00.000Z",
+      "notes": "EA is non-binding; EDI is binding",
+      "sourceUrl": "https://collegeadmissions.uchicago.edu/apply/application/"
+    },
+    {
+      "roundName": "Early Decision II / Regular Decision",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2027-01-04T23:59:00.000Z",
+      "decisionDate": "2027-03-15T00:00:00.000Z",
+      "notes": "EDII decision mid-Feb; RD mid-Mar",
+      "sourceUrl": "https://collegeadmissions.uchicago.edu/apply/application/"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Qabul rejasini tanlash",
+      "titleRu": "Выбор плана подачи",
+      "titleEn": "Choose EA, EDI, EDII, or RD",
+      "descriptionUz": "2-noyabr yoki 4-yanvar muddatlaridan birini tanlang.",
+      "descriptionRu": "Выберите срок подачи (2 нояб или 4 янв).",
+      "descriptionEn": "Select Early Action, Early Decision I/II, or Regular Decision."
+    },
+    {
+      "order": 2,
+      "titleUz": "UChicago insholari va ariza",
+      "titleRu": "Заявка и уникальные эссе",
+      "titleEn": "Submit Common App & Essays",
+      "descriptionUz": "Common App, UChicago ijodiy insholari va maktab transkriptini yuboring.",
+      "descriptionRu": "Отправьте Common App, эссе UChicago и рекомендации.",
+      "descriptionEn": "Submit Common App, UChicago extended essay, counselor report, and aid forms if applying for aid."
+    }
+  ],
+  "location": {
+    "address": "University of Chicago, East Midway Plaisance, Hyde Park, Chicago, Hyde Park Township, Cook County, Illinois, 60637, United States",
+    "city": "Chicago, IL",
+    "country": "USA",
+    "latitude": 41.78754,
+    "longitude": -87.590389,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.uchicago.edu",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/uchicago/campus-1-full.webp",
+      "cardPath": "/media/universities/uchicago/campus-1-card.webp",
+      "thumbPath": "/media/universities/uchicago/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "University of Chicago kampusi ko'rinishi",
+      "altTextRu": "Кампус University of Chicago",
+      "altTextEn": "University of Chicago campus view",
+      "caption": "Built in 1908, this Mission Revival-style building was designed by Paul V. Hyland for Loyola University to serve as a classroom building, and was the first building to be built on the present campus. The building is clad",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dumbach_Hall,_Loyola_University,_Neil_Hartigan_Parkway,_Rogers_Park,_Chicago,_IL_-_54512729078.jpg",
+      "licenseName": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "authorCredit": "w_lemay",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "AQShning iqtisodiyot, huquq va asosiy fanlar bo‘yicha kuchli tadqiqot universiteti. Test-optional (SAT/ACT); ingliz tili testi ixtiyoriy va aniq minimal chegara qo‘yilmaydi; moliyaviy yordam so‘raganlar uchun ariza bepul.",
+    "shortSummaryRu": "Ведущий исследовательский университет США (Чикаго). Сбор $75 автоматически отменяется при запросе финансовой помощи; строгих минимумов по IELTS/TOEFL нет.",
+    "shortSummaryEn": "Top private US research university known for economics and the Core Curriculum. Automatically waives the $75 application fee for aid applicants; no strict minimum English cutoff published.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://collegeadmissions.uchicago.edu/apply/international-applicants/",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://collegeadmissions.uchicago.edu/apply/international-applicants/",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

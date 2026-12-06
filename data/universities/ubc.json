@@ -1,0 +1,224 @@
+{
+  "slug": "ubc",
+  "nameUz": "Britaniya Kolumbiyasi Universiteti (UBC)",
+  "nameRu": "Университет Британской Колумбии (UBC)",
+  "nameEn": "The University of British Columbia (UBC)",
+  "country": "Canada",
+  "city": "Vancouver",
+  "website": "https://www.ubc.ca",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1908,
+  "studentsCount": null,
+  "descriptionUz": "Kanadaning Vankuver shahridagi yetakchi universiteti. Standart muddat 15-yanvar; xalqaro ariza to‘lovi CAD $173.25; IELTS 6.5 (har bo‘lim >= 6.0) yoki TOEFL 90.",
+  "descriptionRu": "Ведущий университет Канады (Ванкувер). Стандартный дедлайн 15 января; сбор CAD $173.25; IELTS 6.5 (по 6.0) или TOEFL 90.",
+  "descriptionEn": "Top Canadian research university in Vancouver. Standard deadline Jan 15; international app fee CAD $173.25; IELTS 6.5 (6.0 each) or TOEFL 90 (22 R/L, 21 W/S).",
+  "rankPosition": 38,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": "2026/2027",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #38",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "App fee CAD $173.25 (ubc.ca); tuition charged in CAD per credit/program. UBC International Scholars Program (full-need awards) has early November nomination deadline.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://you.ubc.ca/applying-ubc/requirements/english-language-competency/",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://you.ubc.ca/applying-ubc/requirements/english-language-competency/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "IELTS min 6.5 (6.0 each) and TOEFL min 90 (22 R/L, 21 W/S) verified on you.ubc.ca."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://you.ubc.ca/applying-ubc/requirements/english-language-competency/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "App fee CAD $173.25 verified on ubc.ca; international tuition billed in CAD per faculty."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://you.ubc.ca/applying-ubc/requirements/english-language-competency/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 6.5,
+    "minTOEFL": 90,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "Recognized international secondary credentials + Personal Profile responses.",
+    "requiredDocuments": [
+      "UBC Online Application + Personal Profile + CAD $173.25 fee",
+      "Official/predicted secondary transcripts",
+      "IELTS 6.5 (min 6.0 each) or TOEFL 90 score"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://you.ubc.ca/applying-ubc/requirements/english-language-competency/",
+    "evidenceNote": "IELTS min 6.5 (6.0 each) and TOEFL min 90 (22 R/L, 21 W/S) verified on you.ubc.ca."
+  },
+  "scoreRules": [
+    {
+      "criterion": "IELTS",
+      "minValue": 6.5,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "UBC_ENG",
+      "sourceUrl": "https://you.ubc.ca/applying-ubc/requirements/english-language-competency/",
+      "academicYear": "2026/2027",
+      "evidenceNote": "IELTS Academic 6.5 overall with no part below 6.0."
+    },
+    {
+      "criterion": "TOEFL",
+      "minValue": 90,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "UBC_ENG",
+      "sourceUrl": "https://you.ubc.ca/applying-ubc/requirements/english-language-competency/",
+      "academicYear": "2026/2027",
+      "evidenceNote": "TOEFL iBT min 90 (R 22, L 22, W 21, S 21)."
+    }
+  ],
+  "programs": [
+    {
+      "name": "B.Sc. Computer Science",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Calculus + Science prerequisites",
+      "programUrl": "https://you.ubc.ca/applying-ubc/requirements/english-language-competency/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.A.Sc. Applied Science (Engineering)",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Math, Physics, Chemistry",
+      "programUrl": "https://you.ubc.ca/applying-ubc/requirements/english-language-competency/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.Com. Sauder School of Business",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Personal Profile + Video interview",
+      "programUrl": "https://you.ubc.ca/applying-ubc/requirements/english-language-competency/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Winter Session Standard Deadline",
+      "intake": "September 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2027-01-15T23:59:00.000Z",
+      "decisionDate": null,
+      "notes": "Scholarships early round typically Dec 1 / Nov",
+      "sourceUrl": "https://you.ubc.ca/applying-ubc/requirements/english-language-competency/"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Personal Profile tayyorlash",
+      "titleRu": "Подготовка Personal Profile",
+      "titleEn": "Write UBC Personal Profile",
+      "descriptionUz": "Yo‘nalishga xos qisqa insho javoblarini tayyorlang.",
+      "descriptionRu": "Подготовьте ответы Personal Profile.",
+      "descriptionEn": "Complete UBC Personal Profile short-answer prompts."
+    },
+    {
+      "order": 2,
+      "titleUz": "15-yanvargacha topshirish (CAD $173.25)",
+      "titleRu": "Подача до 15 янв (CAD $173.25)",
+      "titleEn": "Submit by January 15",
+      "descriptionUz": "EducationPlannerBC / UBC orqali ariza va til sertifikatini yuboring.",
+      "descriptionRu": "Подайте форму и оплатите CAD $173.25 до 15 января.",
+      "descriptionEn": "Apply via UBC portal and submit transcripts + English score."
+    }
+  ],
+  "location": {
+    "address": "Chan Centre for the Performing Arts, 6265, Crescent Road - xʷsel̓c̓əχən̓, University of British Columbia, Vancouver, Metro Vancouver Regional District, British Columbia, V6T 1Z1, Canada",
+    "city": "Vancouver",
+    "country": "Canada",
+    "latitude": 49.269748,
+    "longitude": -123.255108,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.ubc.ca",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/ubc/campus-1-full.webp",
+      "cardPath": "/media/universities/ubc/campus-1-card.webp",
+      "thumbPath": "/media/universities/ubc/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "The University of British Columbia (UBC) kampusi ko'rinishi",
+      "altTextRu": "Кампус The University of British Columbia (UBC)",
+      "altTextEn": "The University of British Columbia (UBC) campus view",
+      "caption": "A view of the UBC campus at Point Grey in Vancouver , showing the Student Union Building on the left, the Aquatic Center in the middle, the War Memorial Gym on the right, and the bus loop in the background. Notice the fo",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:UBC_SUB.jpg",
+      "licenseName": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "authorCredit": "Purpy Pupple",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Kanadaning Vankuver shahridagi yetakchi universiteti. Standart muddat 15-yanvar; xalqaro ariza to‘lovi CAD $173.25; IELTS 6.5 (har bo‘lim >= 6.0) yoki TOEFL 90.",
+    "shortSummaryRu": "Ведущий университет Канады (Ванкувер). Стандартный дедлайн 15 января; сбор CAD $173.25; IELTS 6.5 (по 6.0) или TOEFL 90.",
+    "shortSummaryEn": "Top Canadian research university in Vancouver. Standard deadline Jan 15; international app fee CAD $173.25; IELTS 6.5 (6.0 each) or TOEFL 90 (22 R/L, 21 W/S).",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://you.ubc.ca/applying-ubc/requirements/english-language-competency/",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://you.ubc.ca/applying-ubc/requirements/english-language-competency/",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

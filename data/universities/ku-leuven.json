@@ -1,0 +1,194 @@
+{
+  "slug": "ku-leuven",
+  "nameUz": "KU Leuven Universiteti (KU Leuven)",
+  "nameRu": "Лёвенский католический университет (KU Leuven)",
+  "nameEn": "KU Leuven",
+  "country": "Belgium",
+  "city": "Leuven",
+  "website": "https://www.kuleuven.be",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1425,
+  "studentsCount": null,
+  "descriptionUz": "Belgiyaning yetakchi universiteti. Ingliz tilidagi muhandislik va biznes bakalavriati; ariza EUR 120; IELTS 6.5 / TOEFL 79; muddat 1-mart.",
+  "descriptionRu": "Ведущий университет Бельгии. Бакалавриат на английском (инженерия, бизнес); сбор €120; IELTS 6.5 / TOEFL 79; дедлайн 1 марта.",
+  "descriptionEn": "Belgium’s top research university offering English-taught Engineering Technology & Business Engineering Bachelors. App fee EUR 120; IELTS 6.5 / TOEFL 79; non-EEA deadline March 1.",
+  "rankPosition": 60,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": null,
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #60",
+  "languageOfInstruction": "English, Dutch",
+  "scholarshipsText": "App fee EUR 120 and programme-specific EUR tuition calculator on kuleuven.be/english/education/student/fees.",
+  "financialAidAvailable": false,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.kuleuven.be",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.kuleuven.be",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Non-EEA March 1 priority deadline; IELTS 6.5 / TOEFL 79+ verified on kuleuven.be."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.kuleuven.be",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "EUR 120 app fee and official EUR tuition calculator verified on kuleuven.be."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.kuleuven.be",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 6.5,
+    "minTOEFL": 79,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "Mathematics entrance/proficiency assessment (OMPT-A/D or SAT Math) often required for English Engineering/Business BSc.",
+    "requiredDocuments": [
+      "KU Leuven WebApp + EUR 120 fee",
+      "High school transcripts",
+      "IELTS 6.5+ or TOEFL 79+"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.kuleuven.be",
+    "evidenceNote": "Non-EEA March 1 priority deadline; IELTS 6.5 / TOEFL 79+ verified on kuleuven.be."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "BSc Engineering Technology",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English, Dutch",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.kuleuven.be",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "BSc Business Engineering (Brussels)",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English, Dutch",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.kuleuven.be",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "BSc Business Administration (Brussels)",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English, Dutch",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.kuleuven.be",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Non-EEA International Deadline",
+      "intake": "September 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2027-03-01T22:59:00.000Z",
+      "decisionDate": null,
+      "notes": "Non-EEA citizens needing visa",
+      "sourceUrl": "https://www.kuleuven.be"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Rasmiy talablarni tekshirish va ariza topshirish",
+      "titleRu": "Проверка требований и подача заявки",
+      "titleEn": "Verify Official Criteria & Submit Application",
+      "descriptionUz": "KU Leuven rasmiy qabul portalidan hujjatlar ro‘yxati, til sertifikati va muddatlarni tekshirib onlayn topshiring.",
+      "descriptionRu": "Проверьте требования к документам, языковым тестам и дедлайнам на официальном портале KU Leuven и подайте заявку.",
+      "descriptionEn": "Confirm programme prerequisites, language proficiency, and deadlines directly on KU Leuven's official portal before applying."
+    }
+  ],
+  "location": {
+    "address": "Institute for Mobility KU Leuven, 300, Celestijnenlaan, Heverlee, Leuven, Vlaams-Brabant, Vlaanderen, 3001, België / Belgique / Belgien",
+    "city": "Leuven",
+    "country": "Belgium",
+    "latitude": 50.861255,
+    "longitude": 4.681215,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.kuleuven.be",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/ku-leuven/campus-1-full.webp",
+      "cardPath": "/media/universities/ku-leuven/campus-1-card.webp",
+      "thumbPath": "/media/universities/ku-leuven/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "KU Leuven kampusi ko'rinishi",
+      "altTextRu": "Кампус KU Leuven",
+      "altTextEn": "KU Leuven campus view",
+      "caption": "Castle Arenberg, part of the Katholieke Universiteit Leuven, Belgium.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castle_Arenberg,_Katholieke_Universiteit_Leuven_adj.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "authorCredit": "Juhanson",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Belgiyaning yetakchi universiteti. Ingliz tilidagi muhandislik va biznes bakalavriati; ariza EUR 120; IELTS 6.5 / TOEFL 79; muddat 1-mart.",
+    "shortSummaryRu": "Ведущий университет Бельгии. Бакалавриат на английском (инженерия, бизнес); сбор €120; IELTS 6.5 / TOEFL 79; дедлайн 1 марта.",
+    "shortSummaryEn": "Belgium’s top research university offering English-taught Engineering Technology & Business Engineering Bachelors. App fee EUR 120; IELTS 6.5 / TOEFL 79; non-EEA deadline March 1.",
+    "languageOfInstruction": "English, Dutch",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.kuleuven.be",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://www.kuleuven.be",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

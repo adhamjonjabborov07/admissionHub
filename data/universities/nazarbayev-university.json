@@ -1,0 +1,221 @@
+{
+  "slug": "nazarbayev-university",
+  "nameUz": "Nazarboyev Universiteti (NU)",
+  "nameRu": "Назарбаев Университет (NU)",
+  "nameEn": "Nazarbayev University (NU)",
+  "country": "Kazakhstan",
+  "city": "Astana",
+  "website": "https://nu.edu.kz",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 2010,
+  "studentsCount": null,
+  "descriptionUz": "Qabul toifalari: SAT/ACT, NUET, A-level/NIS, IB Diploma, xalqaro/respublika olimpiada g‘oliblari, transfer hamda NUFYP (tayyorlov yili).",
+  "descriptionRu": "Категории абитуриентов: SAT/ACT, NUET, A-level/NIS, IB Diploma, победители олимпиад, перевод и NUFYP (программа предуниверситетской подготовки).",
+  "descriptionEn": "Applicant categories include SAT/ACT, NUET, A-level/NIS, IB Diploma, olympiad winners, transfer, and NUFYP (foundation year).",
+  "rankPosition": null,
+  "rankingName": null,
+  "rankingYear": null,
+  "rankingSourceUrl": null,
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": null,
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": null,
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": null,
+  "languageOfInstruction": "English",
+  "scholarshipsText": "Merit-based Abay Kunanbayev scholarships exist for top international applicants. Spring mid-year fee-paying intake applicants cannot compete for grants.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://nu.edu.kz",
+  "lastVerifiedAt": "2026-12-01T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://nu.edu.kz",
+      "retrievedAt": "2026-12-01",
+      "academicYear": "2026/2027",
+      "evidenceNote": "SAT/ACT category: IELTS 6.5 (6.0 each section) or TOEFL iBT 79 (R13, L12, S18, W21). NUFYP: IELTS 5.5. Spring fee-paying: IELTS 6.0 (W6.0, others 5.5). Transfer: SAT 1240 or ACT 26, GPA 2.75/4. SAT/ACT must be taken in person; note current NU rule states NO SAT superscoring."
+    },
+    "tuition": {
+      "status": "NULL",
+      "sourceUrl": "https://nu.edu.kz",
+      "retrievedAt": "2026-12-01",
+      "academicYear": null,
+      "evidenceNote": null
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://nu.edu.kz",
+      "retrievedAt": "2026-12-01",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 6.5,
+    "minTOEFL": 79,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "SAT/ACT category: IELTS 6.5 (6.0 each section) or TOEFL iBT 79 (R13, L12, S18, W21). NUFYP: IELTS 5.5. Spring fee-paying: IELTS 6.0 (W6.0, others 5.5). Transfer: SAT 1240 or ACT 26, GPA 2.75/4. SAT/ACT must be taken in person; note current NU rule states NO SAT superscoring.",
+    "requiredDocuments": [
+      "Online application via https://apply.nu.edu.kz",
+      "IELTS (6.5 overall / 6.0 sections for SAT/ACT) or TOEFL iBT (79)",
+      "In-person SAT / ACT or NUET / IB / A-level credentials",
+      "High school transcripts & identification"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://nu.edu.kz",
+    "evidenceNote": "SAT/ACT category: IELTS 6.5 (6.0 each section) or TOEFL iBT 79 (R13, L12, S18, W21). NUFYP: IELTS 5.5. Spring fee-paying: IELTS 6.0 (W6.0, others 5.5). Transfer: SAT 1240 or ACT 26, GPA 2.75/4. SAT/ACT must be taken in person; note current NU rule states NO SAT superscoring."
+  },
+  "scoreRules": [
+    {
+      "criterion": "IELTS",
+      "minValue": 6.5,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": null,
+      "sourceUrl": "https://nu.edu.kz",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum IELTS 6.5 stated on official admissions page."
+    },
+    {
+      "criterion": "TOEFL",
+      "minValue": 79,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": null,
+      "sourceUrl": "https://nu.edu.kz",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum TOEFL iBT 79 stated on official admissions page."
+    }
+  ],
+  "programs": [
+    {
+      "name": "School of Engineering & Digital Sciences (Bachelor)",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "School of Sciences & Humanities (Bachelor)",
+      "majorCategory": "Natural Sciences",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Financial Support — Last ACT Date",
+      "intake": null,
+      "academicYear": "2026/2027",
+      "opensAt": null,
+      "closesAt": "2026-11-28T00:00:00.000Z",
+      "decisionDate": null,
+      "notes": "Last ACT test date for financial-support consideration (nu.edu.kz/?p=14609).",
+      "sourceUrl": "https://nu.edu.kz"
+    },
+    {
+      "roundName": "Financial Support — Last SAT Date",
+      "intake": null,
+      "academicYear": "2026/2027",
+      "opensAt": null,
+      "closesAt": "2026-12-05T00:00:00.000Z",
+      "decisionDate": null,
+      "notes": "Last SAT test date for financial-support consideration (nu.edu.kz/?p=14609).",
+      "sourceUrl": "https://nu.edu.kz"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Ariza toifasini tanlash",
+      "titleRu": "Выбор категории поступления",
+      "titleEn": "Choose Applicant Category",
+      "descriptionUz": "SAT/ACT, NUET, IB, A-level/NIS, Olimpiada yoki NUFYP yo‘nalishini tanlang.",
+      "descriptionRu": "Выберите трек: SAT/ACT, NUET, IB, A-level/NIS, олимпиада или NUFYP.",
+      "descriptionEn": "Select admission track (SAT/ACT, NUET, IB, A-level/NIS, Olympiad, Transfer, or NUFYP) on apply.nu.edu.kz."
+    }
+  ],
+  "location": {
+    "address": "Назарбаев Университеті, 53, Қабанбай Батыр даңғылы, Нұра ауданы, Астана, 010000, Қазақстан",
+    "city": "Astana",
+    "country": "Kazakhstan",
+    "latitude": 51.092074,
+    "longitude": 71.397648,
+    "nearestAirport": "Nursultan Nazarbayev International Airport (NQZ)",
+    "gettingThereNotes": null,
+    "campusType": "URBAN",
+    "sourceUrl": "https://nu.edu.kz",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/nazarbayev-university/campus-1-full.webp",
+      "cardPath": "/media/universities/nazarbayev-university/campus-1-card.webp",
+      "thumbPath": "/media/universities/nazarbayev-university/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "Nazarbayev University (NU) kampusi ko'rinishi",
+      "altTextRu": "Кампус Nazarbayev University (NU)",
+      "altTextEn": "Nazarbayev University (NU) campus view",
+      "caption": "\"Female nude draped in a blue veil\" by Robert Demachy (1859-1936). Autochrome.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nu_drap%C3%A9_voile_bleu_cropped_R._Demachy_ca_1907-15.jpg",
+      "licenseName": "Public Domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "authorCredit": "Robert Demachy",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Qabul toifalari: SAT/ACT, NUET, A-level/NIS, IB Diploma, xalqaro/respublika olimpiada g‘oliblari, transfer hamda NUFYP (tayyorlov yili).",
+    "shortSummaryRu": "Категории абитуриентов: SAT/ACT, NUET, A-level/NIS, IB Diploma, победители олимпиад, перевод и NUFYP (программа предуниверситетской подготовки).",
+    "shortSummaryEn": "Applicant categories include SAT/ACT, NUET, A-level/NIS, IB Diploma, olympiad winners, transfer, and NUFYP (foundation year).",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://nu.edu.kz",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "foundedYear": 2010,
+    "admissionsEmail": "undergraduate_admissions@nu.edu.kz",
+    "contactAddress": "53 Kabanbay Batyr Ave, Astana 010000, Kazakhstan",
+    "sourceUrl": "https://nu.edu.kz",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  },
+  "campusLife": {
+    "housingAvailable": true,
+    "cityClimateSummary": "Continental steppe climate with cold winters (-18 to -8C) and warm summers (18 to 28C).",
+    "sourceUrl": "https://nu.edu.kz",
+    "retrievedAt": "2026-12-02T11:27:34.240Z"
+  }
+}

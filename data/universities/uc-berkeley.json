@@ -1,0 +1,263 @@
+{
+  "slug": "uc-berkeley",
+  "nameUz": "Kaliforniya Universiteti, Berkli (UC Berkeley)",
+  "nameRu": "Калифорнийский университет в Беркли (UC Berkeley)",
+  "nameEn": "University of California, Berkeley (UC Berkeley)",
+  "country": "USA",
+  "city": "Berkeley, CA",
+  "website": "https://www.berkeley.edu",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1868,
+  "studentsCount": null,
+  "descriptionUz": "Dunyodagi yetakchi davlat tadqiqot universitetlaridan biri. UC arizasi 1-oktabr – 30-noyabr oralig‘ida topshiriladi; xalqaro ariza to‘lovi $95; IELTS >= 6.5 yoki TOEFL >= 90 talab qilinadi.",
+  "descriptionRu": "Ведущий государственный исследовательский университет мира. Подача через UC Application с 1 окт по 30 нояб ($95); минимум IELTS 6.5 или TOEFL 90.",
+  "descriptionEn": "Premier US public research university. Uses the UC Application (Oct 1–Nov 30, $95 international fee); requires IELTS 6.5+ or TOEFL 90+; does not consider SAT/ACT scores.",
+  "rankPosition": 17,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": 60140,
+  "tuitionMaxUSD": 60140,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": 60140,
+  "tuitionInternationalAcademicYear": "2025/2026",
+  "livingCostUSD": null,
+  "applicationFeeUSD": 95,
+  "applicationFeeUSDAcademicYear": "2026/2027",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #17",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "2025/2026 nonresident undergraduate tuition & mandatory fees ~$60,140 (includes $39,270+ Nonresident Supplemental Tuition). Very limited institutional scholarships for international students.",
+  "financialAidAvailable": false,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://admissions.berkeley.edu/apply-to-berkeley/international-students/",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admissions.berkeley.edu/apply-to-berkeley/international-students/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "UC Berkeley is test-free for SAT/ACT; IELTS min 6.5 or TOEFL min 90 required for non-English secondary schools."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://financialaid.berkeley.edu/how-aid-works/student-budgets-cost-of-attendance/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2025/2026",
+      "evidenceNote": "Nonresident supplemental tuition + systemwide tuition/fees ~$60,140 (berkeley.edu); $95 international fee."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admissions.berkeley.edu/apply-to-berkeley/international-students/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 6.5,
+    "minTOEFL": 90,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": 3.4,
+    "minCEFR": null,
+    "otherExams": "UC system is test-free (SAT/ACT NOT considered for admission). Requires minimum 3.4 nonresident UC GPA & A-G coursework.",
+    "requiredDocuments": [
+      "UC Application (Oct 1 – Nov 30 filing window) + $95 international fee",
+      "Four Personal Insight Questions (PIQs)",
+      "Self-reported secondary coursework & grades (transcripts upon admission)",
+      "IELTS (6.5+) or TOEFL (90+) report"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://admissions.berkeley.edu/apply-to-berkeley/international-students/",
+    "evidenceNote": "UC Berkeley is test-free for SAT/ACT; IELTS min 6.5 or TOEFL min 90 required for non-English secondary schools."
+  },
+  "scoreRules": [
+    {
+      "criterion": "IELTS",
+      "minValue": 6.5,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "BERKELEY_ENG",
+      "sourceUrl": "https://admissions.berkeley.edu/apply-to-berkeley/international-students/",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum IELTS Academic overall score of 6.5."
+    },
+    {
+      "criterion": "TOEFL",
+      "minValue": 90,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "BERKELEY_ENG",
+      "sourceUrl": "https://admissions.berkeley.edu/apply-to-berkeley/international-students/",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Official UC Berkeley international admission guideline lists minimum TOEFL iBT 90."
+    }
+  ],
+  "programs": [
+    {
+      "name": "B.S. Electrical Engineering & Computer Sciences (EECS)",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Highly selective College of Engineering direct entry",
+      "programUrl": "https://admissions.berkeley.edu/apply-to-berkeley/international-students/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.S. Mechanical Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Strong Calculus & Physics",
+      "programUrl": "https://admissions.berkeley.edu/apply-to-berkeley/international-students/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.S. Business Administration (Haas)",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Global Management or Spieker Undergraduate Business",
+      "programUrl": "https://admissions.berkeley.edu/apply-to-berkeley/international-students/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.A. Data Science & Economics",
+      "majorCategory": "Natural Sciences",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "College of Computing, Data Science & Society / L&S",
+      "programUrl": "https://admissions.berkeley.edu/apply-to-berkeley/international-students/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "UC Filing Period (Single Deadline)",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "opensAt": "2026-10-01T00:00:00.000Z",
+      "closesAt": "2026-11-30T23:59:00.000Z",
+      "decisionDate": "2027-03-27T00:00:00.000Z",
+      "notes": "No early action or early decision",
+      "sourceUrl": "https://admissions.berkeley.edu/apply-to-berkeley/international-students/"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "UC Application va PIQ savollari",
+      "titleRu": "UC Application и эссе PIQ",
+      "titleEn": "Complete UC Application & PIQs",
+      "descriptionUz": "4 ta qisqa javob (PIQ) va maktab baholarini UC tizimiga kiriting.",
+      "descriptionRu": "Заполните UC Application, оценки и 4 ответа PIQ.",
+      "descriptionEn": "Complete the University of California Application including 4 Personal Insight Questions."
+    },
+    {
+      "order": 2,
+      "titleUz": "30-noyabrgacha topshirish ($95)",
+      "titleRu": "Подача до 30 ноября ($95)",
+      "titleEn": "Submit by November 30",
+      "descriptionUz": "$95 xalqaro ariza to‘lovini to‘lab arizani yuboring.",
+      "descriptionRu": "Оплатите $95 и отправьте заявку до 30 ноября.",
+      "descriptionEn": "Submit before November 30 and take IELTS 6.5 / TOEFL 90."
+    }
+  ],
+  "location": {
+    "address": "Berkeley, Alameda County, California, United States",
+    "city": "Berkeley, CA",
+    "country": "USA",
+    "latitude": 37.870839,
+    "longitude": -122.272863,
+    "nearestAirport": "Oakland (OAK) / San Francisco International (SFO)",
+    "gettingThereNotes": null,
+    "campusType": "URBAN",
+    "sourceUrl": "https://www.berkeley.edu",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/uc-berkeley/campus-1-full.webp",
+      "cardPath": "/media/universities/uc-berkeley/campus-1-card.webp",
+      "thumbPath": "/media/universities/uc-berkeley/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "University of California, Berkeley (UC Berkeley) kampusi ko'rinishi",
+      "altTextRu": "Кампус University of California, Berkeley (UC Berkeley)",
+      "altTextEn": "University of California, Berkeley (UC Berkeley) campus view",
+      "caption": "Part of Campus, UC Berkeley, CA",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:UC_Berkeley_Campus.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "authorCredit": "Ingo Weschke",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Dunyodagi yetakchi davlat tadqiqot universitetlaridan biri. UC arizasi 1-oktabr – 30-noyabr oralig‘ida topshiriladi; xalqaro ariza to‘lovi $95; IELTS >= 6.5 yoki TOEFL >= 90 talab qilinadi.",
+    "shortSummaryRu": "Ведущий государственный исследовательский университет мира. Подача через UC Application с 1 окт по 30 нояб ($95); минимум IELTS 6.5 или TOEFL 90.",
+    "shortSummaryEn": "Premier US public research university. Uses the UC Application (Oct 1–Nov 30, $95 international fee); requires IELTS 6.5+ or TOEFL 90+; does not consider SAT/ACT scores.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://admissions.berkeley.edu/apply-to-berkeley/international-students/",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "foundedYear": 1868,
+    "accreditation": "WASC Senior College and University Commission",
+    "internationalOfficeUrl": "https://internationaloffice.berkeley.edu/",
+    "contactAddress": "University of California, Berkeley, CA 94720, USA",
+    "sourceUrl": "https://admissions.berkeley.edu/apply-to-berkeley/international-students/",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  },
+  "campusLife": {
+    "housingAvailable": true,
+    "housingAcademicYear": "2025/2026",
+    "cityClimateSummary": "Mild coastal Mediterranean climate (8 to 15C winter, 15 to 23C summer).",
+    "sourceUrl": "https://admissions.berkeley.edu/apply-to-berkeley/international-students/",
+    "retrievedAt": "2026-12-02T11:27:34.240Z"
+  },
+  "essayPrompts": [
+    {
+      "title": "University of California Personal Insight Questions (Choose 4 of 8)",
+      "promptText": "Select 4 out of 8 official UC freshman prompts covering leadership, creativity, greatest talent, educational opportunity/barrier, challenge, academic passion, community service, and personal distinction.",
+      "wordLimit": 350,
+      "academicYear": "2025/2026",
+      "required": true,
+      "sourceUrl": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-freshman/personal-insight-questions.html",
+      "retrievedAt": "2026-12-02T11:32:26.169Z"
+    }
+  ]
+}

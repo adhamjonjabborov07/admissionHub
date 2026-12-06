@@ -1,0 +1,234 @@
+{
+  "slug": "ut-austin",
+  "nameUz": "Texas Universiteti, Ostin (UT Austin)",
+  "nameRu": "Техасский университет в Остине (UT Austin)",
+  "nameEn": "The University of Texas at Austin",
+  "country": "USA",
+  "city": "Austin, TX",
+  "website": "https://www.utexas.edu",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1883,
+  "studentsCount": null,
+  "descriptionUz": "Texasning bosh davlat tadqiqot universiteti. Ariza to‘lovi $90; TOEFL 79 / IELTS 6.5 / DET 115; muddatlar 15-oktabr (EA) va 1-dekabr (RD).",
+  "descriptionRu": "Флагманский государственный университет Техаса. Сбор $90; минимум TOEFL 79 / IELTS 6.5 / DET 115; дедлайны 15 окт и 1 дек.",
+  "descriptionEn": "Flagship Texas public research university. International app fee $90; TOEFL 79 / IELTS 6.5 / DET 115 minimums; EA Oct 15, RD Dec 1.",
+  "rankPosition": 68,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": 90,
+  "applicationFeeUSDAcademicYear": "2026/2027",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #68",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "$90 nonrefundable international fee verified on utexas.edu; nonresident tuition rates published per college on onestop.utexas.edu.",
+  "financialAidAvailable": false,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://admissions.utexas.edu/apply/international-students/",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admissions.utexas.edu/apply/international-students/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "TOEFL min 79, IELTS min 6.5, DET min 115 verified on admissions.utexas.edu."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admissions.utexas.edu/apply/international-students/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "App fee $90 and Texas One Stop tuition rate tables verified on utexas.edu."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admissions.utexas.edu/apply/international-students/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 6.5,
+    "minTOEFL": 79,
+    "minDuolingo": 115,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "SAT/ACT requirements apply; official English scores mandatory for non-exempt countries.",
+    "requiredDocuments": [
+      "ApplyTexas / Common App + $90 fee",
+      "Translated transcripts & course evaluation",
+      "TOEFL 79 / IELTS 6.5 / DET 115"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://admissions.utexas.edu/apply/international-students/",
+    "evidenceNote": "TOEFL min 79, IELTS min 6.5, DET min 115 verified on admissions.utexas.edu."
+  },
+  "scoreRules": [
+    {
+      "criterion": "IELTS",
+      "minValue": 6.5,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "UTEXAS_ENG",
+      "sourceUrl": "https://admissions.utexas.edu/apply/international-students/",
+      "academicYear": "2026/2027",
+      "evidenceNote": "IELTS Academic minimum 6.5."
+    },
+    {
+      "criterion": "TOEFL",
+      "minValue": 79,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "UTEXAS_ENG",
+      "sourceUrl": "https://admissions.utexas.edu/apply/international-students/",
+      "academicYear": "2026/2027",
+      "evidenceNote": "TOEFL iBT minimum 79 (4 on revised scale)."
+    },
+    {
+      "criterion": "DUOLINGO",
+      "minValue": 115,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "UTEXAS_ENG",
+      "sourceUrl": "https://admissions.utexas.edu/apply/international-students/",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Duolingo English Test minimum 115."
+    }
+  ],
+  "programs": [
+    {
+      "name": "B.S. Computer Science (Turing Scholars)",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://admissions.utexas.edu/apply/international-students/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.S. Petroleum & Aerospace Engineering (Cockrell)",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://admissions.utexas.edu/apply/international-students/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.B.A. Finance & Accounting (McCombs)",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://admissions.utexas.edu/apply/international-students/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Early Action",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2026-10-15T23:59:00.000Z",
+      "decisionDate": "2027-01-15T00:00:00.000Z",
+      "notes": "Materials due Oct 22",
+      "sourceUrl": "https://admissions.utexas.edu/apply/international-students/"
+    },
+    {
+      "roundName": "Regular Decision",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2026-12-01T23:59:00.000Z",
+      "decisionDate": "2027-02-15T00:00:00.000Z",
+      "notes": "Materials due Dec 10",
+      "sourceUrl": "https://admissions.utexas.edu/apply/international-students/"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Rasmiy talablarni tekshirish va ariza topshirish",
+      "titleRu": "Проверка требований и подача заявки",
+      "titleEn": "Verify Official Criteria & Submit Application",
+      "descriptionUz": "The University of Texas at Austin rasmiy qabul portalidan hujjatlar ro‘yxati, til sertifikati va muddatlarni tekshirib onlayn topshiring.",
+      "descriptionRu": "Проверьте требования к документам, языковым тестам и дедлайнам на официальном портале The University of Texas at Austin и подайте заявку.",
+      "descriptionEn": "Confirm programme prerequisites, language proficiency, and deadlines directly on The University of Texas at Austin's official portal before applying."
+    }
+  ],
+  "location": {
+    "address": "Austin, Travis County, Texas, United States",
+    "city": "Austin, TX",
+    "country": "USA",
+    "latitude": 30.264926,
+    "longitude": -97.747409,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.utexas.edu",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/ut-austin/campus-1-full.webp",
+      "cardPath": "/media/universities/ut-austin/campus-1-card.webp",
+      "thumbPath": "/media/universities/ut-austin/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "The University of Texas at Austin kampusi ko'rinishi",
+      "altTextRu": "Кампус The University of Texas at Austin",
+      "altTextEn": "The University of Texas at Austin campus view",
+      "caption": "The University of Texas at Austin Brackenridge Apartment Complex in Austin, Texas, United States.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brackenridge_apts_austin_tx.jpg",
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "authorCredit": "Larry D. Moore",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Texasning bosh davlat tadqiqot universiteti. Ariza to‘lovi $90; TOEFL 79 / IELTS 6.5 / DET 115; muddatlar 15-oktabr (EA) va 1-dekabr (RD).",
+    "shortSummaryRu": "Флагманский государственный университет Техаса. Сбор $90; минимум TOEFL 79 / IELTS 6.5 / DET 115; дедлайны 15 окт и 1 дек.",
+    "shortSummaryEn": "Flagship Texas public research university. International app fee $90; TOEFL 79 / IELTS 6.5 / DET 115 minimums; EA Oct 15, RD Dec 1.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://admissions.utexas.edu/apply/international-students/",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://admissions.utexas.edu/apply/international-students/",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

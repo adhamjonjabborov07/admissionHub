@@ -1,0 +1,230 @@
+{
+  "slug": "hku",
+  "nameUz": "Gonkong Universiteti (HKU)",
+  "nameRu": "Гонконгский университет (HKU)",
+  "nameEn": "The University of Hong Kong (HKU)",
+  "country": "Hong Kong SAR",
+  "city": "Hong Kong",
+  "website": "https://www.hku.hk",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1911,
+  "studentsCount": null,
+  "descriptionUz": "Gonkongning eng nufuzli ingliz tilli universiteti. 2027/28 non-local o‘quv to‘lovi HK$250,000–280,000 (MBBS HK$590,000); IELTS 6.5 (W/S >= 6.0) talab qilinadi.",
+  "descriptionRu": "Ведущий англоязычный университет Гонконга. Контракт для иностранцев в 2027/28: HK$250,000–280,000 (MBBS HK$590,000); IELTS 6.5 (мин. 6.0 по письму и речи).",
+  "descriptionEn": "Flagship English-medium research university in Hong Kong. Publishes 2027/28 non-local tuition (HK$250,000–280,000) and strict IELTS 6.5 / TOEFL requirements.",
+  "rankPosition": 11,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2027/2028",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": "2027/2028",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #11",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "2027/28 Tuition (HKD, USD not published): Non-STEM HK$250,000/yr; STEM HK$280,000/yr; MBBS/BDS HK$590,000/yr. App fee: HK$780. Entrance Scholarships for International Students.",
+  "financialAidAvailable": true,
+  "academicYear": "2027/2028",
+  "sourceUrl": "https://admissions.hku.hk/apply/international-qualifications",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2027/2028",
+      "evidenceNote": "IELTS 6.5 (Writing & Speaking >= 6.0) or legacy TOEFL 95 (W/S >= 25); DET/home editions not accepted."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admissions.hku.hk/fees-and-scholarships/fees",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2027/2028",
+      "evidenceNote": "2027/28 HK$250,000 (Non-STEM), HK$280,000 (STEM), HK$590,000 (MBBS); App fee HK$780 per hku.hk."
+    },
+    "deadlines": {
+      "status": "NULL",
+      "sourceUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2027/2028",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 6.5,
+    "minTOEFL": 95,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "IB / GCE A-Level / SAT+AP or recognized national qualifications; IELTS Online & TOEFL Home Edition not accepted.",
+    "requiredDocuments": [
+      "HKU Online Non-Local Application + HK$780 fee",
+      "Official/predicted secondary transcripts & board results",
+      "IELTS Academic (6.5) or TOEFL iBT (95) single-attempt score report",
+      "Personal statement & academic reference"
+    ],
+    "academicYear": "2027/2028",
+    "sourceUrl": "https://admissions.hku.hk/apply/international-qualifications",
+    "evidenceNote": "IELTS 6.5 (Writing & Speaking >= 6.0) or legacy TOEFL 95 (W/S >= 25); DET/home editions not accepted."
+  },
+  "scoreRules": [
+    {
+      "criterion": "IELTS",
+      "minValue": 6.5,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "HKU_ENG",
+      "sourceUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "academicYear": "2027/2028",
+      "evidenceNote": "Overall 6.5 with no less than 6.0 in Writing and Speaking in the same sitting."
+    },
+    {
+      "criterion": "TOEFL",
+      "minValue": 95,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "HKU_ENG",
+      "sourceUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "academicYear": "2027/2028",
+      "evidenceNote": "Legacy TOEFL iBT min 95 (min 25 in Writing & Speaking); updated scale 5.0."
+    }
+  ],
+  "programs": [
+    {
+      "name": "BEng/BASc Computer Science & AI",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "HK$280,000/yr HKD (2027/28) + strong Math",
+      "programUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "BBA International Business & Global Management",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "HK$250,000/yr HKD (2027/28)",
+      "programUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "BEng Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "HK$280,000/yr HKD (2027/28)",
+      "programUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "MBBS Bachelor of Medicine",
+      "majorCategory": "Medicine",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "HK$590,000/yr HKD (2027/28) + interview",
+      "programUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Til va akademik talablar",
+      "titleRu": "Язык и квалификации",
+      "titleEn": "Meet Qualification & English Rules",
+      "descriptionUz": "IELTS 6.5 (W/S >= 6.0) va xalqaro diplom talablarini tekshiring.",
+      "descriptionRu": "Сдайте IELTS 6.5 (письмо/речь >= 6.0) или TOEFL 95.",
+      "descriptionEn": "Verify non-local qualification requirements and single-sitting IELTS/TOEFL score."
+    },
+    {
+      "order": 2,
+      "titleUz": "Onlayn ariza (HK$780)",
+      "titleRu": "Заявка онлайн (HK$780)",
+      "titleEn": "Apply via HKU Portal",
+      "descriptionUz": "HKU portalida ariza topshiring va 5 tagacha yo‘nalish tanlang.",
+      "descriptionRu": "Подайте заявку на портале HKU с оплатой HK$780.",
+      "descriptionEn": "Submit HKU non-local application and pay HK$780 fee."
+    }
+  ],
+  "location": {
+    "address": "香港 Hong Kong, 中国",
+    "city": "Hong Kong",
+    "country": "Hong Kong SAR",
+    "latitude": 22.281833,
+    "longitude": 114.158283,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.hku.hk",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/hku/campus-1-full.webp",
+      "cardPath": "/media/universities/hku/campus-1-card.webp",
+      "thumbPath": "/media/universities/hku/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "The University of Hong Kong (HKU) kampusi ko'rinishi",
+      "altTextRu": "Кампус The University of Hong Kong (HKU)",
+      "altTextEn": "The University of Hong Kong (HKU) campus view",
+      "caption": "香港大學(梅堂及儀禮堂) The University of Hong Kong (Eliot Hall &amp; Meng Wah Complex)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_University_of_Hong_Kong.jpg",
+      "licenseName": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "authorCredit": "Baycrest",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Gonkongning eng nufuzli ingliz tilli universiteti. 2027/28 non-local o‘quv to‘lovi HK$250,000–280,000 (MBBS HK$590,000); IELTS 6.5 (W/S >= 6.0) talab qilinadi.",
+    "shortSummaryRu": "Ведущий англоязычный университет Гонконга. Контракт для иностранцев в 2027/28: HK$250,000–280,000 (MBBS HK$590,000); IELTS 6.5 (мин. 6.0 по письму и речи).",
+    "shortSummaryEn": "Flagship English-medium research university in Hong Kong. Publishes 2027/28 non-local tuition (HK$250,000–280,000) and strict IELTS 6.5 / TOEFL requirements.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://admissions.hku.hk/apply/international-qualifications",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://admissions.hku.hk/apply/international-qualifications",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

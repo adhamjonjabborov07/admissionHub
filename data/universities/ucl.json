@@ -1,0 +1,228 @@
+{
+  "slug": "ucl",
+  "nameUz": "London Universitet Kolleji (UCL)",
+  "nameRu": "Университетский колледж Лондона (UCL)",
+  "nameEn": "University College London (UCL)",
+  "country": "UK",
+  "city": "London",
+  "website": "https://www.ucl.ac.uk",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1826,
+  "studentsCount": null,
+  "descriptionUz": "London markazidagi yirik tadqiqot universiteti. UCAS orqali 13-yanvargacha teng ko‘rib chiqish muddati; ingliz tili darajalari Level 1 (IELTS 6.5) dan Level 5 gacha.",
+  "descriptionRu": "Крупнейший исследовательский университет в центре Лондона. Заявки через UCAS до 13 января (Equal Consideration); требования по IELTS от 6.5 до 7.0+.",
+  "descriptionEn": "Global multidisciplinary university in central London. Applies via UCAS with Equal Consideration on Jan 13 (Med Oct 15) and tiered English requirements from IELTS 6.5 (Level 1) upwards.",
+  "rankPosition": 9,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": null,
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #9",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "Overseas fees fixed per cohort in GBP (varies by programme). UCL Global Undergraduate Scholarship supports international students from low-income backgrounds.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.ucl.ac.uk/prospective-students/undergraduate",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.ucl.ac.uk/prospective-students/undergraduate/how-apply/english-language-requirements",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "English Level 1 = IELTS 6.5 (min 6.0); Level 2 = 7.0 (min 6.5); Level 3 = 7.0 (6.5 R/W, 7.0 L/S)."
+    },
+    "tuition": {
+      "status": "NULL",
+      "sourceUrl": "https://www.ucl.ac.uk/prospective-students/undergraduate",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Cohort-guaranteed overseas fees published in GBP per programme."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.ucl.ac.uk/prospective-students/undergraduate/how-apply",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 6.5,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "UCAT for Medicine; LNAT for Law; STEP/STAT for selected Mathematics/Computer Science tracks.",
+    "requiredDocuments": [
+      "UCAS online application",
+      "Predicted/final A-Level, IB, or international foundation credentials",
+      "Personal statement & teacher reference",
+      "IELTS Academic (Level 1: 6.5+ to Level 5)"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.ucl.ac.uk/prospective-students/undergraduate/how-apply/english-language-requirements",
+    "evidenceNote": "English Level 1 = IELTS 6.5 (min 6.0); Level 2 = 7.0 (min 6.5); Level 3 = 7.0 (6.5 R/W, 7.0 L/S)."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "BSc/MEng Computer Science",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "High Math + Level 2/3 English",
+      "programUrl": "https://www.ucl.ac.uk/prospective-students/undergraduate",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "BSc Economics",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Mathematics prerequisite",
+      "programUrl": "https://www.ucl.ac.uk/prospective-students/undergraduate",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "LLB Law",
+      "majorCategory": "Law",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "LNAT required",
+      "programUrl": "https://www.ucl.ac.uk/prospective-students/undergraduate",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "BSc Architecture (Bartlett)",
+      "majorCategory": "Arts & Design",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Design portfolio & task required",
+      "programUrl": "https://www.ucl.ac.uk/prospective-students/undergraduate",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "UCAS Medicine (A100)",
+      "intake": "September 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2026-10-15T18:00:00.000Z",
+      "decisionDate": null,
+      "notes": "Medicine early deadline",
+      "sourceUrl": "https://www.ucl.ac.uk/prospective-students/undergraduate/how-apply"
+    },
+    {
+      "roundName": "UCAS Equal Consideration",
+      "intake": "September 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2027-01-13T18:00:00.000Z",
+      "decisionDate": null,
+      "notes": "Standard undergraduate courses",
+      "sourceUrl": "https://www.ucl.ac.uk/prospective-students/undergraduate/how-apply"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Kurs darajasini tekshirish",
+      "titleRu": "Проверка требований курса",
+      "titleEn": "Check Country & English Level",
+      "descriptionUz": "Yo‘nalish sahifasida Level 1–5 ingliz tili va fan talablarini tekshiring.",
+      "descriptionRu": "Уточните уровень английского (Level 1–5) и вступительные требования.",
+      "descriptionEn": "Confirm UCL English Level and international qualification eligibility."
+    },
+    {
+      "order": 2,
+      "titleUz": "UCAS orqali ariza",
+      "titleRu": "Заявка через UCAS",
+      "titleEn": "Submit via UCAS",
+      "descriptionUz": "13-yanvargacha (Tibbiyot uchun 15-oktabr) UCAS arizasini yuboring.",
+      "descriptionRu": "Отправьте заявку UCAS до 13 января (медицина — до 15 октября).",
+      "descriptionEn": "Apply via UCAS ahead of the October 15 or January 13 deadline."
+    }
+  ],
+  "location": {
+    "address": "University College London, Howland Street, Fitzrovia, London Borough of Camden, Greater London, England, W1T 4AY, United Kingdom",
+    "city": "London",
+    "country": "UK",
+    "latitude": 51.524203,
+    "longitude": -0.133001,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.ucl.ac.uk",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/ucl/campus-1-full.webp",
+      "cardPath": "/media/universities/ucl/campus-1-card.webp",
+      "thumbPath": "/media/universities/ucl/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "University College London (UCL) kampusi ko'rinishi",
+      "altTextRu": "Кампус University College London (UCL)",
+      "altTextEn": "University College London (UCL) campus view",
+      "caption": "London Colney: University College London (UCL) sports ground Three sprinklers are ensuring the grass is in fine condition at UCL's sports ground off Bell Lane. This image was taken from the public footpath along the site",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:London_Colney,_University_College_London_(UCL)_sports_ground_-_geograph.org.uk_-_1386371.jpg",
+      "licenseName": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "authorCredit": "Nigel Cox",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "London markazidagi yirik tadqiqot universiteti. UCAS orqali 13-yanvargacha teng ko‘rib chiqish muddati; ingliz tili darajalari Level 1 (IELTS 6.5) dan Level 5 gacha.",
+    "shortSummaryRu": "Крупнейший исследовательский университет в центре Лондона. Заявки через UCAS до 13 января (Equal Consideration); требования по IELTS от 6.5 до 7.0+.",
+    "shortSummaryEn": "Global multidisciplinary university in central London. Applies via UCAS with Equal Consideration on Jan 13 (Med Oct 15) and tiered English requirements from IELTS 6.5 (Level 1) upwards.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.ucl.ac.uk/prospective-students/undergraduate",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://www.ucl.ac.uk/prospective-students/undergraduate",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "slug": "inha-tashkent",
+  "nameUz": "Toshkentdagi Inha Universiteti (IUT)",
+  "nameRu": "Университет Инха в Ташкенте (IUT)",
+  "nameEn": "Inha University in Tashkent (IUT)",
+  "country": "Uzbekistan",
+  "city": "Tashkent",
+  "website": "https://inha.uz",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 2014,
+  "studentsCount": null,
+  "descriptionUz": "SOCIE (IT va muhandislik) va SBL (biznes va logistika) bakalavriat dasturlarini taklif etadi. Kirish fanlari: SOCIE uchun matematika + fizika, SBL uchun matematika.",
+  "descriptionRu": "Предлагает программы бакалавриата SOCIE (ИТ и инженерия) и SBL (бизнес и логистика). Вступительные предметы: математика + физика (SOCIE), математика (SBL).",
+  "descriptionEn": "Offers Bachelor’s programs in SOCIE (IT/engineering) and SBL (business). Entrance subjects: SOCIE requires math + physics, SBL requires math.",
+  "rankPosition": null,
+  "rankingName": null,
+  "rankingYear": null,
+  "rankingSourceUrl": null,
+  "tuitionMinUSD": 5000,
+  "tuitionMaxUSD": 5250,
+  "tuitionDomesticUZS": 40400000,
+  "tuitionDomesticAcademicYear": "2025/2026",
+  "tuitionInternationalUSD": 5000,
+  "tuitionInternationalAcademicYear": "2025/2026",
+  "livingCostUSD": null,
+  "applicationFeeUSD": 20,
+  "applicationFeeUSDAcademicYear": "2025/2026",
+  "applicationFeeUZS": 200000,
+  "applicationFeeUZSAcademicYear": "2025/2026",
+  "acceptanceRatePercent": null,
+  "worldRankingNote": null,
+  "languageOfInstruction": "English",
+  "scholarshipsText": "2025/2026 domestic tuition: SOCIE 40,400,000 UZS/yr, SBL 42,300,000 UZS/yr; international: $5,000 (SOCIE) / $5,250 (SBL). Page also lists $4,000 labelled 2026/2027 (confirm row applicability on inha.uz/admissions/tuitions/). Government grant covers 100% for top-ranked contract students of Korean Program; academic scholarships exist (inha.uz/admissions/scholarships/).",
+  "financialAidAvailable": true,
+  "academicYear": "2025/2026",
+  "sourceUrl": "https://inha.uz/admissions/tuitions/",
+  "lastVerifiedAt": "2026-12-01T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "NULL",
+      "sourceUrl": "https://inha.uz/admissions/tuitions/",
+      "retrievedAt": "2026-12-01",
+      "academicYear": "2025/2026",
+      "evidenceNote": "Entrance subjects: SOCIE (Math + Physics), SBL (Math). OUTDATED/UNCONFIRMED (2022 doc only): min IELTS 5.0 (SOCIE) / 5.5 (SBL) — re-verify on current guideline. Application fee 200,000 UZS ($20) confirmed on foundation admissions guideline."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://inha.uz/admissions/tuitions/",
+      "retrievedAt": "2026-12-01",
+      "academicYear": "2025/2026",
+      "evidenceNote": null
+    },
+    "deadlines": {
+      "status": "NULL",
+      "sourceUrl": null,
+      "retrievedAt": "2026-12-01",
+      "academicYear": "2025/2026",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": null,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "Entrance subjects: SOCIE (Math + Physics), SBL (Math). OUTDATED/UNCONFIRMED (2022 doc only): min IELTS 5.0 (SOCIE) / 5.5 (SBL) — re-verify on current guideline. Application fee 200,000 UZS ($20) confirmed on foundation admissions guideline.",
+    "requiredDocuments": [
+      "Online application & non-refundable fee (200,000 UZS / $20)",
+      "Passport / ID copy",
+      "High school / lyceum diploma or certificate",
+      "English proficiency certificate (verify current minimum on inha.uz)"
+    ],
+    "academicYear": "2025/2026",
+    "sourceUrl": "https://inha.uz/admissions/tuitions/",
+    "evidenceNote": "Entrance subjects: SOCIE (Math + Physics), SBL (Math). OUTDATED/UNCONFIRMED (2022 doc only): min IELTS 5.0 (SOCIE) / 5.5 (SBL) — re-verify on current guideline. Application fee 200,000 UZS ($20) confirmed on foundation admissions guideline."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "SOCIE — Computer Science & Engineering",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2025/2026",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "SBL — Business and Logistics",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2025/2026",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Onlayn ariza va to‘lov",
+      "titleRu": "Онлайн-заявка и оплата взноса",
+      "titleEn": "Online Application & Fee",
+      "descriptionUz": "Ariza topshirib, qaytarilmaydigan 200,000 UZS ($20) to‘lovni amalga oshiring.",
+      "descriptionRu": "Подайте заявку и оплатите невозвратный сбор 200 000 сум ($20).",
+      "descriptionEn": "Submit online application and pay non-refundable UZS 200,000 / USD 20 fee."
+    },
+    {
+      "order": 2,
+      "titleUz": "Kirish imtihonlari",
+      "titleRu": "Вступительные экзамены",
+      "titleEn": "Entrance Examinations",
+      "descriptionUz": "SOCIE uchun matematika va fizika, SBL uchun matematika imtihonini topshiring.",
+      "descriptionRu": "Сдайте математику и физику (SOCIE) или математику (SBL).",
+      "descriptionEn": "Take Math + Physics for SOCIE or Math for SBL."
+    }
+  ],
+  "location": {
+    "address": "Toshkent, 100000, Oʻzbekiston",
+    "city": "Tashkent",
+    "country": "Uzbekistan",
+    "latitude": 41.312336,
+    "longitude": 69.278708,
+    "nearestAirport": "Tashkent International Airport (TAS)",
+    "gettingThereNotes": null,
+    "campusType": "URBAN",
+    "sourceUrl": "https://inha.uz",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/inha-tashkent/campus-1-full.webp",
+      "cardPath": "/media/universities/inha-tashkent/campus-1-card.webp",
+      "thumbPath": "/media/universities/inha-tashkent/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "Inha University in Tashkent (IUT) kampusi ko'rinishi",
+      "altTextRu": "Кампус Inha University in Tashkent (IUT)",
+      "altTextEn": "Inha University in Tashkent (IUT) campus view",
+      "caption": "official signature of Inha University Tashkent",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Signature-IUT.png",
+      "licenseName": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "authorCredit": "Inha University Tashkent adinistration",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "SOCIE (IT va muhandislik) va SBL (biznes va logistika) bakalavriat dasturlarini taklif etadi. Kirish fanlari: SOCIE uchun matematika + fizika, SBL uchun matematika.",
+    "shortSummaryRu": "Предлагает программы бакалавриата SOCIE (ИТ и инженерия) и SBL (бизнес и логистика). Вступительные предметы: математика + физика (SOCIE), математика (SBL).",
+    "shortSummaryEn": "Offers Bachelor’s programs in SOCIE (IT/engineering) and SBL (business). Entrance subjects: SOCIE requires math + physics, SBL requires math.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://inha.uz/admissions/tuitions/",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "foundedYear": 2014,
+    "admissionsEmail": "admissions@inha.uz",
+    "admissionsPhone": "+998 71 289 99 94",
+    "contactAddress": "9 Ziyolilar Street, Mirzo Ulugbek District, Tashkent 100170, Uzbekistan",
+    "sourceUrl": "https://inha.uz/admissions/tuitions/",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  },
+  "campusLife": {
+    "housingAvailable": true,
+    "cityClimateSummary": "Continental climate (-2 to 8C winter, 22 to 36C summer).",
+    "sourceUrl": "https://inha.uz/admissions/tuitions/",
+    "retrievedAt": "2026-12-02T11:27:34.240Z"
+  }
+}

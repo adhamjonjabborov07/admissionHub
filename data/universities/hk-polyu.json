@@ -1,0 +1,203 @@
+{
+  "slug": "hk-polyu",
+  "nameUz": "Gonkong Politexnika Universiteti (PolyU)",
+  "nameRu": "Гонконгский политехнический университет (PolyU)",
+  "nameEn": "The Hong Kong Polytechnic University (PolyU)",
+  "country": "Hong Kong SAR",
+  "city": "Hong Kong",
+  "website": "https://www.polyu.edu.hk",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1937,
+  "studentsCount": null,
+  "descriptionUz": "Gonkongning amaliy fanlar universiteti. 2026/27 kontrakt HK$240,000/yil, ariza to‘lovi HK$600; IELTS 6.0 / TOEFL 80.",
+  "descriptionRu": "Прикладной университет в Гонконге. Контракт HK$240,000/год, сбор HK$600; IELTS 6.0 или TOEFL 80.",
+  "descriptionEn": "Applied research university in Hong Kong. 2026/27 non-local tuition HK$240,000/yr; app fee HK$600; IELTS 6.0 / TOEFL 80.",
+  "rankPosition": 54,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": null,
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #54",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "2026/27 HKD (polyu.edu.hk): Tuition HK$240,000/yr; App fee HK$600. PolyU Entry Scholarships for outstanding non-local students.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.polyu.edu.hk",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.polyu.edu.hk",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "IELTS 6.0 or TOEFL 80 (4.5 revised) in single sitting verified on polyu.edu.hk."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.polyu.edu.hk",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "HK$240,000/yr and HK$600 fee verified on polyu.edu.hk."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.polyu.edu.hk",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 6,
+    "minTOEFL": 80,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "Recognized international secondary qualification (IB/A-Level/SAT+AP/National diploma).",
+    "requiredDocuments": [
+      "PolyU eAdmission application + HK$600 fee",
+      "High school transcripts",
+      "IELTS 6.0 or TOEFL 80"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.polyu.edu.hk",
+    "evidenceNote": "IELTS 6.0 or TOEFL 80 (4.5 revised) in single sitting verified on polyu.edu.hk."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "BSc (Hons) Computing / Data Science & AI",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.polyu.edu.hk",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "BEng (Hons) Mechanical & Civil Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.polyu.edu.hk",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "BA (Hons) Design",
+      "majorCategory": "Arts & Design",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.polyu.edu.hk",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Early Round",
+      "intake": "September 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2026-11-17T23:59:00.000Z",
+      "decisionDate": null,
+      "notes": "Priority review",
+      "sourceUrl": "https://www.polyu.edu.hk"
+    },
+    {
+      "roundName": "Main Round",
+      "intake": "September 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2027-02-11T23:59:00.000Z",
+      "decisionDate": null,
+      "notes": "Main round",
+      "sourceUrl": "https://www.polyu.edu.hk"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Rasmiy talablarni tekshirish va ariza topshirish",
+      "titleRu": "Проверка требований и подача заявки",
+      "titleEn": "Verify Official Criteria & Submit Application",
+      "descriptionUz": "The Hong Kong Polytechnic University (PolyU) rasmiy qabul portalidan hujjatlar ro‘yxati, til sertifikati va muddatlarni tekshirib onlayn topshiring.",
+      "descriptionRu": "Проверьте требования к документам, языковым тестам и дедлайнам на официальном портале The Hong Kong Polytechnic University (PolyU) и подайте заявку.",
+      "descriptionEn": "Confirm programme prerequisites, language proficiency, and deadlines directly on The Hong Kong Polytechnic University (PolyU)'s official portal before applying."
+    }
+  ],
+  "location": {
+    "address": "香港 Hong Kong, 中国",
+    "city": "Hong Kong",
+    "country": "Hong Kong SAR",
+    "latitude": 22.281833,
+    "longitude": 114.158283,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.polyu.edu.hk",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/hk-polyu/campus-1-full.webp",
+      "cardPath": "/media/universities/hk-polyu/campus-1-card.webp",
+      "thumbPath": "/media/universities/hk-polyu/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "The Hong Kong Polytechnic University (PolyU) kampusi ko'rinishi",
+      "altTextRu": "Кампус The Hong Kong Polytechnic University (PolyU)",
+      "altTextEn": "The Hong Kong Polytechnic University (PolyU) campus view",
+      "caption": "Caffe HABITU in Hong Kong Polytechnic University",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Polytechnic_University_Caffe_HABITU.jpg",
+      "licenseName": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "authorCredit": "Wing1990hk",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Gonkongning amaliy fanlar universiteti. 2026/27 kontrakt HK$240,000/yil, ariza to‘lovi HK$600; IELTS 6.0 / TOEFL 80.",
+    "shortSummaryRu": "Прикладной университет в Гонконге. Контракт HK$240,000/год, сбор HK$600; IELTS 6.0 или TOEFL 80.",
+    "shortSummaryEn": "Applied research university in Hong Kong. 2026/27 non-local tuition HK$240,000/yr; app fee HK$600; IELTS 6.0 / TOEFL 80.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.polyu.edu.hk",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://www.polyu.edu.hk",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

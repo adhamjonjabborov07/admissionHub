@@ -1,0 +1,195 @@
+{
+  "slug": "kfupm",
+  "nameUz": "Qirol Fahd Neft va Minerallar Universiteti (KFUPM)",
+  "nameRu": "Университет нефти и минералов им. короля Фахда (KFUPM)",
+  "nameEn": "King Fahd University of Petroleum & Minerals (KFUPM)",
+  "country": "Saudi Arabia",
+  "city": "Dhahran",
+  "website": "https://www.kfupm.edu.sa",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1963,
+  "studentsCount": null,
+  "descriptionUz": "Saudiya Arabistonining yetakchi muhandislik universiteti (ingliz tilida). Xalqaro SAT trekida SAT >= 1350 va matematika testi bor; qabul qilinganlarga to‘liq grant (kontrakt bepul + yotoqxona + stipendiya).",
+  "descriptionRu": "Ведущий инженерный вуз Саудовской Аравии (на английском). Для иностранцев по SAT: минимум 1350 + тест по математике; полная стипендия.",
+  "descriptionEn": "Saudi Arabia’s top engineering university (instruction in English). International SAT track requires SAT >= 1350 + KFUPM Math test; admitted international students receive full tuition waiver + housing + stipend.",
+  "rankPosition": 67,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": 0,
+  "tuitionMaxUSD": 0,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": 0,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": null,
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #67",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "SAT Track international admits from abroad receive FULL scholarship on kfupm.edu.sa (waiving SAR 20,000/yr tuition, free housing, monthly stipend, textbooks & healthcare).",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.kfupm.edu.sa",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.kfupm.edu.sa",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "SAT minimum 1350 + natural sciences high school track + KFUPM math test verified on kfupm.edu.sa."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.kfupm.edu.sa",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "SAR 20,000/yr tuition waived 100% by full international scholarship verified on kfupm.edu.sa."
+    },
+    "deadlines": {
+      "status": "NULL",
+      "sourceUrl": "https://www.kfupm.edu.sa",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": null,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": 1350,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "SAT min 1350 (sent via College Board) + mandatory KFUPM online math assessment; ISEF winners track also eligible.",
+    "requiredDocuments": [
+      "KFUPM Online Application",
+      "High school transcripts (Natural Sciences track)",
+      "Official SAT score (min 1350) + Passport"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.kfupm.edu.sa",
+    "evidenceNote": "SAT minimum 1350 + natural sciences high school track + KFUPM math test verified on kfupm.edu.sa."
+  },
+  "scoreRules": [
+    {
+      "criterion": "SAT",
+      "minValue": 1350,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "KFUPM_SAT",
+      "sourceUrl": "https://www.kfupm.edu.sa",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Official KFUPM SAT Track states minimum SAT 1350 plus math assessment."
+    }
+  ],
+  "programs": [
+    {
+      "name": "B.S. Petroleum & Chemical Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.kfupm.edu.sa",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.S. Computer Science & AI",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.kfupm.edu.sa",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.S. Mechanical & Electrical Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.kfupm.edu.sa",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Rasmiy talablarni tekshirish va ariza topshirish",
+      "titleRu": "Проверка требований и подача заявки",
+      "titleEn": "Verify Official Criteria & Submit Application",
+      "descriptionUz": "King Fahd University of Petroleum & Minerals (KFUPM) rasmiy qabul portalidan hujjatlar ro‘yxati, til sertifikati va muddatlarni tekshirib onlayn topshiring.",
+      "descriptionRu": "Проверьте требования к документам, языковым тестам и дедлайнам на официальном портале King Fahd University of Petroleum & Minerals (KFUPM) и подайте заявку.",
+      "descriptionEn": "Confirm programme prerequisites, language proficiency, and deadlines directly on King Fahd University of Petroleum & Minerals (KFUPM)'s official portal before applying."
+    }
+  ],
+  "location": {
+    "address": "Burger King, Academic Belt Road, جامعة الملك فهد للبترول والمعادن, الظهران, الدمام, محافظة الدمام, المنطقة الشرقية, 34464, السعودية",
+    "city": "Dhahran",
+    "country": "Saudi Arabia",
+    "latitude": 26.314286,
+    "longitude": 50.148016,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.kfupm.edu.sa",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/kfupm/campus-1-full.webp",
+      "cardPath": "/media/universities/kfupm/campus-1-card.webp",
+      "thumbPath": "/media/universities/kfupm/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "King Fahd University of Petroleum & Minerals (KFUPM) kampusi ko'rinishi",
+      "altTextRu": "Кампус King Fahd University of Petroleum & Minerals (KFUPM)",
+      "altTextEn": "King Fahd University of Petroleum & Minerals (KFUPM) campus view",
+      "caption": "King Fahd University of Petroleum and Minerals, January 2021",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KFUPM.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "authorCredit": "Ahmed",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Saudiya Arabistonining yetakchi muhandislik universiteti (ingliz tilida). Xalqaro SAT trekida SAT >= 1350 va matematika testi bor; qabul qilinganlarga to‘liq grant (kontrakt bepul + yotoqxona + stipendiya).",
+    "shortSummaryRu": "Ведущий инженерный вуз Саудовской Аравии (на английском). Для иностранцев по SAT: минимум 1350 + тест по математике; полная стипендия.",
+    "shortSummaryEn": "Saudi Arabia’s top engineering university (instruction in English). International SAT track requires SAT >= 1350 + KFUPM Math test; admitted international students receive full tuition waiver + housing + stipend.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.kfupm.edu.sa",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://www.kfupm.edu.sa",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

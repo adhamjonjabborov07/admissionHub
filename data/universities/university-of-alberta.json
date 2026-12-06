@@ -1,0 +1,194 @@
+{
+  "slug": "university-of-alberta",
+  "nameUz": "Alberta Universiteti (University of Alberta)",
+  "nameRu": "Альбертский университет (University of Alberta)",
+  "nameEn": "University of Alberta",
+  "country": "Canada",
+  "city": "Edmonton",
+  "website": "https://www.ualberta.ca",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1908,
+  "studentsCount": null,
+  "descriptionUz": "Kanadaning Edmonton shahridagi tadqiqot universiteti (AI va muhandislik). Kuzgi qabul muddati 1-mart; qat’iy CAD kontrakt kafolati.",
+  "descriptionRu": "Крупный исследовательский университет Канады (Эдмонтон). Дедлайн 1 марта; фиксированная программа оплаты в CAD.",
+  "descriptionEn": "Major Canadian research university in Edmonton known for AI, Energy, and Engineering. Fall admission deadline March 1; program-based CAD tuition guarantee.",
+  "rankPosition": 94,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": null,
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #94",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "Guaranteed multi-year CAD international tuition model + Entrance Scholarships ($53M+ total undergrad funding) on ualberta.ca.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.ualberta.ca/en/admissions/index.html",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.ualberta.ca/en/admissions/index.html",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "March 1 Fall admission deadline verified on ualberta.ca."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.ualberta.ca/en/admissions/index.html",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Guaranteed CAD tuition & CAD app fee verified on ualberta.ca."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.ualberta.ca/en/admissions/index.html",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": null,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "Country secondary qualification + English Language Proficiency.",
+    "requiredDocuments": [
+      "UAlberta Launchpad application + fee",
+      "High school transcripts",
+      "English proficiency score"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.ualberta.ca/en/admissions/index.html",
+    "evidenceNote": "March 1 Fall admission deadline verified on ualberta.ca."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "B.Sc. Computing Science (AI)",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.ualberta.ca/en/admissions/index.html",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.Sc. Petroleum & Mechanical Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.ualberta.ca/en/admissions/index.html",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.Com. Alberta School of Business",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.ualberta.ca/en/admissions/index.html",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Fall Undergraduate Deadline",
+      "intake": "September 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2027-03-01T23:59:00.000Z",
+      "decisionDate": null,
+      "notes": "Most undergraduate faculties",
+      "sourceUrl": "https://www.ualberta.ca/en/admissions/index.html"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Rasmiy talablarni tekshirish va ariza topshirish",
+      "titleRu": "Проверка требований и подача заявки",
+      "titleEn": "Verify Official Criteria & Submit Application",
+      "descriptionUz": "University of Alberta rasmiy qabul portalidan hujjatlar ro‘yxati, til sertifikati va muddatlarni tekshirib onlayn topshiring.",
+      "descriptionRu": "Проверьте требования к документам, языковым тестам и дедлайнам на официальном портале University of Alberta и подайте заявку.",
+      "descriptionEn": "Confirm programme prerequisites, language proficiency, and deadlines directly on University of Alberta's official portal before applying."
+    }
+  ],
+  "location": {
+    "address": "University of Alberta, HUB Traverse, River Valley Walterdale, Greater Strathcona, Edmonton, Alberta, T6E 5X4, Canada",
+    "city": "Edmonton",
+    "country": "Canada",
+    "latitude": 53.52682,
+    "longitude": -113.524494,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.ualberta.ca",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/university-of-alberta/campus-1-full.webp",
+      "cardPath": "/media/universities/university-of-alberta/campus-1-card.webp",
+      "thumbPath": "/media/universities/university-of-alberta/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "University of Alberta kampusi ko'rinishi",
+      "altTextRu": "Кампус University of Alberta",
+      "altTextEn": "University of Alberta campus view",
+      "caption": "Entrance to the Arts Building and Convocation Hall on the campus of the University of Alberta, Edmonton, Alberta, Canada.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Convocation_Hall_University_of_Alberta_Edmonton_Alberta_Canada_02.jpg",
+      "licenseName": "Public Domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "authorCredit": "WinterforceMedia WinterE229",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Kanadaning Edmonton shahridagi tadqiqot universiteti (AI va muhandislik). Kuzgi qabul muddati 1-mart; qat’iy CAD kontrakt kafolati.",
+    "shortSummaryRu": "Крупный исследовательский университет Канады (Эдмонтон). Дедлайн 1 марта; фиксированная программа оплаты в CAD.",
+    "shortSummaryEn": "Major Canadian research university in Edmonton known for AI, Energy, and Engineering. Fall admission deadline March 1; program-based CAD tuition guarantee.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.ualberta.ca/en/admissions/index.html",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://www.ualberta.ca/en/admissions/index.html",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

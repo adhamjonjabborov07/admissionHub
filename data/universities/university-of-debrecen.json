@@ -1,0 +1,257 @@
+{
+  "slug": "university-of-debrecen",
+  "nameUz": "Debretsen Universiteti",
+  "nameRu": "Университет Дебрецена",
+  "nameEn": "University of Debrecen",
+  "country": "Hungary",
+  "city": "Debrecen",
+  "website": "https://unideb.hu",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1538,
+  "studentsCount": null,
+  "descriptionUz": "Vengriyaning ingliz tilida ta’lim beruvchi yirik davlat universiteti. Stipendium Hungaricum davlat granti bilan o‘qish bepul; kontrakt $6,000–$10,000/yil (2026/2027).",
+  "descriptionRu": "Крупный государственный университет Венгрии с программами на английском. Доступна полная стипендия Stipendium Hungaricum; контракт $6 000–$10 000/год (2026/2027).",
+  "descriptionEn": "Major Hungarian public university with 34+ English-taught Bachelor’s programs. Eligible for full Stipendium Hungaricum grant; self-financed tuition $6,000–$10,000/year (2026/2027).",
+  "rankPosition": null,
+  "rankingName": null,
+  "rankingYear": null,
+  "rankingSourceUrl": null,
+  "tuitionMinUSD": 6000,
+  "tuitionMaxUSD": 10000,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": 6000,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": 150,
+  "applicationFeeUSDAcademicYear": "2026/2027",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": null,
+  "languageOfInstruction": "English",
+  "scholarshipsText": "Stipendium Hungaricum (100% tuition, stipend, dorm, $0 app/exam fee); UD International Scholarship up to 90% tuition reduction; 2nd+ year academic merit reduction up to 20%.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://edu.unideb.hu/p/application-and-admission",
+  "lastVerifiedAt": "2026-12-01T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://edu.unideb.hu/p/application-and-admission",
+      "retrievedAt": "2026-12-01",
+      "academicYear": "2026/2027",
+      "evidenceNote": "B2 English (IELTS 5.5 / TOEFL PBT 513; iBT cutoff not listed) + online written/oral entrance exam in English and program subject (e.g. Math for CS/Business). Self-financed: $150 app fee + $350 entrance exam fee."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://edu.unideb.hu/p/application-and-admission",
+      "retrievedAt": "2026-12-01",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://edu.unideb.hu/p/application-and-admission",
+      "retrievedAt": "2026-12-01",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 5.5,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": "B2",
+    "otherExams": "B2 English (IELTS 5.5 / TOEFL PBT 513; iBT cutoff not listed) + online written/oral entrance exam in English and program subject (e.g. Math for CS/Business). Self-financed: $150 app fee + $350 entrance exam fee.",
+    "requiredDocuments": [
+      "Online application (stuart.edu.unideb.hu or apply.stipendiumhungaricum.hu)",
+      "High school diploma / transcripts in English",
+      "Passport copy & short CV",
+      "Medical certificate (UD template)",
+      "B2 English certificate (IELTS 5.5) & $150 fee receipt (self-financed)"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://edu.unideb.hu/p/application-and-admission",
+    "evidenceNote": "B2 English (IELTS 5.5 / TOEFL PBT 513; iBT cutoff not listed) + online written/oral entrance exam in English and program subject (e.g. Math for CS/Business). Self-financed: $150 app fee + $350 entrance exam fee."
+  },
+  "scoreRules": [
+    {
+      "criterion": "IELTS",
+      "minValue": 5.5,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": null,
+      "sourceUrl": "https://edu.unideb.hu/p/application-and-admission",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum IELTS 5.5 stated on official admissions page."
+    }
+  ],
+  "programs": [
+    {
+      "name": "Computer Science (BSc)",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 3,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Business Administration and Management (BSc)",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Computer Science Engineering (BSc)",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Mechanical Engineering (BSc)",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Nursing and Patient Care (BSc)",
+      "majorCategory": "Medicine",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Jan/Feb 2027 Intake",
+      "intake": null,
+      "academicYear": "2026/2027",
+      "opensAt": null,
+      "closesAt": "2026-11-01T00:00:00.000Z",
+      "decisionDate": null,
+      "notes": "General deadline November 1, 2026.",
+      "sourceUrl": "https://edu.unideb.hu/p/application-and-admission"
+    },
+    {
+      "roundName": "September 2027 Intake",
+      "intake": null,
+      "academicYear": "2026/2027",
+      "opensAt": null,
+      "closesAt": "2027-05-15T00:00:00.000Z",
+      "decisionDate": null,
+      "notes": "General deadline May 15, 2027 (some September BSc pages list June 15).",
+      "sourceUrl": "https://edu.unideb.hu/p/application-and-admission"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Ariza va $150 to‘lov",
+      "titleRu": "Заявка и оплата взноса $150",
+      "titleEn": "Apply & Pay $150 Fee (or SH)",
+      "descriptionUz": "stuart.edu.unideb.hu (yoki Stipendium Hungaricum) orqali ariza topshiring.",
+      "descriptionRu": "Подайте заявку через stuart.edu.unideb.hu (или Stipendium Hungaricum).",
+      "descriptionEn": "Apply via stuart.edu.unideb.hu with $150 fee (or Stipendium Hungaricum for $0)."
+    },
+    {
+      "order": 2,
+      "titleUz": "Kirish imtihoni va suhbat",
+      "titleRu": "Вступительный экзамен и интервью",
+      "titleEn": "Entrance Exam & Interview",
+      "descriptionUz": "Yo‘nalish bo‘yicha onlayn test va og‘zaki suhbatdan o‘ting ($350 imtihon to‘lovi).",
+      "descriptionRu": "Пройдите профильный онлайн-тест и интервью (сбор $350 для контрактников).",
+      "descriptionEn": "Complete online subject written/oral entrance exam ($350 exam fee for self-financed)."
+    }
+  ],
+  "location": {
+    "address": "Debreceni Egyetem, 1, Egyetem tér, Egyetemváros, Debrecen, Debreceni járás, Hajdú-Bihar megye, Alföld és Észak, 4032, Magyarország",
+    "city": "Debrecen",
+    "country": "Hungary",
+    "latitude": 47.55395,
+    "longitude": 21.621568,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://unideb.hu",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/university-of-debrecen/campus-1-full.webp",
+      "cardPath": "/media/universities/university-of-debrecen/campus-1-card.webp",
+      "thumbPath": "/media/universities/university-of-debrecen/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "University of Debrecen kampusi ko'rinishi",
+      "altTextRu": "Кампус University of Debrecen",
+      "altTextEn": "University of Debrecen campus view",
+      "caption": "University of Debrecen, Debrecen",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:University_of_Debrecen_-_Main_building.jpg",
+      "licenseName": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "authorCredit": "Wikimedia Commons contributor",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Vengriyaning ingliz tilida ta’lim beruvchi yirik davlat universiteti. Stipendium Hungaricum davlat granti bilan o‘qish bepul; kontrakt $6,000–$10,000/yil (2026/2027).",
+    "shortSummaryRu": "Крупный государственный университет Венгрии с программами на английском. Доступна полная стипендия Stipendium Hungaricum; контракт $6 000–$10 000/год (2026/2027).",
+    "shortSummaryEn": "Major Hungarian public university with 34+ English-taught Bachelor’s programs. Eligible for full Stipendium Hungaricum grant; self-financed tuition $6,000–$10,000/year (2026/2027).",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://edu.unideb.hu/p/application-and-admission",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://edu.unideb.hu/p/application-and-admission",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

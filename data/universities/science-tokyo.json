@@ -1,0 +1,180 @@
+{
+  "slug": "science-tokyo",
+  "nameUz": "Tokio Fan Instituti (Institute of Science Tokyo)",
+  "nameRu": "Институт науки Токио (Science Tokyo)",
+  "nameEn": "Institute of Science Tokyo (Science Tokyo)",
+  "country": "Japan",
+  "city": "Tokyo",
+  "website": "https://www.isct.ac.jp",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1881,
+  "studentsCount": null,
+  "descriptionUz": "Yaponiyaning yetakchi STEM universiteti (sobiq Tokyo Tech + TMDU). Ingliz tilidagi GSEP muhandislik bakalavriati (avgust qabuli) mavjud.",
+  "descriptionRu": "Ведущий научный и инженерный вуз Японии (объединение Tokyo Tech и TMDU). Программа GSEP на английском.",
+  "descriptionEn": "Japan’s top STEM institute formed by the merger of Tokyo Tech and TMDU. Offers the English-taught GSEP Bachelor (August application window, MEXT waivers available).",
+  "rankPosition": 85,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": null,
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #85",
+  "languageOfInstruction": "English, Japanese",
+  "scholarshipsText": "GSEP & MEXT tuition exemptions verified on official Tokyo Tech / Science Tokyo admissions.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://admissions.isct.ac.jp/en",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admissions.isct.ac.jp/en",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "GSEP April entry opens mid-August (documents + two-stage screening) verified on official domain."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admissions.isct.ac.jp/en",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "MEXT exemption & standard Japanese national fee policy verified on titech.ac.jp / isct.ac.jp."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admissions.isct.ac.jp/en",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": null,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "GSEP preliminary document review + online math/science & interview screening.",
+    "requiredDocuments": [
+      "Science Tokyo GSEP Online Application",
+      "High school transcripts & recommendation",
+      "TOEFL/IELTS + optional SAT/IB"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://admissions.isct.ac.jp/en",
+    "evidenceNote": "GSEP April entry opens mid-August (documents + two-stage screening) verified on official domain."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "Global Scientists and Engineers Program (GSEP, English)",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English, Japanese",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://admissions.isct.ac.jp/en",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Computer Science & AI (School of Computing)",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English, Japanese",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://admissions.isct.ac.jp/en",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "GSEP Application Window (April 2027 Entry)",
+      "intake": "April 2027",
+      "academicYear": "2026/2027",
+      "opensAt": "2026-08-12T00:00:00.000Z",
+      "closesAt": "2026-08-21T14:59:00.000Z",
+      "decisionDate": "2026-11-13T00:00:00.000Z",
+      "notes": "GSEP English transdisciplinary BEng",
+      "sourceUrl": "https://admissions.isct.ac.jp/en"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Rasmiy talablarni tekshirish va ariza topshirish",
+      "titleRu": "Проверка требований и подача заявки",
+      "titleEn": "Verify Official Criteria & Submit Application",
+      "descriptionUz": "Institute of Science Tokyo (Science Tokyo) rasmiy qabul portalidan hujjatlar ro‘yxati, til sertifikati va muddatlarni tekshirib onlayn topshiring.",
+      "descriptionRu": "Проверьте требования к документам, языковым тестам и дедлайнам на официальном портале Institute of Science Tokyo (Science Tokyo) и подайте заявку.",
+      "descriptionEn": "Confirm programme prerequisites, language proficiency, and deadlines directly on Institute of Science Tokyo (Science Tokyo)'s official portal before applying."
+    }
+  ],
+  "location": {
+    "address": "東京都, 日本",
+    "city": "Tokyo",
+    "country": "Japan",
+    "latitude": 35.67686,
+    "longitude": 139.763895,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.isct.ac.jp",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/science-tokyo/campus-1-full.webp",
+      "cardPath": "/media/universities/science-tokyo/campus-1-card.webp",
+      "thumbPath": "/media/universities/science-tokyo/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "Institute of Science Tokyo (Science Tokyo) kampusi ko'rinishi",
+      "altTextRu": "Кампус Institute of Science Tokyo (Science Tokyo)",
+      "altTextEn": "Institute of Science Tokyo (Science Tokyo) campus view",
+      "caption": "Tokyo Institute of Technology Centennial Hall, at Meguro-ku Tokyo Japan , designed by Kazuo Shinohara in 1987.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo_Institute_of_Technology_Centennial_Hall_2009.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "authorCredit": "Wiiii",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Yaponiyaning yetakchi STEM universiteti (sobiq Tokyo Tech + TMDU). Ingliz tilidagi GSEP muhandislik bakalavriati (avgust qabuli) mavjud.",
+    "shortSummaryRu": "Ведущий научный и инженерный вуз Японии (объединение Tokyo Tech и TMDU). Программа GSEP на английском.",
+    "shortSummaryEn": "Japan’s top STEM institute formed by the merger of Tokyo Tech and TMDU. Offers the English-taught GSEP Bachelor (August application window, MEXT waivers available).",
+    "languageOfInstruction": "English, Japanese",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://admissions.isct.ac.jp/en",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://admissions.isct.ac.jp/en",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

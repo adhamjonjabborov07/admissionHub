@@ -1,0 +1,225 @@
+{
+  "slug": "trinity-college-dublin",
+  "nameUz": "Triniti Kollej Dublin (Trinity College Dublin)",
+  "nameRu": "Тринити-колледж Дублин (Trinity College Dublin)",
+  "nameEn": "Trinity College Dublin",
+  "country": "Ireland",
+  "city": "Dublin",
+  "website": "https://www.tcd.ie",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1592,
+  "studentsCount": null,
+  "descriptionUz": "Irlandiyaning #1 universiteti. Non-EU ariza to‘lovi €55; IELTS 6.5 (6.0 each) / TOEFL 90; muddatlar 1-fevral va 30-iyun.",
+  "descriptionRu": "Старейший и ведущий университет Ирландии. Сбор для не-ЕС €55; IELTS 6.5 (по 6.0) или TOEFL 90; приоритет 1 февраля.",
+  "descriptionEn": "Ireland’s oldest and #1 university. Non-EU fee €55 per course; IELTS 6.5 (6.0 each) or TOEFL 90; Priority Feb 1, Final June 30.",
+  "rankPosition": 75,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": null,
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #75",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "€55 app fee per course and non-EU EUR tuition rates published on tcd.ie. Global Excellence Undergraduate Scholarships available.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.tcd.ie/study/international/how-to-apply/",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.tcd.ie/study/international/how-to-apply/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "IELTS 6.5 (min 6.0 each) and TOEFL 90 verified on tcd.ie."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.tcd.ie/study/international/how-to-apply/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "€55 fee and non-EU EUR tuition structures verified on tcd.ie."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.tcd.ie/study/international/how-to-apply/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 6.5,
+    "minTOEFL": 90,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "Recognized international secondary credentials + Trinity International Foundation Programme option.",
+    "requiredDocuments": [
+      "my.tcd.ie Non-EU Online Application + €55/course",
+      "Academic transcripts & references",
+      "IELTS 6.5 or TOEFL 90"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.tcd.ie/study/international/how-to-apply/",
+    "evidenceNote": "IELTS 6.5 (min 6.0 each) and TOEFL 90 verified on tcd.ie."
+  },
+  "scoreRules": [
+    {
+      "criterion": "IELTS",
+      "minValue": 6.5,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "TCD_ENG",
+      "sourceUrl": "https://www.tcd.ie/study/international/how-to-apply/",
+      "academicYear": "2026/2027",
+      "evidenceNote": "IELTS 6.5 overall with no individual band below 6.0."
+    },
+    {
+      "criterion": "TOEFL",
+      "minValue": 90,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "TCD_ENG",
+      "sourceUrl": "https://www.tcd.ie/study/international/how-to-apply/",
+      "academicYear": "2026/2027",
+      "evidenceNote": "TOEFL iBT 90 overall."
+    }
+  ],
+  "programs": [
+    {
+      "name": "B.A. Computer Science & Business",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.tcd.ie/study/international/how-to-apply/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.A.I. Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.tcd.ie/study/international/how-to-apply/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.B.S. Global Business",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.tcd.ie/study/international/how-to-apply/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Priority Application Deadline (incl. Medicine)",
+      "intake": "September 2027",
+      "academicYear": "2026/2027",
+      "opensAt": "2026-11-01T00:00:00.000Z",
+      "closesAt": "2027-02-01T23:59:00.000Z",
+      "decisionDate": "2027-04-01T00:00:00.000Z",
+      "notes": "Decision by Apr 1 for Priority",
+      "sourceUrl": "https://www.tcd.ie/study/international/how-to-apply/"
+    },
+    {
+      "roundName": "Final Closing Date (Standard Courses)",
+      "intake": "September 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2027-06-30T22:59:00.000Z",
+      "decisionDate": null,
+      "notes": "Rolling post-May 1",
+      "sourceUrl": "https://www.tcd.ie/study/international/how-to-apply/"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Rasmiy talablarni tekshirish va ariza topshirish",
+      "titleRu": "Проверка требований и подача заявки",
+      "titleEn": "Verify Official Criteria & Submit Application",
+      "descriptionUz": "Trinity College Dublin rasmiy qabul portalidan hujjatlar ro‘yxati, til sertifikati va muddatlarni tekshirib onlayn topshiring.",
+      "descriptionRu": "Проверьте требования к документам, языковым тестам и дедлайнам на официальном портале Trinity College Dublin и подайте заявку.",
+      "descriptionEn": "Confirm programme prerequisites, language proficiency, and deadlines directly on Trinity College Dublin's official portal before applying."
+    }
+  ],
+  "location": {
+    "address": "Trinity College Dublin, College Green, Mansion House A ED, Dublin, County Dublin, Leinster, Éire / Ireland",
+    "city": "Dublin",
+    "country": "Ireland",
+    "latitude": 53.343706,
+    "longitude": -6.254428,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.tcd.ie",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/trinity-college-dublin/campus-1-full.webp",
+      "cardPath": "/media/universities/trinity-college-dublin/campus-1-card.webp",
+      "thumbPath": "/media/universities/trinity-college-dublin/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "Trinity College Dublin kampusi ko'rinishi",
+      "altTextRu": "Кампус Trinity College Dublin",
+      "altTextEn": "Trinity College Dublin campus view",
+      "caption": "The Long Room of the Old Library at Trinity College Dublin .",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Long_Room_Interior,_Trinity_College_Dublin,_Ireland_-_Diliff.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "authorCredit": "Diliff",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Irlandiyaning #1 universiteti. Non-EU ariza to‘lovi €55; IELTS 6.5 (6.0 each) / TOEFL 90; muddatlar 1-fevral va 30-iyun.",
+    "shortSummaryRu": "Старейший и ведущий университет Ирландии. Сбор для не-ЕС €55; IELTS 6.5 (по 6.0) или TOEFL 90; приоритет 1 февраля.",
+    "shortSummaryEn": "Ireland’s oldest and #1 university. Non-EU fee €55 per course; IELTS 6.5 (6.0 each) or TOEFL 90; Priority Feb 1, Final June 30.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.tcd.ie/study/international/how-to-apply/",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://www.tcd.ie/study/international/how-to-apply/",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

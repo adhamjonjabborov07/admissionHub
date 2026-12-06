@@ -1,0 +1,203 @@
+{
+  "slug": "duke-university",
+  "nameUz": "Dyuk Universiteti (Duke University)",
+  "nameRu": "Университет Дьюка (Duke University)",
+  "nameEn": "Duke University",
+  "country": "USA",
+  "city": "Durham, NC",
+  "website": "https://www.duke.edu",
+  "logoUrl": null,
+  "type": "PRIVATE",
+  "foundedYear": 1838,
+  "studentsCount": null,
+  "descriptionUz": "AQShning elita tadqiqot universiteti. 2026/27 o‘quv to‘lovi $73,740; muddatlar 2-noyabr (ED) va 4-yanvar (RD).",
+  "descriptionRu": "Элитный университет США (Северная Каролина). Контракт 2026-27 $73,740; дедлайны ED 2 нояб и RD 4 янв.",
+  "descriptionEn": "Elite US research university in North Carolina. 2026/27 tuition $73,740 (total COA ~$103k); ED Nov 2, RD Jan 4; need-based financial aid for international students.",
+  "rankPosition": 62,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": 73740,
+  "tuitionMaxUSD": 73740,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": 73740,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": 85,
+  "applicationFeeUSDAcademicYear": "2026/2027",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #62",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "2026/27 COA (duke.edu): Tuition $73,740, Housing $11,560, Food $10,469, Total ~$103,180–$103,975. Must apply for need-based aid at admission.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://admissions.duke.edu/apply/",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "NULL",
+      "sourceUrl": "https://admissions.duke.edu/apply/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "SAT/ACT and English proficiency policies follow Duke test-optional cycle guidelines."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admissions.duke.edu/apply/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "2026/27 tuition $73,740 and COA verified on duke.edu."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admissions.duke.edu/apply/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": null,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "SAT/ACT optional for 2026/27; English test recommended for non-native speakers.",
+    "requiredDocuments": [
+      "Common Application / QuestBridge + $85 fee",
+      "Transcripts + School Report + Teacher evaluations",
+      "CSS Profile if applying for international aid"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://admissions.duke.edu/apply/",
+    "evidenceNote": "SAT/ACT and English proficiency policies follow Duke test-optional cycle guidelines."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "B.S./B.A. Computer Science (Trinity)",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://admissions.duke.edu/apply/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.S.E. Biomedical Engineering (Pratt)",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://admissions.duke.edu/apply/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.A. Economics & Public Policy",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://admissions.duke.edu/apply/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Early Decision",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2026-11-02T23:59:00.000Z",
+      "decisionDate": "2026-12-15T00:00:00.000Z",
+      "notes": "Binding ED",
+      "sourceUrl": "https://admissions.duke.edu/apply/"
+    },
+    {
+      "roundName": "Regular Decision",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2027-01-04T23:59:00.000Z",
+      "decisionDate": "2027-03-31T00:00:00.000Z",
+      "notes": "RD",
+      "sourceUrl": "https://admissions.duke.edu/apply/"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Rasmiy talablarni tekshirish va ariza topshirish",
+      "titleRu": "Проверка требований и подача заявки",
+      "titleEn": "Verify Official Criteria & Submit Application",
+      "descriptionUz": "Duke University rasmiy qabul portalidan hujjatlar ro‘yxati, til sertifikati va muddatlarni tekshirib onlayn topshiring.",
+      "descriptionRu": "Проверьте требования к документам, языковым тестам и дедлайнам на официальном портале Duke University и подайте заявку.",
+      "descriptionEn": "Confirm programme prerequisites, language proficiency, and deadlines directly on Duke University's official portal before applying."
+    }
+  ],
+  "location": {
+    "address": "Duke University, Moreland Avenue, West End, Durham, Durham County, North Carolina, 27708, United States",
+    "city": "Durham, NC",
+    "country": "USA",
+    "latitude": 36.000156,
+    "longitude": -78.94423,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.duke.edu",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/duke-university/campus-1-full.webp",
+      "cardPath": "/media/universities/duke-university/campus-1-card.webp",
+      "thumbPath": "/media/universities/duke-university/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "Duke University kampusi ko'rinishi",
+      "altTextRu": "Кампус Duke University",
+      "altTextEn": "Duke University campus view",
+      "caption": "East Duke Building, East Campus, Duke University, Durham, NC",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:East_Duke_Building,_East_Campus,_Duke_University,_Durham,_NC_(48960484528).jpg",
+      "licenseName": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "authorCredit": "Warren LeMay from Cullowhee, NC, United States",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "AQShning elita tadqiqot universiteti. 2026/27 o‘quv to‘lovi $73,740; muddatlar 2-noyabr (ED) va 4-yanvar (RD).",
+    "shortSummaryRu": "Элитный университет США (Северная Каролина). Контракт 2026-27 $73,740; дедлайны ED 2 нояб и RD 4 янв.",
+    "shortSummaryEn": "Elite US research university in North Carolina. 2026/27 tuition $73,740 (total COA ~$103k); ED Nov 2, RD Jan 4; need-based financial aid for international students.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://admissions.duke.edu/apply/",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://admissions.duke.edu/apply/",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

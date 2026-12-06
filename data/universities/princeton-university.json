@@ -1,0 +1,229 @@
+{
+  "slug": "princeton-university",
+  "nameUz": "Prinston Universiteti (Princeton University)",
+  "nameRu": "Принстонский университет (Princeton University)",
+  "nameEn": "Princeton University",
+  "country": "USA",
+  "city": "Princeton, NJ",
+  "website": "https://www.princeton.edu",
+  "logoUrl": null,
+  "type": "PRIVATE",
+  "foundedYear": 1746,
+  "studentsCount": null,
+  "descriptionUz": "AQSh Ivy League universiteti. Xalqaro talabalar uchun need-blind qabul va 100% qarzdan xoli grant yordami; 2027-28 o‘quv to‘lovi $71,200.",
+  "descriptionRu": "Университет Лиги Плюща (США). Need-blind отбор и 100% грантовая финпомощь (без займов) для иностранцев; контракт 2027-28 — $71,200.",
+  "descriptionEn": "Ivy League university with need-blind admissions and 100% loan-free need-based aid for all international undergraduates. 2027-28 tuition $71,200.",
+  "rankPosition": 25,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": 71200,
+  "tuitionMaxUSD": 71200,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": 71200,
+  "tuitionInternationalAcademicYear": "2027/2028",
+  "livingCostUSD": 19374,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": "2026/2027",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #25",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "2027-28 Tuition $71,200 (2026-27 total billed COA $90,574). Princeton is need-blind for international students and replaces loans with grants ($0 parent share up to $150k family income).",
+  "financialAidAvailable": true,
+  "academicYear": "2027/2028",
+  "sourceUrl": "https://admission.princeton.edu/apply/international-students",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admission.princeton.edu/apply/application-checklist",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2027/2028",
+      "evidenceNote": "Test-optional for Fall 2026 & 2027 (required again later); TOEFL/IELTS/DET/PTE required if <3 yrs English secondary schooling; graded written paper required."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admission.princeton.edu/cost-aid",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2027/2028",
+      "evidenceNote": "2027-28 tuition $71,200; 2026-27 tuition/fees/housing/food $90,574 per admission.princeton.edu/cost-aid."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admission.princeton.edu/cost-aid",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2027/2028",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": null,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "Test-optional for Fall 2026/2027; English proficiency test (TOEFL/IELTS/DET/PTE) required unless >=3 yrs in English-medium high school; Graded Written Paper in English required.",
+    "requiredDocuments": [
+      "Common Application + Princeton-specific Questions + Fee/Waiver",
+      "Graded Written Paper (in English)",
+      "School Report + Transcript + Midyear Report + Two Teacher Recommendations",
+      "TOEFL / IELTS Academic / DET / PTE (if non-English high school)",
+      "Princeton Financial Aid Application (PFAA) if seeking aid"
+    ],
+    "academicYear": "2027/2028",
+    "sourceUrl": "https://admission.princeton.edu/apply/application-checklist",
+    "evidenceNote": "Test-optional for Fall 2026 & 2027 (required again later); TOEFL/IELTS/DET/PTE required if <3 yrs English secondary schooling; graded written paper required."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "A.B./B.S.E. Computer Science",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Strong math readiness",
+      "programUrl": "https://admission.princeton.edu/apply/international-students",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.S.E. Operations Research & Financial Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Calculus & Physics",
+      "programUrl": "https://admission.princeton.edu/apply/international-students",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "A.B. Economics",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://admission.princeton.edu/apply/international-students",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "A.B. Public and International Affairs (SPIA)",
+      "majorCategory": "Social Sciences",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://admission.princeton.edu/apply/international-students",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Single-Choice Early Action (PFAA Nov 9)",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2026-11-01T23:59:00.000Z",
+      "decisionDate": "2026-12-15T00:00:00.000Z",
+      "notes": "PFAA financial aid due Nov 9",
+      "sourceUrl": "https://admission.princeton.edu/cost-aid"
+    },
+    {
+      "roundName": "Regular Decision (PFAA Feb 1)",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2027-01-01T23:59:00.000Z",
+      "decisionDate": "2027-03-27T00:00:00.000Z",
+      "notes": "PFAA financial aid due Feb 1",
+      "sourceUrl": "https://admission.princeton.edu/cost-aid"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Common App va baholangan yozma ish",
+      "titleRu": "Common App и оцененное эссе",
+      "titleEn": "Prepare App & Graded Written Paper",
+      "descriptionUz": "Ingliz tilida baholangan maktab yozma ishini (Graded Written Paper) tayyorlang.",
+      "descriptionRu": "Подготовьте школьную письменную работу с оценкой (Graded Written Paper).",
+      "descriptionEn": "Compile Common App, Princeton questions, and graded written paper."
+    },
+    {
+      "order": 2,
+      "titleUz": "PFAA moliyaviy yordam shakli",
+      "titleRu": "Форма помощи PFAA",
+      "titleEn": "Submit Application & PFAA",
+      "descriptionUz": "Ehtiyoj bo‘lsa Prinstonning bepul PFAA moliyaviy yordam shaklini topshiring.",
+      "descriptionRu": "Подайте форму PFAA (бесплатно) до 9 нояб (EA) или 1 фев (RD).",
+      "descriptionEn": "Submit Princeton Financial Aid Application (PFAA) for grant-based aid."
+    }
+  ],
+  "location": {
+    "address": "Princeton University, Palmer Square West, Palmer Square, Princeton Center, Princeton, Mercer County, New Jersey, 08540, United States",
+    "city": "Princeton, NJ",
+    "country": "USA",
+    "latitude": 40.338675,
+    "longitude": -74.658366,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.princeton.edu",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/princeton-university/campus-1-full.webp",
+      "cardPath": "/media/universities/princeton-university/campus-1-card.webp",
+      "thumbPath": "/media/universities/princeton-university/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "Princeton University kampusi ko'rinishi",
+      "altTextRu": "Кампус Princeton University",
+      "altTextEn": "Princeton University campus view",
+      "caption": "northwest portal with Annunciation tympanum - University Chapel - Princeton University - Princeton, New Jersey, USA.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northwest_portal_-_University_Chapel_-_Princeton_University_-_Princeton,_NJ_-_DSC00796.jpg",
+      "licenseName": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "authorCredit": "Daderot",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "AQSh Ivy League universiteti. Xalqaro talabalar uchun need-blind qabul va 100% qarzdan xoli grant yordami; 2027-28 o‘quv to‘lovi $71,200.",
+    "shortSummaryRu": "Университет Лиги Плюща (США). Need-blind отбор и 100% грантовая финпомощь (без займов) для иностранцев; контракт 2027-28 — $71,200.",
+    "shortSummaryEn": "Ivy League university with need-blind admissions and 100% loan-free need-based aid for all international undergraduates. 2027-28 tuition $71,200.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://admission.princeton.edu/apply/international-students",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://admission.princeton.edu/apply/international-students",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "slug": "lmu-munich",
+  "nameUz": "LMU Myunxen Universiteti (LMU Munich)",
+  "nameRu": "Мюнхенский университет Людвига-Максимилиана (LMU)",
+  "nameEn": "Ludwig-Maximilians-Universität München (LMU)",
+  "country": "Germany",
+  "city": "Munich",
+  "website": "https://www.lmu.de",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1472,
+  "studentsCount": null,
+  "descriptionUz": "Germaniyaning Bavariya shtatidagi yetakchi klassik universitet. Bakalavriat bepul (faqat semestr yig‘imi); nemis tili C1 (DSH-2/TestDaF) talab etiladi.",
+  "descriptionRu": "Ведущий классический вуз Германии (Мюнхен). Обучение на бакалавриате бесплатное (лишь семестровый сбор); немецкий C1; дедлайны 15 июля / 15 янв.",
+  "descriptionEn": "Top classical German public university in Munich. Zero general undergraduate tuition (semester contribution only); requires German C1 (DSH-2 / TestDaF) and July 15 / Jan 15 deadlines.",
+  "rankPosition": 58,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": 0,
+  "tuitionMaxUSD": 0,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": 0,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": null,
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #58",
+  "languageOfInstruction": "German (C1)",
+  "scholarshipsText": "Tuition-free undergraduate education in Bavaria (only semester student union fee per lmu.de); DAAD & Deutschlandstipendium.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.lmu.de",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.lmu.de",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Winter deadline July 15, Summer Jan 15; C1 German / DSH / TestDaF required on lmu.de."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.lmu.de",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Tuition-free public degree study + semester union fee verified on lmu.de."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.lmu.de",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": null,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": "C1",
+    "otherExams": "DSH-2 / TestDaF 4x4 / Goethe C1–C2 + direct HZB or Studienkolleg.",
+    "requiredDocuments": [
+      "LMU International Office online application",
+      "Apostilled secondary certificate + transcripts",
+      "German C1 certificate (DSH/TestDaF)"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.lmu.de",
+    "evidenceNote": "Winter deadline July 15, Summer Jan 15; C1 German / DSH / TestDaF required on lmu.de."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "B.Sc. Informatik (Computer Science)",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "German (C1)",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.lmu.de",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.Sc. Betriebswirtschaftslehre (Business)",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "German (C1)",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.lmu.de",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.Sc. Physik & Mathematik",
+      "majorCategory": "Natural Sciences",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "German (C1)",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.lmu.de",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Winter Semester Application",
+      "intake": "October 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2027-07-15T21:59:00.000Z",
+      "decisionDate": null,
+      "notes": "International degree applicants",
+      "sourceUrl": "https://www.lmu.de"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Rasmiy talablarni tekshirish va ariza topshirish",
+      "titleRu": "Проверка требований и подача заявки",
+      "titleEn": "Verify Official Criteria & Submit Application",
+      "descriptionUz": "Ludwig-Maximilians-Universität München (LMU) rasmiy qabul portalidan hujjatlar ro‘yxati, til sertifikati va muddatlarni tekshirib onlayn topshiring.",
+      "descriptionRu": "Проверьте требования к документам, языковым тестам и дедлайнам на официальном портале Ludwig-Maximilians-Universität München (LMU) и подайте заявку.",
+      "descriptionEn": "Confirm programme prerequisites, language proficiency, and deadlines directly on Ludwig-Maximilians-Universität München (LMU)'s official portal before applying."
+    }
+  ],
+  "location": {
+    "address": "München, Bayern, Deutschland",
+    "city": "Munich",
+    "country": "Germany",
+    "latitude": 48.137108,
+    "longitude": 11.575382,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.lmu.de",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/lmu-munich/campus-1-full.webp",
+      "cardPath": "/media/universities/lmu-munich/campus-1-card.webp",
+      "thumbPath": "/media/universities/lmu-munich/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "Ludwig-Maximilians-Universität München (LMU) kampusi ko'rinishi",
+      "altTextRu": "Кампус Ludwig-Maximilians-Universität München (LMU)",
+      "altTextEn": "Ludwig-Maximilians-Universität München (LMU) campus view",
+      "caption": "Historicum (left) of the Ludwig-Maximilians-Universität München, seen from the Salinenhof.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Historicum_LMU_Salinenhof.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "authorCredit": "Jan-Herm Janßen",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Germaniyaning Bavariya shtatidagi yetakchi klassik universitet. Bakalavriat bepul (faqat semestr yig‘imi); nemis tili C1 (DSH-2/TestDaF) talab etiladi.",
+    "shortSummaryRu": "Ведущий классический вуз Германии (Мюнхен). Обучение на бакалавриате бесплатное (лишь семестровый сбор); немецкий C1; дедлайны 15 июля / 15 янв.",
+    "shortSummaryEn": "Top classical German public university in Munich. Zero general undergraduate tuition (semester contribution only); requires German C1 (DSH-2 / TestDaF) and July 15 / Jan 15 deadlines.",
+    "languageOfInstruction": "German (C1)",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.lmu.de",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://www.lmu.de",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

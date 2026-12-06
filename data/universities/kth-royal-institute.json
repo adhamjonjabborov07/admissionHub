@@ -1,0 +1,164 @@
+{
+  "slug": "kth-royal-institute",
+  "nameUz": "KTH Qirollik Texnologiya Instituti (KTH Stockholm)",
+  "nameRu": "Королевский технологический институт (KTH)",
+  "nameEn": "KTH Royal Institute of Technology",
+  "country": "Sweden",
+  "city": "Stockholm",
+  "website": "https://www.kth.se",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1827,
+  "studentsCount": null,
+  "descriptionUz": "Shvetsiyaning eng yirik texnika universiteti. Ingliz tilida BSc ICT dasturi (umumiy SEK 453,000 non-EU); ariza SEK 900; muddat 15-yanvar.",
+  "descriptionRu": "Крупнейший технический университет Швеции. Программа BSc ICT на английском (SEK 453,000 за весь курс); сбор SEK 900; дедлайн 15 янв.",
+  "descriptionEn": "Sweden’s largest technical university in Stockholm. Offers English-taught BSc ICT (total SEK 453,000 non-EU); app fee SEK 900; Round 1 deadline Jan 15.",
+  "rankPosition": 78,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": null,
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #78",
+  "languageOfInstruction": "English, Swedish",
+  "scholarshipsText": "Non-EU BSc ICT tuition SEK 453,000 total (EU/EEA exempt) and SEK 900 app fee verified on kth.se.",
+  "financialAidAvailable": false,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.kth.se/en/studies/bachelor",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.kth.se/en/studies/bachelor",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Jan 15 Round 1 deadline and English 6 / IELTS 6.5 / TOEFL 90 requirements verified on kth.se."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.kth.se/en/studies/bachelor",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "SEK 453,000 total BSc tuition & SEK 900 app fee verified on kth.se."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.kth.se/en/studies/bachelor",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 6.5,
+    "minTOEFL": 90,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "Strong secondary Mathematics & Physics prerequisites.",
+    "requiredDocuments": [
+      "UniversityAdmissions.se submission + SEK 900 fee",
+      "Secondary transcripts & diploma",
+      "English proficiency proof"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.kth.se/en/studies/bachelor",
+    "evidenceNote": "Jan 15 Round 1 deadline and English 6 / IELTS 6.5 / TOEFL 90 requirements verified on kth.se."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "BSc Information and Communication Technology (English)",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English, Swedish",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "SEK 453,000 total",
+      "programUrl": "https://www.kth.se/en/studies/bachelor",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "First Application Round (Non-EU)",
+      "intake": "August 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2027-01-15T22:59:00.000Z",
+      "decisionDate": "2027-03-31T00:00:00.000Z",
+      "notes": "Non-EU/EEA applicants",
+      "sourceUrl": "https://www.kth.se/en/studies/bachelor"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Rasmiy talablarni tekshirish va ariza topshirish",
+      "titleRu": "Проверка требований и подача заявки",
+      "titleEn": "Verify Official Criteria & Submit Application",
+      "descriptionUz": "KTH Royal Institute of Technology rasmiy qabul portalidan hujjatlar ro‘yxati, til sertifikati va muddatlarni tekshirib onlayn topshiring.",
+      "descriptionRu": "Проверьте требования к документам, языковым тестам и дедлайнам на официальном портале KTH Royal Institute of Technology и подайте заявку.",
+      "descriptionEn": "Confirm programme prerequisites, language proficiency, and deadlines directly on KTH Royal Institute of Technology's official portal before applying."
+    }
+  ],
+  "location": {
+    "address": "KTH - Royal Institute of Technology (Södertälje), 12, Kvarnbergagatan, Tälje, Södertälje, Södertälje kommun, Stockholms län, 151 36, Sverige",
+    "city": "Stockholm",
+    "country": "Sweden",
+    "latitude": 59.201676,
+    "longitude": 17.62032,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.kth.se",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/kth-royal-institute/campus-1-full.webp",
+      "cardPath": "/media/universities/kth-royal-institute/campus-1-card.webp",
+      "thumbPath": "/media/universities/kth-royal-institute/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "KTH Royal Institute of Technology kampusi ko'rinishi",
+      "altTextRu": "Кампус KTH Royal Institute of Technology",
+      "altTextEn": "KTH Royal Institute of Technology campus view",
+      "caption": "Istituto reale di tecnologia, centro di ricerca tecnologica più grande di tutta la Scandinavia e uno dei più importanti d'Europa",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kungliga_Tekniska_H%C3%B6gskolan_KTH2.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "authorCredit": "Alice.grussu",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Shvetsiyaning eng yirik texnika universiteti. Ingliz tilida BSc ICT dasturi (umumiy SEK 453,000 non-EU); ariza SEK 900; muddat 15-yanvar.",
+    "shortSummaryRu": "Крупнейший технический университет Швеции. Программа BSc ICT на английском (SEK 453,000 за весь курс); сбор SEK 900; дедлайн 15 янв.",
+    "shortSummaryEn": "Sweden’s largest technical university in Stockholm. Offers English-taught BSc ICT (total SEK 453,000 non-EU); app fee SEK 900; Round 1 deadline Jan 15.",
+    "languageOfInstruction": "English, Swedish",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.kth.se/en/studies/bachelor",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://www.kth.se/en/studies/bachelor",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

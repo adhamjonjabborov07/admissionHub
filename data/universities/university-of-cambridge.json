@@ -1,0 +1,274 @@
+{
+  "slug": "university-of-cambridge",
+  "nameUz": "Kembrij Universiteti (University of Cambridge)",
+  "nameRu": "Кембриджский университет (University of Cambridge)",
+  "nameEn": "University of Cambridge",
+  "country": "UK",
+  "city": "Cambridge",
+  "website": "https://www.cam.ac.uk",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1209,
+  "studentsCount": null,
+  "descriptionUz": "Buyuk Britaniyaning yetakchi kollej universiteti. UCAS orqali 15-oktabrga qadar topshiriladi; yuqori akademik baholar (3 ta A*–A), suhbat va ko‘p yo‘nalishlarda IELTS 7.5 talab qilinadi.",
+  "descriptionRu": "Ведущий коллегиальный университет Великобритании. Заявки через UCAS до 15 октября; требуются интервью и IELTS 7.5 (мин. 7.0 по секциям).",
+  "descriptionEn": "Leading UK collegiate university. UCAS deadline is 15 October; requires subject-specific admissions assessments, academic interviews, and IELTS 7.5 for many courses.",
+  "rankPosition": 6,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2027/2028",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": null,
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #6",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "2027/28 Overseas tuition (GBP): Group 1 £30,798; Group 2 (Math) £34,356; Group 3 £40,296; Group 4 (CS/Eng/NatSci) £46,872; Group 5 (Med) £70,554 + College fee. Cambridge Commonwealth/International Trusts.",
+  "financialAidAvailable": true,
+  "academicYear": "2027/2028",
+  "sourceUrl": "https://www.undergraduate.study.cam.ac.uk/apply/before/accepted-qualifications",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.undergraduate.study.cam.ac.uk/apply/before/accepted-qualifications",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2027/2028",
+      "evidenceNote": "Usually 3 A-Levels or IB required; English conditions (IELTS 7.5, min 7.0 each or C1/C2) set by College."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.undergraduate.study.cam.ac.uk/fees-funding/tuition-fees",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2027/2028",
+      "evidenceNote": "2027/28 GBP international tuition Group 1 £30,798 to Group 5 £70,554 + College fee (USD not published)."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.undergraduate.study.cam.ac.uk/apply/before/accepted-qualifications",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2027/2028",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 7.5,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": "C1",
+    "otherExams": "Cambridge subject admissions assessments (ESAT, TMUA, STEP for Math, LNAT for Law, UCAT for Med).",
+    "requiredDocuments": [
+      "UCAS application (15 October deadline)",
+      "My Cambridge Application supplementary questionnaire",
+      "Academic transcripts / predicted A-Level or IB grades",
+      "English proficiency certificate (IELTS Academic 7.5 / C1 Advanced)"
+    ],
+    "academicYear": "2027/2028",
+    "sourceUrl": "https://www.undergraduate.study.cam.ac.uk/apply/before/accepted-qualifications",
+    "evidenceNote": "Usually 3 A-Levels or IB required; English conditions (IELTS 7.5, min 7.0 each or C1/C2) set by College."
+  },
+  "scoreRules": [
+    {
+      "criterion": "IELTS",
+      "minValue": 7.5,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "CAMBRIDGE_ENG",
+      "sourceUrl": "https://www.undergraduate.study.cam.ac.uk/apply/before/accepted-qualifications",
+      "academicYear": "2027/2028",
+      "evidenceNote": "Standard IELTS condition is overall 7.5 with at least 7.0 in each element."
+    }
+  ],
+  "programs": [
+    {
+      "name": "BA/MEng Computer Science",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "TMUA required; £46,872/yr GBP (2027/28)",
+      "programUrl": "https://www.undergraduate.study.cam.ac.uk",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "BA/MEng Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "ESAT required; £46,872/yr GBP (2027/28)",
+      "programUrl": "https://www.undergraduate.study.cam.ac.uk",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "BA Mathematics",
+      "majorCategory": "Natural Sciences",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "STEP Paper II & III required; £34,356/yr GBP (2027/28)",
+      "programUrl": "https://www.undergraduate.study.cam.ac.uk",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "BA Economics",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "TMUA required; £30,798/yr GBP (2027/28)",
+      "programUrl": "https://www.undergraduate.study.cam.ac.uk",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "BA Law",
+      "majorCategory": "Law",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "LNAT required; £30,798/yr GBP (2027/28)",
+      "programUrl": "https://www.undergraduate.study.cam.ac.uk",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "UCAS Deadline (2027 Entry)",
+      "intake": "October 2027",
+      "academicYear": "2027/2028",
+      "closesAt": "2026-10-15T18:00:00.000Z",
+      "decisionDate": "2027-01-25T00:00:00.000Z",
+      "notes": "Plus My Cambridge Application by late October",
+      "sourceUrl": "https://www.undergraduate.study.cam.ac.uk/fees-funding/tuition-fees"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "UCAS va testga ro‘yxat",
+      "titleRu": "UCAS и регистрация на тест",
+      "titleEn": "Submit UCAS & Test Registration",
+      "descriptionUz": "15-oktabrgacha UCAS va kerakli kirish imtihoniga ro‘yxatdan o‘ting.",
+      "descriptionRu": "Подайте UCAS до 15 октября и зарегистрируйтесь на тест (ESAT/TMUA/LNAT).",
+      "descriptionEn": "Submit UCAS by Oct 15 and register for subject test."
+    },
+    {
+      "order": 2,
+      "titleUz": "My Cambridge Application",
+      "titleRu": "Дополнительная анкета My Cambridge",
+      "titleEn": "Complete My Cambridge Application",
+      "descriptionUz": "Oktabr oxirigacha qo‘shimcha Cambridge anketasini to‘ldiring.",
+      "descriptionRu": "Заполните My Cambridge Application в конце октября.",
+      "descriptionEn": "Complete supplementary questionnaire and submit transcripts."
+    },
+    {
+      "order": 3,
+      "titleUz": "Kollej suhbatlari",
+      "titleRu": "Интервью в колледже",
+      "titleEn": "College Academic Interviews",
+      "descriptionUz": "Dekabr oyida kollej akademik suhbatlarida qatnashing.",
+      "descriptionRu": "Пройдите академические интервью в декабре.",
+      "descriptionEn": "Participate in December college interviews."
+    }
+  ],
+  "location": {
+    "address": "Q023-3 Trumpington Road, Cambridge, Newnham, Cambridge, Cambridgeshire, Cambridgeshire and Peterborough, England, CB2 8AE, United Kingdom",
+    "city": "Cambridge",
+    "country": "UK",
+    "latitude": 52.190201,
+    "longitude": 0.122256,
+    "nearestAirport": "London Stansted (STN) / London Heathrow (LHR)",
+    "gettingThereNotes": null,
+    "campusType": "URBAN",
+    "sourceUrl": "https://www.cam.ac.uk",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/university-of-cambridge/campus-1-full.webp",
+      "cardPath": "/media/universities/university-of-cambridge/campus-1-card.webp",
+      "thumbPath": "/media/universities/university-of-cambridge/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "University of Cambridge kampusi ko'rinishi",
+      "altTextRu": "Кампус University of Cambridge",
+      "altTextEn": "University of Cambridge campus view",
+      "caption": "Japanese Creeper growing over the walls of the University of Cambridge, UK",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cambridge_-_Japanese_Creeper_-_1320.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "authorCredit": "Jorge Royan",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Buyuk Britaniyaning yetakchi kollej universiteti. UCAS orqali 15-oktabrga qadar topshiriladi; yuqori akademik baholar (3 ta A*–A), suhbat va ko‘p yo‘nalishlarda IELTS 7.5 talab qilinadi.",
+    "shortSummaryRu": "Ведущий коллегиальный университет Великобритании. Заявки через UCAS до 15 октября; требуются интервью и IELTS 7.5 (мин. 7.0 по секциям).",
+    "shortSummaryEn": "Leading UK collegiate university. UCAS deadline is 15 October; requires subject-specific admissions assessments, academic interviews, and IELTS 7.5 for many courses.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.undergraduate.study.cam.ac.uk/apply/before/accepted-qualifications",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "foundedYear": 1209,
+    "contactAddress": "The Old Schools, Trinity Lane, Cambridge CB2 1TN, UK",
+    "sourceUrl": "https://www.undergraduate.study.cam.ac.uk/apply/before/accepted-qualifications",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  },
+  "campusLife": {
+    "housingAvailable": true,
+    "housingAcademicYear": "2025/2026",
+    "safetySupportServices": "College-allocated accommodation and Cambridge International Student Office.",
+    "cityClimateSummary": "Temperate maritime climate (2 to 8C winter, 14 to 23C summer).",
+    "sourceUrl": "https://www.undergraduate.study.cam.ac.uk/apply/before/accepted-qualifications",
+    "retrievedAt": "2026-12-02T11:27:34.240Z"
+  },
+  "essayPrompts": [
+    {
+      "title": "UCAS Statement + My Cambridge Application Short Note",
+      "promptText": "Core UCAS academic personal statement plus optional Cambridge-specific short statement on course fit.",
+      "academicYear": "2025/2026",
+      "required": true,
+      "sourceUrl": "https://www.undergraduate.study.cam.ac.uk/applying/after-ucas-application",
+      "retrievedAt": "2026-12-02T11:32:26.169Z"
+    }
+  ]
+}

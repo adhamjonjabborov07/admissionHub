@@ -1,0 +1,224 @@
+{
+  "slug": "webster-tashkent",
+  "nameUz": "Toshkentdagi Vebster Universiteti",
+  "nameRu": "Университет Вебстер в Ташкенте",
+  "nameEn": "Webster University Tashkent",
+  "country": "Uzbekistan",
+  "city": "Tashkent",
+  "website": "https://www.webster.uz",
+  "logoUrl": null,
+  "type": "PRIVATE",
+  "foundedYear": 2019,
+  "studentsCount": null,
+  "descriptionUz": "Arizalar onlayn qabul qilinadi; abituriyent o‘rta ta’limni (maktab, litsey yoki kollej) tugatgan bo‘lishi shart. Yiliga uchta qabul mavjud (kuzgi avgustda, bahorgi yanvarda boshlanadi).",
+  "descriptionRu": "Заявки принимаются онлайн; требуется оконченное среднее образование (школа, лицей или колледж). Три набора в год (осень с августа, весна с января).",
+  "descriptionEn": "Applications are online; applicant must have completed secondary education (lyceum, school or college). Three intakes per year (fall starts August, spring January).",
+  "rankPosition": null,
+  "rankingName": null,
+  "rankingYear": null,
+  "rankingSourceUrl": null,
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": null,
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": null,
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": null,
+  "languageOfInstruction": "English",
+  "scholarshipsText": null,
+  "financialAidAvailable": false,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.webster.uz",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.webster.uz",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Verified on webster.uz: IELTS 6.0 (conditional 5.5 ESL bridge), TOEFL iBT 80, Duolingo 120, SAT ERW 450, min GPA 2.5/4.0."
+    },
+    "tuition": {
+      "status": "NULL",
+      "sourceUrl": "https://www.webster.uz",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    },
+    "deadlines": {
+      "status": "NULL",
+      "sourceUrl": "https://www.webster.uz",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 6,
+    "minTOEFL": 80,
+    "minDuolingo": 120,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": 2.5,
+    "minCEFR": null,
+    "otherExams": "Direct entry: IELTS 6.0 / TOEFL 80 / Duolingo 120 / SAT ERW 450 + GPA 2.5. Conditional entry: IELTS 5.5 with ESL bridge.",
+    "requiredDocuments": [
+      "Online application",
+      "Completed secondary education certificate (lyceum, school, or college)"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.webster.uz",
+    "evidenceNote": "Verified on webster.uz: IELTS 6.0 (conditional 5.5 ESL bridge), TOEFL iBT 80, Duolingo 120, SAT ERW 450, min GPA 2.5/4.0."
+  },
+  "scoreRules": [
+    {
+      "criterion": "IELTS",
+      "minValue": 6,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "WEBSTER_ENG",
+      "sourceUrl": "https://www.webster.uz",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Direct full admission IELTS 6.0 (5.5 conditional ESL bridge)."
+    },
+    {
+      "criterion": "TOEFL",
+      "minValue": 80,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "WEBSTER_ENG",
+      "sourceUrl": "https://www.webster.uz",
+      "academicYear": "2026/2027",
+      "evidenceNote": "TOEFL iBT 80 for direct undergraduate admission."
+    },
+    {
+      "criterion": "GPA",
+      "minValue": 2.5,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "WEBSTER_GPA",
+      "sourceUrl": "https://www.webster.uz",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum high school GPA 2.5 on a 4.0 scale."
+    }
+  ],
+  "programs": [
+    {
+      "name": "Business Administration",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Economics",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "International Law (LLB)",
+      "majorCategory": "Law",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Onlayn ariza",
+      "titleRu": "Онлайн-заявка",
+      "titleEn": "Apply Online",
+      "descriptionUz": "webster.uz orqali 3 ta qabul davridan biriga onlayn ariza yuboring.",
+      "descriptionRu": "Подайте онлайн-заявку на один из 3 наборов на webster.uz.",
+      "descriptionEn": "Submit online application on webster.uz for one of three annual intakes (fall August, spring January)."
+    }
+  ],
+  "location": {
+    "address": "Webster University in Tashkent, 13, Navoiy ko'chasi, Shayhontohur Tumani, Toshkent, 100011, Oʻzbekiston",
+    "city": "Tashkent",
+    "country": "Uzbekistan",
+    "latitude": 41.320048,
+    "longitude": 69.261603,
+    "nearestAirport": "Tashkent International Airport (TAS)",
+    "gettingThereNotes": null,
+    "campusType": "URBAN",
+    "sourceUrl": "https://www.webster.uz",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/webster-tashkent/campus-1-full.webp",
+      "cardPath": "/media/universities/webster-tashkent/campus-1-card.webp",
+      "thumbPath": "/media/universities/webster-tashkent/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "Webster University Tashkent kampusi ko'rinishi",
+      "altTextRu": "Кампус Webster University Tashkent",
+      "altTextEn": "Webster University Tashkent campus view",
+      "caption": "Webster University Tashkent",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Webster_University_Tashkent.png",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "authorCredit": "Alpasli",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Arizalar onlayn qabul qilinadi; abituriyent o‘rta ta’limni (maktab, litsey yoki kollej) tugatgan bo‘lishi shart. Yiliga uchta qabul mavjud (kuzgi avgustda, bahorgi yanvarda boshlanadi).",
+    "shortSummaryRu": "Заявки принимаются онлайн; требуется оконченное среднее образование (школа, лицей или колледж). Три набора в год (осень с августа, весна с января).",
+    "shortSummaryEn": "Applications are online; applicant must have completed secondary education (lyceum, school or college). Three intakes per year (fall starts August, spring January).",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.webster.uz",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "foundedYear": 2019,
+    "admissionsEmail": "uzadmissions@webster.edu",
+    "admissionsPhone": "+998 55 503 00 66",
+    "contactAddress": "13 Navoi Avenue, Tashkent 100011, Uzbekistan",
+    "sourceUrl": "https://www.webster.uz",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  },
+  "campusLife": {
+    "housingAvailable": true,
+    "cityClimateSummary": "Continental climate (-2 to 8C winter, 22 to 36C summer).",
+    "sourceUrl": "https://www.webster.uz",
+    "retrievedAt": "2026-12-02T11:27:34.240Z"
+  }
+}

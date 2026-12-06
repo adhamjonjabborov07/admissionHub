@@ -1,0 +1,228 @@
+{
+  "slug": "upenn",
+  "nameUz": "Pensilvaniya Universiteti (University of Pennsylvania)",
+  "nameRu": "Пенсильванский университет (UPenn)",
+  "nameEn": "University of Pennsylvania (UPenn)",
+  "country": "USA",
+  "city": "Philadelphia, PA",
+  "website": "https://www.upenn.edu",
+  "logoUrl": null,
+  "type": "PRIVATE",
+  "foundedYear": 1740,
+  "studentsCount": null,
+  "descriptionUz": "AQSh Ivy League universiteti (Wharton, Engineering, Arts & Sciences, Nursing). Ariza to‘lovi $75; 1-noyabr ED va 5-yanvar RD muddatlari; TOEFL/IELTS/DET ingliz tili sertifikati talab qilinadi.",
+  "descriptionRu": "Университет Лиги Плюща (США), включающий школу бизнеса Уортон. Сбор $75; дедлайны 1 ноября (ED) и 5 января (RD).",
+  "descriptionEn": "Ivy League research university home to the Wharton School, Engineering, Arts & Sciences, and Nursing. $75 application fee; ED Nov 1, RD Jan 5; TOEFL/IELTS/DET required for non-English instruction.",
+  "rankPosition": 15,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": 71000,
+  "tuitionMaxUSD": 75000,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": 71000,
+  "tuitionInternationalAcademicYear": "2025/2026",
+  "livingCostUSD": null,
+  "applicationFeeUSD": 75,
+  "applicationFeeUSDAcademicYear": "2026/2027",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #15",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "Tuition & mandatory fees ~$71,000–$75,000+ (upenn.edu SRFS). Need-based financial aid meets 100% of demonstrated need (need-aware for international applicants outside US/CA/MX).",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://admissions.upenn.edu",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admissions.upenn.edu",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "TOEFL/IELTS/DET required if English was not primary high school instruction; no strict numeric cutoff published."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admissions.upenn.edu",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2025/2026",
+      "evidenceNote": "Penn SRFS undergraduate tuition & mandatory fees ~$71k–$75k+; $75 app fee on upenn.edu."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admissions.upenn.edu",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": null,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "TOEFL iBT, IELTS, or Duolingo English Test required for non-English-medium schools; no official cutoff published.",
+    "requiredDocuments": [
+      "Common Application or Coalition Application + Penn-specific essays + $75 fee/waiver",
+      "Official High School Transcript + School Report + Midyear Report",
+      "Counselor recommendation + Two teacher evaluations",
+      "TOEFL / IELTS / Duolingo English Test (for non-English instruction)"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://admissions.upenn.edu",
+    "evidenceNote": "TOEFL/IELTS/DET required if English was not primary high school instruction; no strict numeric cutoff published."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "B.S. in Economics (Wharton)",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Calculus readiness strongly expected",
+      "programUrl": "https://admissions.upenn.edu",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.S.E. Computer Science (Penn Engineering)",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Strong Math & Physics",
+      "programUrl": "https://admissions.upenn.edu",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.S.E. Bioengineering & Mechanical Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Math & Sciences",
+      "programUrl": "https://admissions.upenn.edu",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.A. Philosophy, Politics & Economics",
+      "majorCategory": "Social Sciences",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://admissions.upenn.edu",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Early Decision (Binding)",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2026-11-01T23:59:00.000Z",
+      "decisionDate": "2026-12-15T00:00:00.000Z",
+      "notes": "Binding Early Decision",
+      "sourceUrl": "https://admissions.upenn.edu"
+    },
+    {
+      "roundName": "Regular Decision (RD)",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2027-01-05T23:59:00.000Z",
+      "decisionDate": "2027-03-27T00:00:00.000Z",
+      "notes": "Standard Regular Decision",
+      "sourceUrl": "https://admissions.upenn.edu"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Maktabni tanlash (Wharton/Engineering/CAS)",
+      "titleRu": "Выбор школы (Wharton/Engineering/CAS)",
+      "titleEn": "Select Penn Undergraduate School",
+      "descriptionUz": "To‘rtta bakalavriat maktabidan biriga to‘g‘ridan-to‘g‘ri ariza topshiring.",
+      "descriptionRu": "Подайте заявку напрямую в одну из 4 школ Пенна.",
+      "descriptionEn": "Apply directly to Wharton, Engineering, Arts & Sciences, or Nursing."
+    },
+    {
+      "order": 2,
+      "titleUz": "Common App va ingliz tili testi",
+      "titleRu": "Common App и языковой тест",
+      "titleEn": "Submit Common App & Scores",
+      "descriptionUz": "$75 to‘lov, tavsiyanomalar va TOEFL/IELTS/DET ballarini yuboring.",
+      "descriptionRu": "Отправьте Common App, рекомендации и IELTS/TOEFL/DET.",
+      "descriptionEn": "Submit Common Application, teacher letters, transcripts, and English test scores."
+    }
+  ],
+  "location": {
+    "address": "University of Pennsylvania, 1, Kimball Street, Schuylkill, South Philadelphia, Philadelphia, Philadelphia County, Pennsylvania, 19104, United States",
+    "city": "Philadelphia, PA",
+    "country": "USA",
+    "latitude": 39.952215,
+    "longitude": -75.195573,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.upenn.edu",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/upenn/campus-1-full.webp",
+      "cardPath": "/media/universities/upenn/campus-1-card.webp",
+      "thumbPath": "/media/universities/upenn/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "University of Pennsylvania (UPenn) kampusi ko'rinishi",
+      "altTextRu": "Кампус University of Pennsylvania (UPenn)",
+      "altTextEn": "University of Pennsylvania (UPenn) campus view",
+      "caption": "University of Pennsylvania (UPenn), Philadelphia, PA",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:College_and_Universities_-_University_of_Pennsylvania_-_University_of_Penn,_students_drilling_on_college_grounds_-_NARA_-_26429865.jpg",
+      "licenseName": "Public Domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "authorCredit": "Unknown author Unknown author or not provided",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "AQSh Ivy League universiteti (Wharton, Engineering, Arts & Sciences, Nursing). Ariza to‘lovi $75; 1-noyabr ED va 5-yanvar RD muddatlari; TOEFL/IELTS/DET ingliz tili sertifikati talab qilinadi.",
+    "shortSummaryRu": "Университет Лиги Плюща (США), включающий школу бизнеса Уортон. Сбор $75; дедлайны 1 ноября (ED) и 5 января (RD).",
+    "shortSummaryEn": "Ivy League research university home to the Wharton School, Engineering, Arts & Sciences, and Nursing. $75 application fee; ED Nov 1, RD Jan 5; TOEFL/IELTS/DET required for non-English instruction.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://admissions.upenn.edu",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://admissions.upenn.edu",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

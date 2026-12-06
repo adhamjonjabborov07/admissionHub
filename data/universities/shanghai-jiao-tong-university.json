@@ -1,0 +1,203 @@
+{
+  "slug": "shanghai-jiao-tong-university",
+  "nameUz": "Shanxay Jiao Tong Universiteti (SJTU)",
+  "nameRu": "Шанхайский университет Цзяо Тун (SJTU)",
+  "nameEn": "Shanghai Jiao Tong University (SJTU)",
+  "country": "China",
+  "city": "Shanghai",
+  "website": "https://www.sjtu.edu.cn",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1896,
+  "studentsCount": null,
+  "descriptionUz": "Xitoyning muhandislik va texnologiya gigantlaridan biri. 2027 qabul: Early Action 1-noyabr, Regular 31-mart (ingliz tilidagi Global College Engineering Cluster mavjud).",
+  "descriptionRu": "Один из ведущих инженерных вузов Китая (Шанхай). Сроки на 2027 год: Early Action 1 ноября, Regular 31 марта; доступны программы на английском.",
+  "descriptionEn": "Top Chinese engineering & research university in Shanghai. 2027 cycle deadlines Nov 1 (EA) and Mar 31 (Regular); offers English-taught Global College Engineering Cluster.",
+  "rankPosition": 47,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": null,
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #47",
+  "languageOfInstruction": "Chinese, English",
+  "scholarshipsText": "RMB tuition published on sjtu.edu.cn by track (Chinese-taught vs English Global College). SJTU Scholarship & CGS / Shanghai Gov Scholarships available.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.sjtu.edu.cn",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.sjtu.edu.cn",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "2027 cycle deadlines (EA Nov 1, Regular Mar 31) verified on sjtu.edu.cn."
+    },
+    "tuition": {
+      "status": "NULL",
+      "sourceUrl": "https://www.sjtu.edu.cn",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "RMB tuition & payment rules posted on sjtu.edu.cn per faculty track."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.sjtu.edu.cn",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": null,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "Comprehensive assessment/interview + SAT/IB/A-Level/Gaokao international track.",
+    "requiredDocuments": [
+      "SJTU Online Application / Common App (Global College)",
+      "High school transcripts & diploma",
+      "English/HSK certificates"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.sjtu.edu.cn",
+    "evidenceNote": "2027 cycle deadlines (EA Nov 1, Regular Mar 31) verified on sjtu.edu.cn."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "Engineering Cluster (Global College, English)",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "EA Nov 1 / Regular Mar 31",
+      "programUrl": "https://www.sjtu.edu.cn",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Computer Science & Technology",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "Chinese, English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.sjtu.edu.cn",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Business & Finance (Antai)",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "Chinese",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.sjtu.edu.cn",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Early Action (2027 Entry)",
+      "intake": "September 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2026-11-01T15:59:00.000Z",
+      "decisionDate": "2027-01-31T00:00:00.000Z",
+      "notes": "Beijing time Nov 1",
+      "sourceUrl": "https://www.sjtu.edu.cn"
+    },
+    {
+      "roundName": "Regular Decision (2027 Entry)",
+      "intake": "September 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2027-03-31T15:59:00.000Z",
+      "decisionDate": "2027-07-15T00:00:00.000Z",
+      "notes": "Beijing time Mar 31",
+      "sourceUrl": "https://www.sjtu.edu.cn"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "EA (Nov 1) yoki Regular (Mar 31) ariza",
+      "titleRu": "Заявка EA или Regular",
+      "titleEn": "Submit SJTU Application",
+      "descriptionUz": "Ingliz yoki xitoy tili dasturi uchun hujjat va intervyudan o‘ting.",
+      "descriptionRu": "Подайте документы до 1 ноября или 31 марта.",
+      "descriptionEn": "Apply by Nov 1 (EA) or Mar 31 (Regular) and attend SJTU interview."
+    }
+  ],
+  "location": {
+    "address": "上海市, 中国",
+    "city": "Shanghai",
+    "country": "China",
+    "latitude": 31.231271,
+    "longitude": 121.470015,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.sjtu.edu.cn",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/shanghai-jiao-tong-university/campus-1-full.webp",
+      "cardPath": "/media/universities/shanghai-jiao-tong-university/campus-1-card.webp",
+      "thumbPath": "/media/universities/shanghai-jiao-tong-university/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "Shanghai Jiao Tong University (SJTU) kampusi ko'rinishi",
+      "altTextRu": "Кампус Shanghai Jiao Tong University (SJTU)",
+      "altTextEn": "Shanghai Jiao Tong University (SJTU) campus view",
+      "caption": "Guglielmo Marconi at the foundation laying ceremony of the Marconi Memorial in SJTU, Shanghai China 1933",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guglielmo_Marconi_in_SJTU_Shanghai_1933.JPG",
+      "licenseName": "Public Domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "authorCredit": "Shanghai Jiao Tong University",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Xitoyning muhandislik va texnologiya gigantlaridan biri. 2027 qabul: Early Action 1-noyabr, Regular 31-mart (ingliz tilidagi Global College Engineering Cluster mavjud).",
+    "shortSummaryRu": "Один из ведущих инженерных вузов Китая (Шанхай). Сроки на 2027 год: Early Action 1 ноября, Regular 31 марта; доступны программы на английском.",
+    "shortSummaryEn": "Top Chinese engineering & research university in Shanghai. 2027 cycle deadlines Nov 1 (EA) and Mar 31 (Regular); offers English-taught Global College Engineering Cluster.",
+    "languageOfInstruction": "Chinese, English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.sjtu.edu.cn",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://www.sjtu.edu.cn",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

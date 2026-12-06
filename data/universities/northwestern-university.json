@@ -1,0 +1,219 @@
+{
+  "slug": "northwestern-university",
+  "nameUz": "Northwestern Universiteti (Northwestern University)",
+  "nameRu": "Северо-Западный университет (Northwestern)",
+  "nameEn": "Northwestern University",
+  "country": "USA",
+  "city": "Evanston, IL",
+  "website": "https://www.northwestern.edu",
+  "logoUrl": null,
+  "type": "PRIVATE",
+  "foundedYear": 1851,
+  "studentsCount": null,
+  "descriptionUz": "Chikago yaqinidagi yetakchi AQSh universiteti. 2026/27 o‘quv to‘lovi $71,802; $75 ariza to‘lovi; ED 1-noyabr va RD 4-yanvar; ingliz tili testi (TOEFL/IELTS/DET) talab etiladi.",
+  "descriptionRu": "Ведущий университет США в Эванстоне. Контракт 2026-27: $71,802; сбор $75; дедлайны ED 1 нояб и RD 4 янв; SAT/ACT опционально.",
+  "descriptionEn": "Leading private US research university near Chicago. 2026/27 tuition $71,802; $75 fee; ED Nov 1 / RD Jan 4; test-optional SAT/ACT; TOEFL/IELTS/DET required for non-English secondary study.",
+  "rankPosition": 41,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": 71802,
+  "tuitionMaxUSD": 71802,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": 71802,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": 75,
+  "applicationFeeUSDAcademicYear": "2026/2027",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #41",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "2026-2027 tuition $71,802 on northwestern.edu; $75 app fee. Need-based aid available for admitted international students (need-aware; apply at admission).",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.northwestern.edu",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.northwestern.edu",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "TOEFL/IELTS/DET required if English was not primary language of instruction; SAT/ACT optional."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.northwestern.edu",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "2026/27 tuition $71,802 and $75 fee verified on northwestern.edu."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.northwestern.edu",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": null,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "Test-optional for SAT/ACT; English proficiency proof (TOEFL/IELTS/DET) required without published numeric floor.",
+    "requiredDocuments": [
+      "Common App or Coalition on Scoir + $75 fee/waiver",
+      "Secondary School Report & transcripts + Midyear Report",
+      "Counselor + teacher recommendation",
+      "TOEFL / IELTS / DET (no published cutoff)"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.northwestern.edu",
+    "evidenceNote": "TOEFL/IELTS/DET required if English was not primary language of instruction; SAT/ACT optional."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "B.S./B.A. Computer Science (McCormick / Weinberg)",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.northwestern.edu",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.S. Industrial & Mechanical Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "McCormick School of Engineering",
+      "programUrl": "https://www.northwestern.edu",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.A. Economics (Weinberg)",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.northwestern.edu",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.S. Journalism (Medill)",
+      "majorCategory": "Humanities",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.northwestern.edu",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Early Decision (Binding)",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2026-11-01T23:59:00.000Z",
+      "decisionDate": "2026-12-15T00:00:00.000Z",
+      "notes": "Aid due Dec 1",
+      "sourceUrl": "https://www.northwestern.edu"
+    },
+    {
+      "roundName": "Regular Decision (RD)",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2027-01-04T23:59:00.000Z",
+      "decisionDate": "2027-03-27T00:00:00.000Z",
+      "notes": "Aid due Feb 1",
+      "sourceUrl": "https://www.northwestern.edu"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Common App va Northwestern essesi",
+      "titleRu": "Common App и эссе",
+      "titleEn": "Submit Common App & Supplements",
+      "descriptionUz": "1-noyabr (ED) yoki 4-yanvar (RD) gacha ariza va $75 topshiring.",
+      "descriptionRu": "Подайте форму до 1 нояб (ED) или 4 янв (RD).",
+      "descriptionEn": "Submit Common/Coalition application, $75 fee/waiver, and English test score."
+    }
+  ],
+  "location": {
+    "address": "Northwestern University, 633, Clark Street, Downtown, Evanston, Evanston Township, Cook County, Illinois, 60208, United States",
+    "city": "Evanston, IL",
+    "country": "USA",
+    "latitude": 42.055716,
+    "longitude": -87.675295,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.northwestern.edu",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/northwestern-university/campus-1-full.webp",
+      "cardPath": "/media/universities/northwestern-university/campus-1-card.webp",
+      "thumbPath": "/media/universities/northwestern-university/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "Northwestern University kampusi ko'rinishi",
+      "altTextRu": "Кампус Northwestern University",
+      "altTextEn": "Northwestern University campus view",
+      "caption": "Northwestern University Library, Northwestern University, Evanston, Illinois, USA.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northwestern_University_Library,_Evanston,_IL.JPG",
+      "licenseName": "Public Domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "authorCredit": "Daderot",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Chikago yaqinidagi yetakchi AQSh universiteti. 2026/27 o‘quv to‘lovi $71,802; $75 ariza to‘lovi; ED 1-noyabr va RD 4-yanvar; ingliz tili testi (TOEFL/IELTS/DET) talab etiladi.",
+    "shortSummaryRu": "Ведущий университет США в Эванстоне. Контракт 2026-27: $71,802; сбор $75; дедлайны ED 1 нояб и RD 4 янв; SAT/ACT опционально.",
+    "shortSummaryEn": "Leading private US research university near Chicago. 2026/27 tuition $71,802; $75 fee; ED Nov 1 / RD Jan 4; test-optional SAT/ACT; TOEFL/IELTS/DET required for non-English secondary study.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.northwestern.edu",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://www.northwestern.edu",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

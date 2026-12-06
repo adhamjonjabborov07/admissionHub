@@ -1,0 +1,169 @@
+{
+  "slug": "kit-karlsruhe",
+  "nameUz": "Karlsrue Texnologiya Instituti (KIT)",
+  "nameRu": "Технологический институт Карлсруэ (KIT)",
+  "nameEn": "Karlsruhe Institute of Technology (KIT)",
+  "country": "Germany",
+  "city": "Karlsruhe",
+  "website": "https://www.kit.edu",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1825,
+  "studentsCount": null,
+  "descriptionUz": "Germaniyaning yetakchi muhandislik va informatika instituti. Non-EU to‘lovi €1,500/semestr (Baden-Vyurtemberg); nemis tili (yoki Carl Benz ingliz dasturi).",
+  "descriptionRu": "Ведущий технический институт Германии (Карлсруэ). Плата не-ЕС €1,500/сем (Баден-Вюртемберг); немецкий C1 (или англ. BSc Carl Benz School).",
+  "descriptionEn": "Germany’s premier research university & Helmholtz center in Engineering/CS. Non-EU state tuition €1,500/semester (Baden-Württemberg); German-taught + English Carl Benz MechEng track.",
+  "rankPosition": 98,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": null,
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #98",
+  "languageOfInstruction": "German, English",
+  "scholarshipsText": "Baden-Württemberg €1,500/semester non-EU fee verified on kit.edu (+ ~€180–200 semester fee; Carl Benz English BSc carries separate private fees).",
+  "financialAidAvailable": false,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.kit.edu",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "NULL",
+      "sourceUrl": "https://www.kit.edu",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "DSH-2/TestDaF for German tracks; B2 English for Carl Benz School."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.kit.edu",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "€1,500/semester Baden-Württemberg non-EU fee verified on kit.edu."
+    },
+    "deadlines": {
+      "status": "NULL",
+      "sourceUrl": "https://www.kit.edu",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": null,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": "C1",
+    "otherExams": "HZB / Studienkolleg + German DSH-2/TestDaF.",
+    "requiredDocuments": [
+      "KIT International Application",
+      "Apostilled secondary certificate",
+      "German DSH-2/TestDaF or English certificate"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.kit.edu",
+    "evidenceNote": "DSH-2/TestDaF for German tracks; B2 English for Carl Benz School."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "B.Sc. Informatik (Computer Science)",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "German, English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.kit.edu",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.Sc. Mechanical Engineering (Maschinenbau / Carl Benz)",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "German, English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.kit.edu",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Rasmiy talablarni tekshirish va ariza topshirish",
+      "titleRu": "Проверка требований и подача заявки",
+      "titleEn": "Verify Official Criteria & Submit Application",
+      "descriptionUz": "Karlsruhe Institute of Technology (KIT) rasmiy qabul portalidan hujjatlar ro‘yxati, til sertifikati va muddatlarni tekshirib onlayn topshiring.",
+      "descriptionRu": "Проверьте требования к документам, языковым тестам и дедлайнам на официальном портале Karlsruhe Institute of Technology (KIT) и подайте заявку.",
+      "descriptionEn": "Confirm programme prerequisites, language proficiency, and deadlines directly on Karlsruhe Institute of Technology (KIT)'s official portal before applying."
+    }
+  ],
+  "location": {
+    "address": "Karlsruhe, Baden-Württemberg, Deutschland",
+    "city": "Karlsruhe",
+    "country": "Germany",
+    "latitude": 49.00687,
+    "longitude": 8.40342,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.kit.edu",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/kit-karlsruhe/campus-1-full.webp",
+      "cardPath": "/media/universities/kit-karlsruhe/campus-1-card.webp",
+      "thumbPath": "/media/universities/kit-karlsruhe/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "Karlsruhe Institute of Technology (KIT) kampusi ko'rinishi",
+      "altTextRu": "Кампус Karlsruhe Institute of Technology (KIT)",
+      "altTextEn": "Karlsruhe Institute of Technology (KIT) campus view",
+      "caption": "Electrotechnical Institute, Karlsruhe , Baden-Württemberg , Germany",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karlsruhe,_Elektrotechnisches_Institut_--_2013_--_5260.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "authorCredit": "Dietmar Rabich",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Germaniyaning yetakchi muhandislik va informatika instituti. Non-EU to‘lovi €1,500/semestr (Baden-Vyurtemberg); nemis tili (yoki Carl Benz ingliz dasturi).",
+    "shortSummaryRu": "Ведущий технический институт Германии (Карлсруэ). Плата не-ЕС €1,500/сем (Баден-Вюртемберг); немецкий C1 (или англ. BSc Carl Benz School).",
+    "shortSummaryEn": "Germany’s premier research university & Helmholtz center in Engineering/CS. Non-EU state tuition €1,500/semester (Baden-Württemberg); German-taught + English Carl Benz MechEng track.",
+    "languageOfInstruction": "German, English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.kit.edu",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://www.kit.edu",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

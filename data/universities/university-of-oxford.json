@@ -1,0 +1,274 @@
+{
+  "slug": "university-of-oxford",
+  "nameUz": "Oksford Universiteti (University of Oxford)",
+  "nameRu": "Оксфордский университет (University of Oxford)",
+  "nameEn": "University of Oxford",
+  "country": "UK",
+  "city": "Oxford",
+  "website": "https://www.ox.ac.uk",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1096,
+  "studentsCount": null,
+  "descriptionUz": "Dunyodagi eng qadimiy ingliz tilli universitetlardan biri. UCAS orqali 15-oktabr muddatiga qadar hujjat topshiriladi; ingliz tili (Standard/Higher) va kurs testlari talab etiladi.",
+  "descriptionRu": "Один из старейших университетов мира. Заявки подаются через UCAS до 15 октября; требуются профильные экзамены и высокий уровень английского.",
+  "descriptionEn": "Historic UK collegiate research university. All undergraduate applications go through UCAS by 15 October with course-specific admissions tests and English requirements.",
+  "rankPosition": 4,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": null,
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #4",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "Overseas fees charged in GBP per course on ox.ac.uk/course-fees. Reach Oxford Scholarships cover course fees and living costs for low-income countries (including Uzbekistan).",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.ox.ac.uk/admissions/undergraduate",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.ox.ac.uk/admissions/undergraduate/applying-to-oxford/for-international-students/english-language-requirements",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Standard or Higher English level (Higher = IELTS 7.5 overall, 7.0 each). Course admissions tests & UCAS Oct 15 cutoff."
+    },
+    "tuition": {
+      "status": "NULL",
+      "sourceUrl": "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/course-fees",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Fees published in GBP per course; Reach Oxford Scholarship available for international applicants."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.ox.ac.uk/admissions/undergraduate/applying-to-oxford/dates-and-deadlines",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 7,
+    "minTOEFL": 100,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": "C1",
+    "otherExams": "Subject-specific Oxford admissions tests (MAT, PAT, LNAT, UCAT, TSA, etc.) + interview required.",
+    "requiredDocuments": [
+      "UCAS application (deadline 15 October, 18:00 UK time)",
+      "Academic reference & predicted grades",
+      "Written work (for certain humanities/social science courses)",
+      "English language proficiency test (Standard 7.0 or Higher 7.5 IELTS)"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.ox.ac.uk/admissions/undergraduate/applying-to-oxford/for-international-students/english-language-requirements",
+    "evidenceNote": "Standard or Higher English level (Higher = IELTS 7.5 overall, 7.0 each). Course admissions tests & UCAS Oct 15 cutoff."
+  },
+  "scoreRules": [
+    {
+      "criterion": "IELTS",
+      "minValue": 7,
+      "recommendedValue": 7.5,
+      "weightingFormula": null,
+      "formulaCode": "OXFORD_ENG",
+      "sourceUrl": "https://www.ox.ac.uk/admissions/undergraduate/applying-to-oxford/for-international-students/english-language-requirements",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Oxford sets Standard (7.0) and Higher (7.5 overall, min 7.0 per band for most courses)."
+    }
+  ],
+  "programs": [
+    {
+      "name": "BA/MCompSci Computer Science",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "MAT admissions test + IELTS Higher (7.5)",
+      "programUrl": "https://www.ox.ac.uk/admissions/undergraduate",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "BA Philosophy, Politics and Economics (PPE)",
+      "majorCategory": "Social Sciences",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "TSA admissions test + IELTS Higher (7.5)",
+      "programUrl": "https://www.ox.ac.uk/admissions/undergraduate",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "MEng Engineering Science",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "PAT admissions test",
+      "programUrl": "https://www.ox.ac.uk/admissions/undergraduate",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "BA Jurisprudence (Law)",
+      "majorCategory": "Law",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "LNAT admissions test",
+      "programUrl": "https://www.ox.ac.uk/admissions/undergraduate",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "BM BCh Medicine",
+      "majorCategory": "Medicine",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "UCAT admissions test",
+      "programUrl": "https://www.ox.ac.uk/admissions/undergraduate",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "UCAS Deadline (2027 Entry)",
+      "intake": "October 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2026-10-15T18:00:00.000Z",
+      "decisionDate": "2027-01-14T00:00:00.000Z",
+      "notes": "Strict UCAS deadline for all Oxford undergraduate courses",
+      "sourceUrl": "https://www.ox.ac.uk/admissions/undergraduate/applying-to-oxford/dates-and-deadlines"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Kurs va kollejni tanlash",
+      "titleRu": "Выбор курса и колледжа",
+      "titleEn": "Choose Course & Admissions Test",
+      "descriptionUz": "Oktabr oyigacha UCAS va kursga xos kirish testini ro‘yxatdan o‘tkazing.",
+      "descriptionRu": "Зарегистрируйтесь на профильный тест и выберите курс.",
+      "descriptionEn": "Select course and register for required Oxford admissions test."
+    },
+    {
+      "order": 2,
+      "titleUz": "15-oktabrgacha UCAS topshirish",
+      "titleRu": "Подача UCAS до 15 октября",
+      "titleEn": "Submit UCAS by Oct 15",
+      "descriptionUz": "UCAS formasini 15-oktabr 18:00 (UK) gacha yuboring.",
+      "descriptionRu": "Отправьте заявку UCAS строго до 15 октября.",
+      "descriptionEn": "Submit UCAS application before the strict October 15 deadline."
+    },
+    {
+      "order": 3,
+      "titleUz": "Dekabr intervyulari",
+      "titleRu": "Декабрьские интервью",
+      "titleEn": "December Academic Interviews",
+      "descriptionUz": "Saralangan nomzodlar dekabrda akademik suhbatga taklif qilinadi.",
+      "descriptionRu": "Приглашённые кандидаты проходят академические интервью в декабре.",
+      "descriptionEn": "Shortlisted candidates attend academic interviews in December."
+    }
+  ],
+  "location": {
+    "address": "Old Road Campus, University of Oxford, Old Road, Headington, Oxford, Oxfordshire, England, OX3 7GB, United Kingdom",
+    "city": "Oxford",
+    "country": "UK",
+    "latitude": 51.752546,
+    "longitude": -1.214317,
+    "nearestAirport": "London Heathrow (LHR) / Gatwick (LGW)",
+    "gettingThereNotes": null,
+    "campusType": "URBAN",
+    "sourceUrl": "https://www.ox.ac.uk",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/university-of-oxford/campus-1-full.webp",
+      "cardPath": "/media/universities/university-of-oxford/campus-1-card.webp",
+      "thumbPath": "/media/universities/university-of-oxford/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "University of Oxford kampusi ko'rinishi",
+      "altTextRu": "Кампус University of Oxford",
+      "altTextEn": "University of Oxford campus view",
+      "caption": "The Radcliffe Camera in Oxford, England as viewed from the tower of the Church of St Mary the Virgin. This is a 10 (2x5) segment panorama taken by myself with a Canon 5D and 70-200mm f/2.8L at 70mm. This is a photo of li",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Radcliffe_Camera,_Oxford_-_Oct_2006.jpg",
+      "licenseName": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "authorCredit": "Diliff",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Dunyodagi eng qadimiy ingliz tilli universitetlardan biri. UCAS orqali 15-oktabr muddatiga qadar hujjat topshiriladi; ingliz tili (Standard/Higher) va kurs testlari talab etiladi.",
+    "shortSummaryRu": "Один из старейших университетов мира. Заявки подаются через UCAS до 15 октября; требуются профильные экзамены и высокий уровень английского.",
+    "shortSummaryEn": "Historic UK collegiate research university. All undergraduate applications go through UCAS by 15 October with course-specific admissions tests and English requirements.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.ox.ac.uk/admissions/undergraduate",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "foundedYear": 1096,
+    "contactAddress": "University Offices, Wellington Square, Oxford OX1 2JD, UK",
+    "sourceUrl": "https://www.ox.ac.uk/admissions/undergraduate",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  },
+  "campusLife": {
+    "housingAvailable": true,
+    "housingAcademicYear": "2025/2026",
+    "safetySupportServices": "College-based pastoral care, accommodation, and Oxford International Student Advice.",
+    "cityClimateSummary": "Temperate maritime climate with mild winters (2 to 8C) and cool summers (14 to 22C).",
+    "sourceUrl": "https://www.ox.ac.uk/admissions/undergraduate",
+    "retrievedAt": "2026-12-02T11:27:34.240Z"
+  },
+  "essayPrompts": [
+    {
+      "title": "UCAS Personal Statement (Structured)",
+      "promptText": "Academic motivation for the chosen course, super-curricular preparation beyond the school syllabus, and relevant independent work.",
+      "academicYear": "2025/2026",
+      "required": true,
+      "sourceUrl": "https://www.ox.ac.uk/admissions/undergraduate/applying-to-oxford/guide/personal-statement",
+      "retrievedAt": "2026-12-02T11:32:26.169Z"
+    }
+  ]
+}

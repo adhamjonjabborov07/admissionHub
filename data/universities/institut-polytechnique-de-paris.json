@@ -1,0 +1,204 @@
+{
+  "slug": "institut-polytechnique-de-paris",
+  "nameUz": "Parij Politexnika Instituti (IP Paris / École Polytechnique)",
+  "nameRu": "Политехнический институт Парижа (IP Paris)",
+  "nameEn": "Institut Polytechnique de Paris (IP Paris)",
+  "country": "France",
+  "city": "Palaiseau (Paris)",
+  "website": "https://www.ip-paris.fr",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 2019,
+  "studentsCount": null,
+  "descriptionUz": "Fransiyaning yetakchi muhandislik alyansi (École Polytechnique Bachelor of Science ingliz tilida). 2026/27 non-EU to‘lovi €19,600/yil; 3 ta qabul bosqichi va 50 daqiqalik suhbat.",
+  "descriptionRu": "Ведущий инженерный кластер Франции. Бакалавриат École Polytechnique на английском: €19,600/год для не-ЕС (2026/27), 3 раунда подачи (октябрь, январь, февраль).",
+  "descriptionEn": "Premier French STEM alliance featuring École Polytechnique’s English-taught Bachelor of Science. 2026/27 non-EU tuition €19,600/yr (€15,900 EU); 3 rounds + technical math interview.",
+  "rankPosition": 40,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": null,
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #40",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "2026/2027 EUR (polytechnique.edu): EU €15,900/yr; Non-EU €19,600/yr (fixed for 3 years). Women in Science scholarship & interest-free loans available.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.ip-paris.fr/en",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.ip-paris.fr/en",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "CEFR C1 English proficiency + advanced math & science + 50-minute interview."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.ip-paris.fr/en",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "€15,900 (EU) / €19,600 (non-EU) EUR tuition verified on polytechnique.edu."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.ip-paris.fr/en",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": null,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": "C1",
+    "otherExams": "50-minute English mathematics & motivational interview for shortlisted candidates.",
+    "requiredDocuments": [
+      "IP Paris / École Polytechnique Bachelor Portal application",
+      "High school transcripts (strong advanced Math & Science)",
+      "English proficiency certificate (C1)",
+      "Personal statement & two teacher recommendations"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.ip-paris.fr/en",
+    "evidenceNote": "CEFR C1 English proficiency + advanced math & science + 50-minute interview."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "B.Sc. Mathematics & Computer Science (Double Major)",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "3-year program; €19,600 non-EU",
+      "programUrl": "https://www.ip-paris.fr/en",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.Sc. Mathematics & Physics (Double Major)",
+      "majorCategory": "Natural Sciences",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "3-year program; €19,600 non-EU",
+      "programUrl": "https://www.ip-paris.fr/en",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.Sc. Mathematics & Economics (Double Major)",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "3-year program; €19,600 non-EU",
+      "programUrl": "https://www.ip-paris.fr/en",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Round 1",
+      "intake": "September 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2026-10-20T23:59:00.000Z",
+      "decisionDate": null,
+      "notes": "First round for École Polytechnique BSc",
+      "sourceUrl": "https://www.ip-paris.fr/en"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Onlayn ariza (Round 1/2/3)",
+      "titleRu": "Онлайн-заявка (Раунд 1/2/3)",
+      "titleEn": "Apply in Round 1, 2, or 3",
+      "descriptionUz": "Matematika va fizika baholari hamda tavsiyanomalarni yuklang.",
+      "descriptionRu": "Загрузите оценки по математике и рекомендации.",
+      "descriptionEn": "Submit Bachelor application with math/science transcripts and teacher letters."
+    },
+    {
+      "order": 2,
+      "titleUz": "Matematik og‘zaki suhbat",
+      "titleRu": "Математическое интервью",
+      "titleEn": "50-Min Technical & Motivation Interview",
+      "descriptionUz": "Saralangan nomzodlar ingliz tilida matematik suhbatdan o‘tadi.",
+      "descriptionRu": "Пройдите 50-минутное интервью по математике и мотивации.",
+      "descriptionEn": "Complete the 50-minute English math/motivation interview."
+    }
+  ],
+  "location": {
+    "address": "Institut Photovoltaïque d'Île de France, Boulevard Thomas Gobert, La Vauve - École Polytechnique, Campus Urbain de Paris-Saclay, Palaiseau, Essonne, Île-de-France, France métropolitaine, 91120, France",
+    "city": "Palaiseau (Paris)",
+    "country": "France",
+    "latitude": 48.711981,
+    "longitude": 2.200935,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.ip-paris.fr",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/institut-polytechnique-de-paris/campus-1-full.webp",
+      "cardPath": "/media/universities/institut-polytechnique-de-paris/campus-1-card.webp",
+      "thumbPath": "/media/universities/institut-polytechnique-de-paris/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "Institut Polytechnique de Paris (IP Paris) kampusi ko'rinishi",
+      "altTextRu": "Кампус Institut Polytechnique de Paris (IP Paris)",
+      "altTextEn": "Institut Polytechnique de Paris (IP Paris) campus view",
+      "caption": "Entrée de l’Institut polytechnique de Paris (IP Paris)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Institut_polytechnique_de_Paris_main_entrance.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "authorCredit": "RutoSu",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Fransiyaning yetakchi muhandislik alyansi (École Polytechnique Bachelor of Science ingliz tilida). 2026/27 non-EU to‘lovi €19,600/yil; 3 ta qabul bosqichi va 50 daqiqalik suhbat.",
+    "shortSummaryRu": "Ведущий инженерный кластер Франции. Бакалавриат École Polytechnique на английском: €19,600/год для не-ЕС (2026/27), 3 раунда подачи (октябрь, январь, февраль).",
+    "shortSummaryEn": "Premier French STEM alliance featuring École Polytechnique’s English-taught Bachelor of Science. 2026/27 non-EU tuition €19,600/yr (€15,900 EU); 3 rounds + technical math interview.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.ip-paris.fr/en",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://www.ip-paris.fr/en",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

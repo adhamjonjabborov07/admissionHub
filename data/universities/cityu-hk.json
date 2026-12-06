@@ -1,0 +1,203 @@
+{
+  "slug": "cityu-hk",
+  "nameUz": "Gonkong Shahar Universiteti (CityUHK)",
+  "nameRu": "Городской университет Гонконга (CityUHK)",
+  "nameEn": "City University of Hong Kong (CityUHK)",
+  "country": "Hong Kong SAR",
+  "city": "Hong Kong",
+  "website": "https://www.cityu.edu.hk",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1984,
+  "studentsCount": null,
+  "descriptionUz": "Gonkongdagi innovatsion universitet. Kontrakt HK$240,000/yil, ariza HK$600; TOEFL 79; muddatlar 15-noyabr va 15-yanvar.",
+  "descriptionRu": "Ведущий университет Гонконга. Контракт HK$240,000/год, сбор HK$600; TOEFL 79; дедлайны 15 нояб и 15 янв.",
+  "descriptionEn": "Top Hong Kong innovation university. 2027 entry non-local tuition HK$240,000/yr (BVM HK$400k); app fee HK$600; TOEFL 79 (4 revised) / IELTS 6.5; Early Nov 15, Regular Jan 15.",
+  "rankPosition": 63,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": null,
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #63",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "2027 cohort HKD (cityu.edu.hk): Tuition HK$240,000/yr (BVM HK$400,000), fixed across normal duration; App fee HK$600. Full/Tuition Entrance Scholarships.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.cityu.edu.hk",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.cityu.edu.hk",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "TOEFL 79 (4 revised) verified on cityu.edu.hk (IELTS 6.5 standard equivalent)."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.cityu.edu.hk",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "HK$240,000/yr tuition and HK$600 fee verified on cityu.edu.hk."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.cityu.edu.hk",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 6.5,
+    "minTOEFL": 79,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "IB / GCE A-Level / SAT+AP or international national diplomas.",
+    "requiredDocuments": [
+      "CityU Non-Local Application + HK$600 fee",
+      "High school transcripts & predicted grades",
+      "IELTS 6.5 or TOEFL 79"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.cityu.edu.hk",
+    "evidenceNote": "TOEFL 79 (4 revised) verified on cityu.edu.hk (IELTS 6.5 standard equivalent)."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "BSc Computer Science",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.cityu.edu.hk",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "BEng Mechanical & Aerospace Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.cityu.edu.hk",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "BBA Accountancy & Finance",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.cityu.edu.hk",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Early Application Deadline",
+      "intake": "September 2027",
+      "academicYear": "2027/2028",
+      "closesAt": "2026-11-15T23:59:00.000Z",
+      "decisionDate": null,
+      "notes": "2 choices covered by HK$600",
+      "sourceUrl": "https://www.cityu.edu.hk"
+    },
+    {
+      "roundName": "Regular Application Deadline",
+      "intake": "September 2027",
+      "academicYear": "2027/2028",
+      "closesAt": "2027-01-15T23:59:00.000Z",
+      "decisionDate": null,
+      "notes": "Rolling evaluation thereafter",
+      "sourceUrl": "https://www.cityu.edu.hk"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Rasmiy talablarni tekshirish va ariza topshirish",
+      "titleRu": "Проверка требований и подача заявки",
+      "titleEn": "Verify Official Criteria & Submit Application",
+      "descriptionUz": "City University of Hong Kong (CityUHK) rasmiy qabul portalidan hujjatlar ro‘yxati, til sertifikati va muddatlarni tekshirib onlayn topshiring.",
+      "descriptionRu": "Проверьте требования к документам, языковым тестам и дедлайнам на официальном портале City University of Hong Kong (CityUHK) и подайте заявку.",
+      "descriptionEn": "Confirm programme prerequisites, language proficiency, and deadlines directly on City University of Hong Kong (CityUHK)'s official portal before applying."
+    }
+  ],
+  "location": {
+    "address": "香港 Hong Kong, 中国",
+    "city": "Hong Kong",
+    "country": "Hong Kong SAR",
+    "latitude": 22.281833,
+    "longitude": 114.158283,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.cityu.edu.hk",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/cityu-hk/campus-1-full.webp",
+      "cardPath": "/media/universities/cityu-hk/campus-1-card.webp",
+      "thumbPath": "/media/universities/cityu-hk/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "City University of Hong Kong (CityUHK) kampusi ko'rinishi",
+      "altTextRu": "Кампус City University of Hong Kong (CityUHK)",
+      "altTextEn": "City University of Hong Kong (CityUHK) campus view",
+      "caption": "City University of Hong Kong",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cityuhk.JPG",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "authorCredit": "Simon Shek",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Gonkongdagi innovatsion universitet. Kontrakt HK$240,000/yil, ariza HK$600; TOEFL 79; muddatlar 15-noyabr va 15-yanvar.",
+    "shortSummaryRu": "Ведущий университет Гонконга. Контракт HK$240,000/год, сбор HK$600; TOEFL 79; дедлайны 15 нояб и 15 янв.",
+    "shortSummaryEn": "Top Hong Kong innovation university. 2027 entry non-local tuition HK$240,000/yr (BVM HK$400k); app fee HK$600; TOEFL 79 (4 revised) / IELTS 6.5; Early Nov 15, Regular Jan 15.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.cityu.edu.hk",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://www.cityu.edu.hk",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" role="img" aria-label="UniPath Logo">
+  <rect width="40" height="40" rx="10" fill="#0E0E0E" />
+  <path d="M11 11V22C11 26.97 15.03 31 20 31C24.97 31 29 26.97 29 22V11" stroke="#F6F5F1" stroke-width="3" stroke-linecap="square" />
+  <rect x="25" y="10" width="6" height="6" fill="#FF4F1F" />
+</svg>

@@ -1,0 +1,251 @@
+{
+  "slug": "ntu-singapore",
+  "nameUz": "Nanyang Texnologiya Universiteti (NTU)",
+  "nameRu": "Наньянский технологический университет (NTU)",
+  "nameEn": "Nanyang Technological University (NTU Singapore)",
+  "country": "Singapore",
+  "city": "Singapore",
+  "website": "https://www.ntu.edu.sg",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1991,
+  "studentsCount": null,
+  "descriptionUz": "Singapurning muhandislik va texnologiya markazi. IELTS 6.5 (W/S >= 6.5), TOEFL 90 yoki SAT 1250 min; xalqaro qabul 15-oktabrdan 19-martgacha.",
+  "descriptionRu": "Ведущий инженерно-технологический вуз Сингапура. Минимумы: IELTS 6.5 (W/S >= 6.5), TOEFL 90 или SAT 1250; прием с 15 октября по 19 марта.",
+  "descriptionEn": "Premier Singapore technological university. International applicants can apply Oct 15–Mar 19 with published minimums for IELTS (6.5), TOEFL (90), SAT (1250), and MOE Tuition Grant options.",
+  "rankPosition": 12,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": null,
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #12",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "AY2026/2027 Tuition (SGD): Subsidised with MOE Grant S$18,050–S$21,400+ (ASEAN) / S$21,400–S$40,600 (Other Int); Non-subsidised S$36,350–S$45,600. Nanyang Scholarship available.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.ntu.edu.sg/admissions/undergraduate/admissions",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.ntu.edu.sg/admissions/undergraduate/admissions/general-admission-requirements",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "IELTS min 6.5 (6.5 W/S), TOEFL min 90 (25 W/S), SAT min 1250 (600 ERW), ACT 30."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/tuition-fees",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "AY2026/27 subsidised and non-subsidised SGD fee schedule published on ntu.edu.sg."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.ntu.edu.sg/admissions/undergraduate/admissions",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 6.5,
+    "minTOEFL": 90,
+    "minDuolingo": null,
+    "minSAT": 1250,
+    "minACT": 30,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "12+ years education required; O-level/high school Mathematics prerequisite; SAT 1250+ or IB/A-Level.",
+    "requiredDocuments": [
+      "NTU Undergraduate Online Application + fee",
+      "High school transcript & national/international exam certificate",
+      "SAT (1250+) / ACT (30+) & IELTS (6.5+) / TOEFL (90+) reports",
+      "Passport copy"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.ntu.edu.sg/admissions/undergraduate/admissions/general-admission-requirements",
+    "evidenceNote": "IELTS min 6.5 (6.5 W/S), TOEFL min 90 (25 W/S), SAT min 1250 (600 ERW), ACT 30."
+  },
+  "scoreRules": [
+    {
+      "criterion": "IELTS",
+      "minValue": 6.5,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "NTU_ENG",
+      "sourceUrl": "https://www.ntu.edu.sg/admissions/undergraduate/admissions/general-admission-requirements",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum IELTS 6.5 overall with 6.5 in Writing and Speaking."
+    },
+    {
+      "criterion": "TOEFL",
+      "minValue": 90,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "NTU_ENG",
+      "sourceUrl": "https://www.ntu.edu.sg/admissions/undergraduate/admissions/general-admission-requirements",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum TOEFL 90 total (min 25 Writing & Speaking)."
+    },
+    {
+      "criterion": "SAT",
+      "minValue": 1250,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "NTU_SAT",
+      "sourceUrl": "https://www.ntu.edu.sg/admissions/undergraduate/admissions/general-admission-requirements",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum SAT 1250 (min 600 in Reading & Writing) for applicable qualification tracks."
+    }
+  ],
+  "programs": [
+    {
+      "name": "B.Eng. Computer Science",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Strong Math/Physics + SAT/IB/A-Level",
+      "programUrl": "https://www.ntu.edu.sg/admissions/undergraduate/admissions",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.Eng. Aerospace & Mechanical Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Math & Physics required",
+      "programUrl": "https://www.ntu.edu.sg/admissions/undergraduate/admissions",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Bachelor of Accountancy & Business",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "O-Level/High school Mathematics",
+      "programUrl": "https://www.ntu.edu.sg/admissions/undergraduate/admissions",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.Sc. Data Science & Artificial Intelligence",
+      "majorCategory": "Natural Sciences",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Advanced Math",
+      "programUrl": "https://www.ntu.edu.sg/admissions/undergraduate/admissions",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "International Qualifications Window",
+      "intake": "August 2027",
+      "academicYear": "2026/2027",
+      "opensAt": "2026-10-15T00:00:00.000Z",
+      "closesAt": "2027-03-19T23:59:00.000Z",
+      "decisionDate": null,
+      "notes": "Official NTU international qualifications window Oct 15 – Mar 19",
+      "sourceUrl": "https://www.ntu.edu.sg/admissions/undergraduate/admissions"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Onlayn portal va ariza",
+      "titleRu": "Выбор портала и заявка",
+      "titleEn": "Select Portal & Complete Form",
+      "descriptionUz": "Xalqaro kvalifikatsiya shaklini to‘ldiring (15-okt — 19-mar).",
+      "descriptionRu": "Заполните форму для иностранных абитуриентов (15 окт – 19 мар).",
+      "descriptionEn": "Apply via NTU international qualification track between Oct 15 and Mar 19."
+    },
+    {
+      "order": 2,
+      "titleUz": "To‘lov va hujjatlar yuklash",
+      "titleRu": "Оплата и загрузка документов",
+      "titleEn": "Pay Fee & Upload Documents",
+      "descriptionUz": "Ariza to‘lovini amalga oshirib, transkript va test ballarini yuklang.",
+      "descriptionRu": "Оплатите сбор и загрузите транскрипты, SAT и IELTS/TOEFL.",
+      "descriptionEn": "Pay application fee and submit transcripts, SAT/IB, and English test scores."
+    }
+  ],
+  "location": {
+    "address": "Singapore",
+    "city": "Singapore",
+    "country": "Singapore",
+    "latitude": 1.289918,
+    "longitude": 103.851907,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.ntu.edu.sg",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/ntu-singapore/campus-1-full.webp",
+      "cardPath": "/media/universities/ntu-singapore/campus-1-card.webp",
+      "thumbPath": "/media/universities/ntu-singapore/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "Nanyang Technological University (NTU Singapore) kampusi ko'rinishi",
+      "altTextRu": "Кампус Nanyang Technological University (NTU Singapore)",
+      "altTextEn": "Nanyang Technological University (NTU Singapore) campus view",
+      "caption": "Hall of Residence 9 of Nanyang Technological University , Singapore, photographed using a LOMO camera.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hall_of_Residence_9,_Nanyang_Technological_University,_Singapore_-_20100102.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "authorCredit": "Alvations at en.wikipedia.",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Singapurning muhandislik va texnologiya markazi. IELTS 6.5 (W/S >= 6.5), TOEFL 90 yoki SAT 1250 min; xalqaro qabul 15-oktabrdan 19-martgacha.",
+    "shortSummaryRu": "Ведущий инженерно-технологический вуз Сингапура. Минимумы: IELTS 6.5 (W/S >= 6.5), TOEFL 90 или SAT 1250; прием с 15 октября по 19 марта.",
+    "shortSummaryEn": "Premier Singapore technological university. International applicants can apply Oct 15–Mar 19 with published minimums for IELTS (6.5), TOEFL (90), SAT (1250), and MOE Tuition Grant options.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.ntu.edu.sg/admissions/undergraduate/admissions",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://www.ntu.edu.sg/admissions/undergraduate/admissions",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

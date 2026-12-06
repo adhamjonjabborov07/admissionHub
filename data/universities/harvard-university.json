@@ -1,0 +1,252 @@
+{
+  "slug": "harvard-university",
+  "nameUz": "Garvard Universiteti (Harvard University)",
+  "nameRu": "Гарвардский университет (Harvard University)",
+  "nameEn": "Harvard University",
+  "country": "USA",
+  "city": "Cambridge, MA",
+  "website": "https://www.harvard.edu",
+  "logoUrl": null,
+  "type": "PRIVATE",
+  "foundedYear": 1636,
+  "studentsCount": null,
+  "descriptionUz": "AQShning Ivy League tadqiqot universiteti. Xalqaro talabalar uchun need-blind va 100% ehtiyojga asoslangan moliyaviy yordam ($200 minggacha daromadli oilalarga bepul ta'lim).",
+  "descriptionRu": "Университет Лиги Плюща (США). Need-blind отбор и 100% покрытие финансовой нужды для иностранных студентов; обучение бесплатно для семей с доходом до $200,000.",
+  "descriptionEn": "Ivy League research university. Need-blind and 100% need-based aid for all undergraduates including international applicants; tuition-free for families under $200,000 income.",
+  "rankPosition": 5,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": 59320,
+  "tuitionMaxUSD": 62226,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": 62226,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": 23192,
+  "applicationFeeUSD": 85,
+  "applicationFeeUSDAcademicYear": "2026/2027",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #5",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "2026-2027 Tuition $62,226 (2025-2026: $59,320); Housing $14,250, Food $8,942. Need-blind & 100% need-based aid; families up to $200k income cover at least full tuition.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://college.harvard.edu/admissions/apply/international-applicants",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://college.harvard.edu/admissions/apply/international-applicants",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "SAT or ACT required (exceptional alternatives allowed if inaccessible); TOEFL/IELTS optional."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://college.harvard.edu/financial-aid/how-aid-works",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "2026-2027 Tuition $62,226; Housing $14,250; Food $8,942; 2025-2026 Tuition $59,320."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://college.harvard.edu/admissions/apply/application-requirements",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": null,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "SAT or ACT required (exceptions for lack of test access). English proficiency exams (TOEFL/IELTS/DET) optional.",
+    "requiredDocuments": [
+      "Common Application or Coalition Application + Harvard Supplement",
+      "Application fee (or financial hardship waiver)",
+      "Secondary School Report & High School Transcript",
+      "Two teacher recommendations",
+      "SAT or ACT official/self-reported scores"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://college.harvard.edu/admissions/apply/international-applicants",
+    "evidenceNote": "SAT or ACT required (exceptional alternatives allowed if inaccessible); TOEFL/IELTS optional."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "A.B./S.B. Computer Science",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "SAT or ACT required",
+      "programUrl": "https://college.harvard.edu/admissions/apply/international-applicants",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "A.B. Economics",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "SAT or ACT required",
+      "programUrl": "https://college.harvard.edu/admissions/apply/international-applicants",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "S.B. Engineering Sciences",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "SAT or ACT required",
+      "programUrl": "https://college.harvard.edu/admissions/apply/international-applicants",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "A.B. Government & Social Studies",
+      "majorCategory": "Social Sciences",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "SAT or ACT required",
+      "programUrl": "https://college.harvard.edu/admissions/apply/international-applicants",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Restrictive Early Action (REA)",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2026-11-01T23:59:00.000Z",
+      "decisionDate": "2026-12-15T00:00:00.000Z",
+      "notes": "Counselors given 1 extra week for school materials",
+      "sourceUrl": "https://college.harvard.edu/admissions/apply/application-requirements"
+    },
+    {
+      "roundName": "Regular Decision (RD)",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2027-01-01T23:59:00.000Z",
+      "decisionDate": "2027-03-27T00:00:00.000Z",
+      "notes": "Common App or Coalition",
+      "sourceUrl": "https://college.harvard.edu/admissions/apply/application-requirements"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "SAT/ACT topshirish",
+      "titleRu": "Сдача SAT или ACT",
+      "titleEn": "Take SAT or ACT",
+      "descriptionUz": "Kirish muddatlaridan oldin SAT yoki ACT topshiring.",
+      "descriptionRu": "Сдайте SAT или ACT до дедлайна подачи.",
+      "descriptionEn": "Take SAT or ACT ahead of REA or RD deadline."
+    },
+    {
+      "order": 2,
+      "titleUz": "Common App va yordam arizasi",
+      "titleRu": "Заявка и финпомощь",
+      "titleEn": "Submit Application & Aid Forms",
+      "descriptionUz": "Common App, esselar, tavsiyanomalar va moliyaviy yordam hujjatlarini topshiring.",
+      "descriptionRu": "Отправьте Common App, эссе, рекомендации и CSS Profile.",
+      "descriptionEn": "Submit Common Application, supplements, transcripts, and aid forms."
+    }
+  ],
+  "location": {
+    "address": "Harvard Law School, 1585, Massachusetts Avenue, Baldwin, Cambridge, Middlesex County, Massachusetts, 02138, United States",
+    "city": "Cambridge, MA",
+    "country": "USA",
+    "latitude": 42.379106,
+    "longitude": -71.119679,
+    "nearestAirport": "Boston Logan International Airport (BOS)",
+    "gettingThereNotes": null,
+    "campusType": "URBAN",
+    "sourceUrl": "https://www.harvard.edu",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/harvard-university/campus-1-full.webp",
+      "cardPath": "/media/universities/harvard-university/campus-1-card.webp",
+      "thumbPath": "/media/universities/harvard-university/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "Harvard University kampusi ko'rinishi",
+      "altTextRu": "Кампус Harvard University",
+      "altTextEn": "Harvard University campus view",
+      "caption": "Memorial Church at night, Harvard University - Cambridge, Massachusetts, USA.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Memorial_Church_at_night,_Harvard_University_-_Cambridge,_MA_-_DSC07235.jpg",
+      "licenseName": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "authorCredit": "Daderot",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "AQShning Ivy League tadqiqot universiteti. Xalqaro talabalar uchun need-blind va 100% ehtiyojga asoslangan moliyaviy yordam ($200 minggacha daromadli oilalarga bepul ta'lim).",
+    "shortSummaryRu": "Университет Лиги Плюща (США). Need-blind отбор и 100% покрытие финансовой нужды для иностранных студентов; обучение бесплатно для семей с доходом до $200,000.",
+    "shortSummaryEn": "Ivy League research university. Need-blind and 100% need-based aid for all undergraduates including international applicants; tuition-free for families under $200,000 income.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://college.harvard.edu/admissions/apply/international-applicants",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "foundedYear": 1636,
+    "accreditation": "New England Commission of Higher Education (NECHE)",
+    "internationalOfficeUrl": "https://college.harvard.edu/admissions/apply/international-applicants",
+    "contactAddress": "86 Brattle Street, Cambridge, MA 02138, USA",
+    "sourceUrl": "https://college.harvard.edu/admissions/apply/international-applicants",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  },
+  "campusLife": {
+    "housingAvailable": true,
+    "housingAcademicYear": "2025/2026",
+    "safetySupportServices": "First-year Yard dormitories with Resident Deans and Harvard International Office support.",
+    "cityClimateSummary": "Four distinct seasons; cold winters (-5 to 3C) and warm humid summers (20 to 29C).",
+    "sourceUrl": "https://college.harvard.edu/admissions/apply/international-applicants",
+    "retrievedAt": "2026-12-02T11:27:34.240Z"
+  },
+  "essayPrompts": [
+    {
+      "title": "Harvard 5 Short Answer Questions",
+      "promptText": "Five 150-word responses covering life experience contribution, navigating disagreement, key activity/job/family role, future academic focus, and outlook.",
+      "wordLimit": 150,
+      "academicYear": "2025/2026",
+      "required": true,
+      "sourceUrl": "https://college.harvard.edu/admissions/apply/application-process",
+      "retrievedAt": "2026-12-02T11:32:26.169Z"
+    }
+  ]
+}

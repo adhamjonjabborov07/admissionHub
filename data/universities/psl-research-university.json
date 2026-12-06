@@ -1,0 +1,193 @@
+{
+  "slug": "psl-research-university",
+  "nameUz": "PSL Parij Universiteti (Université PSL)",
+  "nameRu": "Университет PSL Париж (Université PSL)",
+  "nameEn": "Université PSL (Paris Sciences & Lettres)",
+  "country": "France",
+  "city": "Paris",
+  "website": "https://www.psl.eu",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 2010,
+  "studentsCount": null,
+  "descriptionUz": "Fransiyaning eng yuqori reytingli tadqiqot universiteti. Milliy bakalavriat va ingliz tilidagi AI dasturlari (2026/27 non-EU €19,500) hamda CVEC €105 to‘lovi mavjud.",
+  "descriptionRu": "Ведущий исследовательский университет Франции (Париж). Франкоязычные и англоязычные программы бакалавриата (IBsAI для не-ЕС €19,500; нац. ставки от €178 + CVEC €105).",
+  "descriptionEn": "Top French research university in Paris. Offers French national Bachelor programmes (€178 EU) and English-taught International Bachelor of Science in AI (€19,500 non-EU in 2026/27) + CVEC €105.",
+  "rankPosition": 28,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": null,
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #28",
+  "languageOfInstruction": "French, English",
+  "scholarshipsText": "2026/2027 EUR (psl.eu): National degrees €178 EU; English International BSc in AI €0–€14,900 EU AGI-scaled / €19,500 flat non-EU; CVEC €105. France Excellence & PSL scholarships.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.psl.eu/en/admission/",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "NULL",
+      "sourceUrl": "https://www.psl.eu/en/admission/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Admissions via Parcoursup or direct PSL school portals depending on Bachelor track; check member school requirements."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.psl.eu/en/admission/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "2026/27 EUR rates (€178 national, €19,500 non-EU IBsAI, €105 CVEC) verified on psl.eu."
+    },
+    "deadlines": {
+      "status": "NULL",
+      "sourceUrl": "https://www.psl.eu/en/admission/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": null,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "Track-dependent selection via Parcoursup / Dauphine-PSL / ENS-PSL CPES / IBsAI interviews.",
+    "requiredDocuments": [
+      "Parcoursup or PSL direct portal application",
+      "Secondary transcripts & diploma",
+      "CV, motivation letter & language proof (French/English by track)"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.psl.eu/en/admission/",
+    "evidenceNote": "Admissions via Parcoursup or direct PSL school portals depending on Bachelor track; check member school requirements."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "International Bachelor of Science in AI (IBsAI)",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "€19,500/yr non-EU EUR (2026/27)",
+      "programUrl": "https://www.psl.eu/en/admission/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "CPES Multidisciplinary Undergraduate (Economics/Sciences)",
+      "majorCategory": "Social Sciences",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "French",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Parcoursup + French",
+      "programUrl": "https://www.psl.eu/en/admission/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Licence Economics & Management (Dauphine-PSL)",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "French, English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Parcoursup / Dauphine selective entry",
+      "programUrl": "https://www.psl.eu/en/admission/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Dastur va maktabni tanlash",
+      "titleRu": "Выбор программы PSL",
+      "titleEn": "Select PSL Member School Track",
+      "descriptionUz": "Ingliz tilidagi IBsAI yoki fransuz tilidagi CPES/Dauphine yo‘nalishini tanlang.",
+      "descriptionRu": "Выберите программу на английском (IBsAI) или французском (CPES/Dauphine).",
+      "descriptionEn": "Choose between Parcoursup national tracks and English-taught PSL Bachelor tracks."
+    },
+    {
+      "order": 2,
+      "titleUz": "Ariza va suhbat",
+      "titleRu": "Заявка и интервью",
+      "titleEn": "Apply & Complete Interview",
+      "descriptionUz": "Hujjatlarni topshiring va saralash suhbatidan o‘ting.",
+      "descriptionRu": "Подайте документы и пройдите отборочное интервью.",
+      "descriptionEn": "Submit transcripts, motivation letter, and attend selection interview."
+    }
+  ],
+  "location": {
+    "address": "Paris, Île-de-France, France métropolitaine, France",
+    "city": "Paris",
+    "country": "France",
+    "latitude": 48.85889,
+    "longitude": 2.320041,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.psl.eu",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/psl-research-university/campus-1-full.webp",
+      "cardPath": "/media/universities/psl-research-university/campus-1-card.webp",
+      "thumbPath": "/media/universities/psl-research-university/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "Université PSL (Paris Sciences & Lettres) kampusi ko'rinishi",
+      "altTextRu": "Кампус Université PSL (Paris Sciences & Lettres)",
+      "altTextEn": "Université PSL (Paris Sciences & Lettres) campus view",
+      "caption": "logo de l'Université PSL",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LOGO-PSL-nov-2017.jpg",
+      "licenseName": "Public Domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "authorCredit": "Université PSL",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Fransiyaning eng yuqori reytingli tadqiqot universiteti. Milliy bakalavriat va ingliz tilidagi AI dasturlari (2026/27 non-EU €19,500) hamda CVEC €105 to‘lovi mavjud.",
+    "shortSummaryRu": "Ведущий исследовательский университет Франции (Париж). Франкоязычные и англоязычные программы бакалавриата (IBsAI для не-ЕС €19,500; нац. ставки от €178 + CVEC €105).",
+    "shortSummaryEn": "Top French research university in Paris. Offers French national Bachelor programmes (€178 EU) and English-taught International Bachelor of Science in AI (€19,500 non-EU in 2026/27) + CVEC €105.",
+    "languageOfInstruction": "French, English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.psl.eu/en/admission/",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://www.psl.eu/en/admission/",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

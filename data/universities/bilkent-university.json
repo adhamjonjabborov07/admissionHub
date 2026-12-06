@@ -1,0 +1,313 @@
+{
+  "slug": "bilkent-university",
+  "nameUz": "Bilkent Universiteti",
+  "nameRu": "Университет Билькент",
+  "nameEn": "Bilkent University",
+  "country": "Turkey",
+  "city": "Ankara",
+  "website": "https://www.bilkent.edu.tr",
+  "logoUrl": null,
+  "type": "PRIVATE",
+  "foundedYear": 1984,
+  "studentsCount": null,
+  "descriptionUz": "Turkiyaning Anqara shahridagi ingliz tilida ta’lim beruvchi xususiy tadqiqot universiteti. O‘zbekistonlik abituriyentlar uchun Attestat kamida 70% (3.5/5) yoki SAT 1000+ qabul qilinadi.",
+  "descriptionRu": "Частный исследовательский университет в Анкаре с обучением на английском языке. Принимает аттестат от 70% (3.5/5) или SAT 1000+.",
+  "descriptionEn": "Private English-medium research university in Ankara, Turkey. Accepts SAT 1000+, ACT 22+, IB 28+, or Uzbekistan Attestat min 70% (3.5/5).",
+  "rankPosition": null,
+  "rankingName": null,
+  "rankingYear": null,
+  "rankingSourceUrl": null,
+  "tuitionMinUSD": 18400,
+  "tuitionMaxUSD": 18400,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": 18400,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": 30,
+  "applicationFeeUSDAcademicYear": "2026/2027",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": null,
+  "languageOfInstruction": "English",
+  "scholarshipsText": "Tuition waiver scholarships in 5 tiers: 20%, 40%, 60%, 80%, and 100%, plus limited accommodation scholarships for top 100% awardees (renewal GPA >= 2.00/4.00 tuition, >= 2.50/4.00 dorm).",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://w3.bilkent.edu.tr/international/how-to-apply/",
+  "lastVerifiedAt": "2026-12-01T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://w3.bilkent.edu.tr/international/how-to-apply/",
+      "retrievedAt": "2026-12-01",
+      "academicYear": "2026/2027",
+      "evidenceNote": "IELTS 6.5 (min 5.5 each section) or TOEFL iBT 87 (ETS code 0620) or Bilkent PAE. Uzbekistan Attestat min 70% / 3.5 of 5 / 7 of 10; IB min 28/45; 3 A-Levels min C. Predicted grades not evaluated."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://w3.bilkent.edu.tr/international/how-to-apply/",
+      "retrievedAt": "2026-12-01",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://w3.bilkent.edu.tr/international/how-to-apply/",
+      "retrievedAt": "2026-12-01",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 6.5,
+    "minTOEFL": 87,
+    "minDuolingo": null,
+    "minSAT": 1000,
+    "minACT": 22,
+    "minDTM": null,
+    "minGPA": 2.8,
+    "minCEFR": null,
+    "otherExams": "IELTS 6.5 (min 5.5 each section) or TOEFL iBT 87 (ETS code 0620) or Bilkent PAE. Uzbekistan Attestat min 70% / 3.5 of 5 / 7 of 10; IB min 28/45; 3 A-Levels min C. Predicted grades not evaluated.",
+    "requiredDocuments": [
+      "Online application at https://stars.bilkent.edu.tr/intapp/ + $30 fee",
+      "Final high school diploma & transcript (apostilled + translated for registration)",
+      "Official SAT (code 9877) / ACT / IB / Attestat score",
+      "IELTS (6.5) or TOEFL iBT (87) sent directly from test center",
+      "Passport copies & 2 biometric photos (registration)"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://w3.bilkent.edu.tr/international/how-to-apply/",
+    "evidenceNote": "IELTS 6.5 (min 5.5 each section) or TOEFL iBT 87 (ETS code 0620) or Bilkent PAE. Uzbekistan Attestat min 70% / 3.5 of 5 / 7 of 10; IB min 28/45; 3 A-Levels min C. Predicted grades not evaluated."
+  },
+  "scoreRules": [
+    {
+      "criterion": "IELTS",
+      "minValue": 6.5,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": null,
+      "sourceUrl": "https://w3.bilkent.edu.tr/international/how-to-apply/",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum IELTS 6.5 stated on official admissions page."
+    },
+    {
+      "criterion": "TOEFL",
+      "minValue": 87,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": null,
+      "sourceUrl": "https://w3.bilkent.edu.tr/international/how-to-apply/",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum TOEFL iBT 87 stated on official admissions page."
+    },
+    {
+      "criterion": "SAT",
+      "minValue": 1000,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": null,
+      "sourceUrl": "https://w3.bilkent.edu.tr/international/how-to-apply/",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum SAT 1000 stated on official admissions page."
+    },
+    {
+      "criterion": "ACT",
+      "minValue": 22,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": null,
+      "sourceUrl": "https://w3.bilkent.edu.tr/international/how-to-apply/",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum ACT 22 stated on official admissions page."
+    },
+    {
+      "criterion": "GPA",
+      "minValue": 2.8,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": null,
+      "sourceUrl": "https://w3.bilkent.edu.tr/international/how-to-apply/",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum GPA 2.8/4.0 equivalent stated on official admissions page."
+    }
+  ],
+  "programs": [
+    {
+      "name": "Computer Engineering",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Electrical and Electronics Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Industrial Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Mechanical Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Economics",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Management",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Fall 2026/2027 Undergraduate Application",
+      "intake": null,
+      "academicYear": "2026/2027",
+      "opensAt": "2026-02-02T00:00:00.000Z",
+      "closesAt": "2026-07-12T00:00:00.000Z",
+      "decisionDate": null,
+      "notes": "On-campus registration Aug 31 – Sep 1, 2026.",
+      "sourceUrl": "https://w3.bilkent.edu.tr/international/how-to-apply/"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Onlayn ariza (stars.bilkent.edu.tr)",
+      "titleRu": "Онлайн-заявка (stars.bilkent.edu.tr)",
+      "titleEn": "Apply at stars.bilkent.edu.tr/intapp",
+      "descriptionUz": "Yakuniy attestat/imtihon natijalarini yuklang va $30 to‘lovni amalga oshiring.",
+      "descriptionRu": "Загрузите итоговый аттестат/экзамены и оплатите сбор $30.",
+      "descriptionEn": "Submit online form with final grades/exam scores and $30 non-refundable fee."
+    },
+    {
+      "order": 2,
+      "titleUz": "Avans to‘lov va apostil",
+      "titleRu": "Авансовый платёж и апостиль",
+      "titleEn": "Advance Deposit & Registration",
+      "descriptionUz": "Qabuldan so‘ng $700 avans to‘lang va apostillangan hujjatlarni taqdim eting.",
+      "descriptionRu": "Оплатите аванс $700 и подготовьте апостилированные документы.",
+      "descriptionEn": "Pay $700 advance deposit upon offer, send official IELTS/TOEFL/SAT, and register on campus."
+    }
+  ],
+  "location": {
+    "address": "Bilkent Üniversitesi, 1606. Cadde, Bilkent Cyberpark, Bilkent Yurtlar, Üniversiteler Mahallesi, Çankaya, Ankara, İç Anadolu Bölgesi, 06800, Türkiye",
+    "city": "Ankara",
+    "country": "Turkey",
+    "latitude": 39.870469,
+    "longitude": 32.753919,
+    "nearestAirport": "Ankara Esenboğa Airport (ESB)",
+    "gettingThereNotes": null,
+    "campusType": "SUBURBAN",
+    "sourceUrl": "https://www.bilkent.edu.tr",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/bilkent-university/campus-1-full.webp",
+      "cardPath": "/media/universities/bilkent-university/campus-1-card.webp",
+      "thumbPath": "/media/universities/bilkent-university/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "Bilkent University kampusi ko'rinishi",
+      "altTextRu": "Кампус Bilkent University",
+      "altTextEn": "Bilkent University campus view",
+      "caption": "foyer of bilkent concert hall which is home to bilkent symphony orchestra(bso) and bilkent university faculty of music and performing arts",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bilkent_concert_hall.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "authorCredit": "Dostoyevski1881",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Turkiyaning Anqara shahridagi ingliz tilida ta’lim beruvchi xususiy tadqiqot universiteti. O‘zbekistonlik abituriyentlar uchun Attestat kamida 70% (3.5/5) yoki SAT 1000+ qabul qilinadi.",
+    "shortSummaryRu": "Частный исследовательский университет в Анкаре с обучением на английском языке. Принимает аттестат от 70% (3.5/5) или SAT 1000+.",
+    "shortSummaryEn": "Private English-medium research university in Ankara, Turkey. Accepts SAT 1000+, ACT 22+, IB 28+, or Uzbekistan Attestat min 70% (3.5/5).",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://w3.bilkent.edu.tr/international/how-to-apply/",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "foundedYear": 1984,
+    "admissionsEmail": "tanitim@bilkent.edu.tr",
+    "housingUrl": "http://yurtlar.bilkent.edu.tr/en/",
+    "contactAddress": "Bilkent University, 06800 Çankaya, Ankara, Turkey",
+    "sourceUrl": "https://w3.bilkent.edu.tr/international/how-to-apply/",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  },
+  "campusLife": {
+    "housingAvailable": true,
+    "housingUrl": "http://yurtlar.bilkent.edu.tr/en/",
+    "cityClimateSummary": "Semi-arid Anatolian highland climate (-3 to 4C winter, 18 to 31C dry summer).",
+    "sourceUrl": "https://w3.bilkent.edu.tr/international/how-to-apply/",
+    "retrievedAt": "2026-12-02T11:27:34.240Z"
+  }
+}

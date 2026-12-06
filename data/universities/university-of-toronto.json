@@ -1,0 +1,225 @@
+{
+  "slug": "university-of-toronto",
+  "nameUz": "Toronto Universiteti (University of Toronto)",
+  "nameRu": "Торонтский университет (University of Toronto)",
+  "nameEn": "University of Toronto",
+  "country": "Canada",
+  "city": "Toronto",
+  "website": "https://www.utoronto.ca",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1827,
+  "studentsCount": null,
+  "descriptionUz": "Kanadaning #1 tadqiqot universiteti. OUAC muddati 15-yanvar; IELTS min 6.5 (har bir bo‘lim >= 6.0) yoki TOEFL 89; 2026/27 to‘lovi CAD $64,000–$75,150+.",
+  "descriptionRu": "Ведущий исследовательский университет Канады (Торонто). Дедлайн OUAC 15 января; IELTS мин. 6.5 (секции >= 6.0) или TOEFL 89; стоимость CAD $64k–$75k+.",
+  "descriptionEn": "Canada’s top-ranked public research university. OUAC deadline Jan 15; IELTS 6.5 (no band < 6.0) or TOEFL 89; 2026/27 international tuition CAD $64,000–$75,150+.",
+  "rankPosition": 29,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": null,
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #29",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "2026/2027 CAD (utoronto.ca): Arts & Science ~CAD $64,000–$66,110; Engineering ~CAD $67k+; CS/Rotman Commerce $68k–$75,150+. Lester B. Pearson International Scholarship available.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.utoronto.ca",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.utoronto.ca",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "IELTS min 6.5 (no band < 6.0) or TOEFL min 89 verified on utoronto.ca."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.utoronto.ca",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "2026/27 CAD international tuition ranges verified on utoronto.ca (USD not published)."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.utoronto.ca",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 6.5,
+    "minTOEFL": 89,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "Recognized international secondary diploma (IB/A-Level/SAT+AP or national diploma) with Calculus/Math prerequisites for STEM & Commerce.",
+    "requiredDocuments": [
+      "OUAC 105 Undergraduate Application",
+      "Official/predicted high school transcripts + JoinID document upload",
+      "IELTS (6.5, min 6.0 each) or TOEFL (89+) report",
+      "Engineering/Commerce supplemental profile if applicable"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.utoronto.ca",
+    "evidenceNote": "IELTS min 6.5 (no band < 6.0) or TOEFL min 89 verified on utoronto.ca."
+  },
+  "scoreRules": [
+    {
+      "criterion": "IELTS",
+      "minValue": 6.5,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "UTORONTO_ENG",
+      "sourceUrl": "https://www.utoronto.ca",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum IELTS Academic overall 6.5 with no band below 6.0."
+    },
+    {
+      "criterion": "TOEFL",
+      "minValue": 89,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "UTORONTO_ENG",
+      "sourceUrl": "https://www.utoronto.ca",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum TOEFL iBT overall 89."
+    }
+  ],
+  "programs": [
+    {
+      "name": "H.B.Sc. Computer Science",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Calculus prerequisite; supplemental form",
+      "programUrl": "https://www.utoronto.ca",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.A.Sc. Engineering Science / Mechanical / Computer",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Calculus, Physics, Chemistry + Online Student Profile",
+      "programUrl": "https://www.utoronto.ca",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.Com. Rotman Commerce",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Calculus + supplemental application",
+      "programUrl": "https://www.utoronto.ca",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "OUAC Standard Deadline (Recommended Early Nov 7)",
+      "intake": "September 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2027-01-15T23:59:00.000Z",
+      "decisionDate": "2027-03-31T00:00:00.000Z",
+      "notes": "Major first-entry faculties via OUAC",
+      "sourceUrl": "https://www.utoronto.ca"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "OUAC 105 orqali ariza",
+      "titleRu": "Заявка через OUAC 105",
+      "titleEn": "Apply via OUAC 105",
+      "descriptionUz": "15-yanvargacha OUAC orqali fakultet va kampuslarni tanlang.",
+      "descriptionRu": "Подайте заявку OUAC 105 до 15 января.",
+      "descriptionEn": "Submit OUAC international application before January 15."
+    },
+    {
+      "order": 2,
+      "titleUz": "JoinID hujjatlari",
+      "titleRu": "Портал JoinID и документы",
+      "titleEn": "Upload Docs on JoinID Portal",
+      "descriptionUz": "Transkript, IELTS/TOEFL va qo‘shimcha profillarni yuklang.",
+      "descriptionRu": "Загрузите транскрипты и языковые баллы в JoinID.",
+      "descriptionEn": "Complete engineering/commerce profiles and upload transcripts via JoinID."
+    }
+  ],
+  "location": {
+    "address": "University of Toronto St. George, University Avenue, Discovery District, Downtown, Kensington-Chinatown, University—Rosedale, Toronto, Ontario, M5G 1X5, Canada",
+    "city": "Toronto",
+    "country": "Canada",
+    "latitude": 43.663468,
+    "longitude": -79.396816,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.utoronto.ca",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/university-of-toronto/campus-1-full.webp",
+      "cardPath": "/media/universities/university-of-toronto/campus-1-card.webp",
+      "thumbPath": "/media/universities/university-of-toronto/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "University of Toronto kampusi ko'rinishi",
+      "altTextRu": "Кампус University of Toronto",
+      "altTextEn": "University of Toronto campus view",
+      "caption": "University College, University of Toronto, 15 King's College Circle Toronto",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toronto_University_College_1.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "authorCredit": "GoginkLobabi",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Kanadaning #1 tadqiqot universiteti. OUAC muddati 15-yanvar; IELTS min 6.5 (har bir bo‘lim >= 6.0) yoki TOEFL 89; 2026/27 to‘lovi CAD $64,000–$75,150+.",
+    "shortSummaryRu": "Ведущий исследовательский университет Канады (Торонто). Дедлайн OUAC 15 января; IELTS мин. 6.5 (секции >= 6.0) или TOEFL 89; стоимость CAD $64k–$75k+.",
+    "shortSummaryEn": "Canada’s top-ranked public research university. OUAC deadline Jan 15; IELTS 6.5 (no band < 6.0) or TOEFL 89; 2026/27 international tuition CAD $64,000–$75,150+.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.utoronto.ca",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://www.utoronto.ca",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

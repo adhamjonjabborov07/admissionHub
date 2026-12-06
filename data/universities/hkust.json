@@ -1,0 +1,226 @@
+{
+  "slug": "hkust",
+  "nameUz": "Gonkong Fan va Texnologiya Universiteti (HKUST)",
+  "nameRu": "Гонконгский университет науки и технологий (HKUST)",
+  "nameEn": "The Hong Kong University of Science and Technology (HKUST)",
+  "country": "Hong Kong SAR",
+  "city": "Hong Kong",
+  "website": "https://hkust.edu.hk",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1991,
+  "studentsCount": null,
+  "descriptionUz": "Gonkongdagi STEM va biznes universiteti. IELTS 6.0 yoki TOEFL 80 (yangi shkalada 4.5); Priority Round 25-noyabr, Final 30-iyun.",
+  "descriptionRu": "Ведущий вуз STEM и бизнеса в Гонконге. IELTS 6.0 или TOEFL 80 (4.5 по новой шкале); Priority Round 25 ноября, финальный срок 30 июня.",
+  "descriptionEn": "Top Hong Kong STEM and business university. IELTS 6.0 or TOEFL 80 (4.5 revised) minimum; Priority deadline Nov 25, rolling until Jun 30.",
+  "rankPosition": 42,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": null,
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #42",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "Non-local HKD tuition & HKUST Admissions Scholarships (up to full tuition + allowance) listed on join.hkust.edu.hk/fees-and-scholarships.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://join.hkust.edu.hk/admissions/international-qualifications",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://join.hkust.edu.hk/admissions/international-qualifications",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "IELTS min 6.0, TOEFL min 80 (or 4.5 from Jan 21, 2026), SAT ERW 590 verified on hkust.edu.hk."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://join.hkust.edu.hk/admissions/international-qualifications",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Fees and Admissions Scholarships published in HKD on join.hkust.edu.hk."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://join.hkust.edu.hk/admissions/international-qualifications",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 6,
+    "minTOEFL": 80,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "IB / GCE A-Level / SAT+AP or country-equivalent qualifications; Priority round recommended for scholarships.",
+    "requiredDocuments": [
+      "HKUST Online Application",
+      "High school transcripts & standardized exam results",
+      "IELTS 6.0+ or TOEFL 80+ score report"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://join.hkust.edu.hk/admissions/international-qualifications",
+    "evidenceNote": "IELTS min 6.0, TOEFL min 80 (or 4.5 from Jan 21, 2026), SAT ERW 590 verified on hkust.edu.hk."
+  },
+  "scoreRules": [
+    {
+      "criterion": "IELTS",
+      "minValue": 6,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "HKUST_ENG",
+      "sourceUrl": "https://join.hkust.edu.hk/admissions/international-qualifications",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum IELTS Academic overall 6.0 in a single sitting."
+    },
+    {
+      "criterion": "TOEFL",
+      "minValue": 80,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "HKUST_ENG",
+      "sourceUrl": "https://join.hkust.edu.hk/admissions/international-qualifications",
+      "academicYear": "2026/2027",
+      "evidenceNote": "TOEFL iBT min 80 (pre-Jan 21, 2026) or 4.5 revised."
+    }
+  ],
+  "programs": [
+    {
+      "name": "B.Eng. Computer Science / AI",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Mathematics prerequisite",
+      "programUrl": "https://join.hkust.edu.hk/admissions/international-qualifications",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.Eng. Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Mathematics & Science",
+      "programUrl": "https://join.hkust.edu.hk/admissions/international-qualifications",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "BBA Global Business & Finance",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://join.hkust.edu.hk/admissions/international-qualifications",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Priority Round",
+      "intake": "September 2027",
+      "academicYear": "2026/2027",
+      "opensAt": "2026-10-02T00:00:00.000Z",
+      "closesAt": "2026-11-25T23:59:00.000Z",
+      "decisionDate": "2026-12-20T00:00:00.000Z",
+      "notes": "Recommended for early offers & scholarships",
+      "sourceUrl": "https://join.hkust.edu.hk/admissions/international-qualifications"
+    },
+    {
+      "roundName": "Final Closing Date (Rolling)",
+      "intake": "September 2027",
+      "academicYear": "2026/2027",
+      "opensAt": "2026-11-26T00:00:00.000Z",
+      "closesAt": "2027-06-30T23:59:00.000Z",
+      "decisionDate": null,
+      "notes": "Rolling admissions subject to space",
+      "sourceUrl": "https://join.hkust.edu.hk/admissions/international-qualifications"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Priority Roundga ariza",
+      "titleRu": "Заявка в Priority Round",
+      "titleEn": "Apply via HKUST Portal",
+      "descriptionUz": "Grantlar uchun 25-noyabrgacha Priority bosqichda topshirish tavsiya etiladi.",
+      "descriptionRu": "Подайте документы до 25 ноября в Priority Round.",
+      "descriptionEn": "Apply by Nov 25 for Priority review or before June 30 rolling close."
+    }
+  ],
+  "location": {
+    "address": "香港 Hong Kong, 中国",
+    "city": "Hong Kong",
+    "country": "Hong Kong SAR",
+    "latitude": 22.281833,
+    "longitude": 114.158283,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://hkust.edu.hk",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/hkust/campus-1-full.webp",
+      "cardPath": "/media/universities/hkust/campus-1-card.webp",
+      "thumbPath": "/media/universities/hkust/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "The Hong Kong University of Science and Technology (HKUST) kampusi ko'rinishi",
+      "altTextRu": "Кампус The Hong Kong University of Science and Technology (HKUST)",
+      "altTextEn": "The Hong Kong University of Science and Technology (HKUST) campus view",
+      "caption": "zh:2010年 8月 第43屆聯校科學展覽 於 香港中央圖書館 參展單位 香港科技大學",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_CWB_%E9%A6%99%E6%B8%AF%E4%B8%AD%E5%A4%AE%E5%9C%96%E6%9B%B8%E9%A4%A8_HKCL_%E8%81%AF%E6%A0%A1%E7%A7%91%E5%AD%B8%E5%B1%95%E8%A6%BD_Joint_School_Science_Exhibition_%E9%A6%99%E6%B8%AF%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8_Hong_Kong_University_of_Science_%26_Technology_HKUST_Aug-2010.JPG",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "authorCredit": "Ahnaiahicea",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Gonkongdagi STEM va biznes universiteti. IELTS 6.0 yoki TOEFL 80 (yangi shkalada 4.5); Priority Round 25-noyabr, Final 30-iyun.",
+    "shortSummaryRu": "Ведущий вуз STEM и бизнеса в Гонконге. IELTS 6.0 или TOEFL 80 (4.5 по новой шкале); Priority Round 25 ноября, финальный срок 30 июня.",
+    "shortSummaryEn": "Top Hong Kong STEM and business university. IELTS 6.0 or TOEFL 80 (4.5 revised) minimum; Priority deadline Nov 25, rolling until Jun 30.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://join.hkust.edu.hk/admissions/international-qualifications",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://join.hkust.edu.hk/admissions/international-qualifications",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

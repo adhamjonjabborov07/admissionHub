@@ -1,0 +1,220 @@
+{
+  "slug": "uc-san-diego",
+  "nameUz": "Kaliforniya Universiteti, San-Diyego (UC San Diego)",
+  "nameRu": "Калифорнийский университет в Сан-Диего (UCSD)",
+  "nameEn": "University of California, San Diego (UCSD)",
+  "country": "USA",
+  "city": "La Jolla, CA",
+  "website": "https://ucsd.edu",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1960,
+  "studentsCount": null,
+  "descriptionUz": "AQSh STEM va tadqiqot universiteti. SAT/ACT hisobga olinmaydi; IELTS 7.0, TOEFL 83 yoki DET 115 minimum; UC muddati 30-noyabr.",
+  "descriptionRu": "Ведущий кампус Калифорнийского университета (Сан-Диего). Без SAT/ACT; минимум IELTS 7.0, TOEFL 83 или DET 115; дедлайн 30 ноября.",
+  "descriptionEn": "Premier UC STEM & oceanography campus. Test-free SAT/ACT; IELTS 7.0, TOEFL 83, or Duolingo 115 minimum verified on ucsd.edu; UC deadline Nov 30.",
+  "rankPosition": 66,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": 53472,
+  "tuitionMaxUSD": 53472,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": 53472,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": 95,
+  "applicationFeeUSDAcademicYear": "2026/2027",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #66",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "2026/27 UC Tuition Stability Plan nonresident tuition & supplemental tuition ~$53,472 on ucsd.edu; very limited aid for nonresidents.",
+  "financialAidAvailable": false,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://fas.ucsd.edu/cost-of-attendance/",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://fas.ucsd.edu/cost-of-attendance/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "IELTS min 7.0, TOEFL iBT min 83 (4.5 revised), Duolingo min 115 verified on ucsd.edu."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://fas.ucsd.edu/cost-of-attendance/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "2026/27 nonresident cost tables verified via fas.ucsd.edu/cost-of-attendance/."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://fas.ucsd.edu/cost-of-attendance/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 7,
+    "minTOEFL": 83,
+    "minDuolingo": 115,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "UC test-free (SAT/ACT not considered for admissions).",
+    "requiredDocuments": [
+      "UC Application (Oct 1 – Nov 30) + $95 fee",
+      "4 Personal Insight Questions + coursework",
+      "IELTS 7.0 / TOEFL 83 / DET 115"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://fas.ucsd.edu/cost-of-attendance/",
+    "evidenceNote": "IELTS min 7.0, TOEFL iBT min 83 (4.5 revised), Duolingo min 115 verified on ucsd.edu."
+  },
+  "scoreRules": [
+    {
+      "criterion": "IELTS",
+      "minValue": 7,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "UCSD_ENG",
+      "sourceUrl": "https://fas.ucsd.edu/cost-of-attendance/",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum IELTS Academic 7.0 on ucsd.edu."
+    },
+    {
+      "criterion": "TOEFL",
+      "minValue": 83,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "UCSD_ENG",
+      "sourceUrl": "https://fas.ucsd.edu/cost-of-attendance/",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum TOEFL iBT 83 (4.5 revised scale) on ucsd.edu."
+    },
+    {
+      "criterion": "DUOLINGO",
+      "minValue": 115,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "UCSD_ENG",
+      "sourceUrl": "https://fas.ucsd.edu/cost-of-attendance/",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum Duolingo English Test 115 on ucsd.edu."
+    }
+  ],
+  "programs": [
+    {
+      "name": "B.S. Computer Science (Jacobs Engineering)",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://fas.ucsd.edu/cost-of-attendance/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.S. Bioengineering & Mechanical Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://fas.ucsd.edu/cost-of-attendance/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.S. Data Science (HDSI)",
+      "majorCategory": "Natural Sciences",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://fas.ucsd.edu/cost-of-attendance/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "UC Application Window",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "opensAt": "2026-10-01T00:00:00.000Z",
+      "closesAt": "2026-11-30T23:59:00.000Z",
+      "decisionDate": "2027-03-31T00:00:00.000Z",
+      "notes": "Single filing deadline",
+      "sourceUrl": "https://fas.ucsd.edu/cost-of-attendance/"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Rasmiy talablarni tekshirish va ariza topshirish",
+      "titleRu": "Проверка требований и подача заявки",
+      "titleEn": "Verify Official Criteria & Submit Application",
+      "descriptionUz": "University of California, San Diego (UCSD) rasmiy qabul portalidan hujjatlar ro‘yxati, til sertifikati va muddatlarni tekshirib onlayn topshiring.",
+      "descriptionRu": "Проверьте требования к документам, языковым тестам и дедлайнам на официальном портале University of California, San Diego (UCSD) и подайте заявку.",
+      "descriptionEn": "Confirm programme prerequisites, language proficiency, and deadlines directly on University of California, San Diego (UCSD)'s official portal before applying."
+    }
+  ],
+  "location": {
+    "address": "La Jolla, San Diego, San Diego County, California, United States",
+    "city": "La Jolla, CA",
+    "country": "USA",
+    "latitude": 32.845853,
+    "longitude": -117.25757,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://ucsd.edu",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "officialInfo": {
+    "shortSummaryUz": "AQSh STEM va tadqiqot universiteti. SAT/ACT hisobga olinmaydi; IELTS 7.0, TOEFL 83 yoki DET 115 minimum; UC muddati 30-noyabr.",
+    "shortSummaryRu": "Ведущий кампус Калифорнийского университета (Сан-Диего). Без SAT/ACT; минимум IELTS 7.0, TOEFL 83 или DET 115; дедлайн 30 ноября.",
+    "shortSummaryEn": "Premier UC STEM & oceanography campus. Test-free SAT/ACT; IELTS 7.0, TOEFL 83, or Duolingo 115 minimum verified on ucsd.edu; UC deadline Nov 30.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://fas.ucsd.edu/cost-of-attendance/",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "foundedYear": 1960,
+    "contactAddress": "9500 Gilman Dr, La Jolla, CA 92093, USA",
+    "sourceUrl": "https://fas.ucsd.edu/cost-of-attendance/",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  },
+  "essayPrompts": [
+    {
+      "title": "UC Personal Insight Questions (Choose 4 of 8)",
+      "promptText": "Answer 4 out of 8 UC freshman prompts (max 350 words each) highlighting your academic interests and personal growth.",
+      "wordLimit": 350,
+      "academicYear": "2025/2026",
+      "required": true,
+      "sourceUrl": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-freshman/personal-insight-questions.html",
+      "retrievedAt": "2026-12-02T11:32:26.169Z"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "slug": "university-of-washington",
+  "nameUz": "Vashington Universiteti, Sietl (University of Washington)",
+  "nameRu": "Вашингтонский университет (UW Seattle)",
+  "nameEn": "University of Washington (Seattle)",
+  "country": "USA",
+  "city": "Seattle, WA",
+  "website": "https://www.washington.edu",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1861,
+  "studentsCount": null,
+  "descriptionUz": "Sietldagi yetakchi AQSh davlat universiteti. Ariza to‘lovi $85; kuzgi qabul muddati 1-dekabr; xalqaro bakalavrlarga grant yo‘q.",
+  "descriptionRu": "Ведущий государственный университет в Сиэтле (США). Сбор $85; дедлайн 1 декабря; финпомощь иностранцам не предоставляется.",
+  "descriptionEn": "Premier Pacific Northwest public research university. International app fee $85; Autumn deadline extended to Dec 1; English test scores due Dec 31; no aid for international undergrads.",
+  "rankPosition": 81,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": 85,
+  "applicationFeeUSDAcademicYear": "2026/2027",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #81",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "App fee $85 verified on washington.edu; UW provides no need-based financial aid or institutional scholarships to undergraduate international students.",
+  "financialAidAvailable": false,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.washington.edu/financialaid/money-management/",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.washington.edu/financialaid/money-management/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Dec 1 Autumn deadline and Dec 31 testing cutoff verified on washington.edu."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.washington.edu/financialaid/money-management/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "App fee $85 verified on washington.edu; exact 2026/27 nonresident tuition on washington.edu budget tool."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.washington.edu/financialaid/money-management/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": null,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "Test-optional for SAT/ACT; English proficiency scores mandatory for non-exempt applicants.",
+    "requiredDocuments": [
+      "Common Application + $85 fee",
+      "Self-reported transcripts",
+      "Official TOEFL / IELTS / DET by Dec 31"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.washington.edu/financialaid/money-management/",
+    "evidenceNote": "Dec 1 Autumn deadline and Dec 31 testing cutoff verified on washington.edu."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "B.S. Computer Science (Paul G. Allen School)",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Direct Admission",
+      "programUrl": "https://www.washington.edu/financialaid/money-management/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.S. Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.washington.edu/financialaid/money-management/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.A. Business Administration (Foster)",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.washington.edu/financialaid/money-management/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Autumn Freshman Application",
+      "intake": "Autumn 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2026-12-01T23:59:00.000Z",
+      "decisionDate": "2027-03-15T00:00:00.000Z",
+      "notes": "English test scores by Dec 31",
+      "sourceUrl": "https://www.washington.edu/financialaid/money-management/"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Rasmiy talablarni tekshirish va ariza topshirish",
+      "titleRu": "Проверка требований и подача заявки",
+      "titleEn": "Verify Official Criteria & Submit Application",
+      "descriptionUz": "University of Washington (Seattle) rasmiy qabul portalidan hujjatlar ro‘yxati, til sertifikati va muddatlarni tekshirib onlayn topshiring.",
+      "descriptionRu": "Проверьте требования к документам, языковым тестам и дедлайнам на официальном портале University of Washington (Seattle) и подайте заявку.",
+      "descriptionEn": "Confirm programme prerequisites, language proficiency, and deadlines directly on University of Washington (Seattle)'s official portal before applying."
+    }
+  ],
+  "location": {
+    "address": "University of Washington, 1410, Northeast Campus Parkway, West Campus, University District, Seattle, King County, Washington, 98195, United States",
+    "city": "Seattle, WA",
+    "country": "USA",
+    "latitude": 47.65543,
+    "longitude": -122.300169,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.washington.edu",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/university-of-washington/campus-1-full.webp",
+      "cardPath": "/media/universities/university-of-washington/campus-1-card.webp",
+      "thumbPath": "/media/universities/university-of-washington/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "University of Washington (Seattle) kampusi ko'rinishi",
+      "altTextRu": "Кампус University of Washington (Seattle)",
+      "altTextEn": "University of Washington (Seattle) campus view",
+      "caption": "Entrance to the University of Washington with the large W sign.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:University_of_Washington,_Seattle,_WA.JPG",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "authorCredit": "Meganp",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Sietldagi yetakchi AQSh davlat universiteti. Ariza to‘lovi $85; kuzgi qabul muddati 1-dekabr; xalqaro bakalavrlarga grant yo‘q.",
+    "shortSummaryRu": "Ведущий государственный университет в Сиэтле (США). Сбор $85; дедлайн 1 декабря; финпомощь иностранцам не предоставляется.",
+    "shortSummaryEn": "Premier Pacific Northwest public research university. International app fee $85; Autumn deadline extended to Dec 1; English test scores due Dec 31; no aid for international undergrads.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.washington.edu/financialaid/money-management/",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://www.washington.edu/financialaid/money-management/",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

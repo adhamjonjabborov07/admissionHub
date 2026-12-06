@@ -1,0 +1,244 @@
+{
+  "slug": "caltech",
+  "nameUz": "Kaliforniya Texnologiya Instituti (Caltech)",
+  "nameRu": "Калифорнийский технологический институт (Caltech)",
+  "nameEn": "California Institute of Technology (Caltech)",
+  "country": "USA",
+  "city": "Pasadena, CA",
+  "website": "https://www.caltech.edu",
+  "logoUrl": null,
+  "type": "PRIVATE",
+  "foundedYear": 1891,
+  "studentsCount": null,
+  "descriptionUz": "AQShning kichik, o‘ta kuchli STEM tadqiqot universiteti. SAT/ACT va ingliz tili imtihonlarida aniq minimal ballar (IELTS 7.0, TOEFL 100, DET 130) e'lon qilingan.",
+  "descriptionRu": "Элитный научно-технический университет США. Установлены строгие минимумы по английскому: IELTS 7.0 (каждая секция), TOEFL 100 (по 25) или DET 130.",
+  "descriptionEn": "Elite STEM research institute in Pasadena. Publishes strict English proficiency minimums (IELTS 7.0 each band, TOEFL 100, Duolingo 130) alongside standardized testing.",
+  "rankPosition": 10,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": 85,
+  "applicationFeeUSDAcademicYear": "2026/2027",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #10",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "App fee $85 (waivers available). Need-based financial aid meets 100% of demonstrated need (need-aware for international students). Official tuition on Caltech Financial Aid portal.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.admissions.caltech.edu/apply/first-year-applicants",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.admissions.caltech.edu/apply/first-year-applicants/standardized-tests",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "IELTS min 7.0 (7.0 in each area), TOEFL min 100 (25 in each), Duolingo min 130 (130 in each area)."
+    },
+    "tuition": {
+      "status": "NULL",
+      "sourceUrl": "https://www.admissions.caltech.edu/apply/first-year-applicants",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "App fee $85 verified on caltech.edu; tuition USD left null pending direct Caltech Bursar verification."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.admissions.caltech.edu/apply/first-year-applicants",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 7,
+    "minTOEFL": 100,
+    "minDuolingo": 130,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "Strict English proficiency minimums apply unless 2+ years in English-medium instruction; Calculus/Physics/Chemistry preparation required.",
+    "requiredDocuments": [
+      "Common Application or QuestBridge + Caltech supplemental essays + $85 fee/waiver",
+      "Official secondary transcripts",
+      "Two teacher evaluations (1 Math/Science, 1 Humanities/Social Science)",
+      "English proficiency report (TOEFL 100 / IELTS 7.0 / DET 130)"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.admissions.caltech.edu/apply/first-year-applicants/standardized-tests",
+    "evidenceNote": "IELTS min 7.0 (7.0 in each area), TOEFL min 100 (25 in each), Duolingo min 130 (130 in each area)."
+  },
+  "scoreRules": [
+    {
+      "criterion": "IELTS",
+      "minValue": 7,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "CALTECH_ENG",
+      "sourceUrl": "https://www.admissions.caltech.edu/apply/first-year-applicants/standardized-tests",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum total score of 7.0 with minimum 7.0 in each sub-band."
+    },
+    {
+      "criterion": "TOEFL",
+      "minValue": 100,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "CALTECH_ENG",
+      "sourceUrl": "https://www.admissions.caltech.edu/apply/first-year-applicants/standardized-tests",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum 100 total with minimum 25 in each section."
+    },
+    {
+      "criterion": "DUOLINGO",
+      "minValue": 130,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "CALTECH_ENG",
+      "sourceUrl": "https://www.admissions.caltech.edu/apply/first-year-applicants/standardized-tests",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum 130 overall and 130 in each subscore."
+    }
+  ],
+  "programs": [
+    {
+      "name": "B.S. Computer Science",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Calculus, Physics & Chemistry required",
+      "programUrl": "https://www.admissions.caltech.edu/apply/first-year-applicants",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.S. Physics & Astrophysics",
+      "majorCategory": "Natural Sciences",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Calculus & Physics",
+      "programUrl": "https://www.admissions.caltech.edu/apply/first-year-applicants",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.S. Mechanical & Aerospace Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Calculus, Physics & Chemistry",
+      "programUrl": "https://www.admissions.caltech.edu/apply/first-year-applicants",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Restrictive Early Action (REA)",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2026-11-01T23:59:00.000Z",
+      "decisionDate": "2026-12-15T00:00:00.000Z",
+      "notes": "Caltech REA",
+      "sourceUrl": "https://www.admissions.caltech.edu/apply/first-year-applicants"
+    },
+    {
+      "roundName": "Regular Decision (RD)",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2027-01-05T23:59:00.000Z",
+      "decisionDate": "2027-03-15T00:00:00.000Z",
+      "notes": "Caltech Regular Decision",
+      "sourceUrl": "https://www.admissions.caltech.edu/apply/first-year-applicants"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Matematika va fan tayyorgarligi",
+      "titleRu": "Подготовка по STEM",
+      "titleEn": "Complete STEM & English Prep",
+      "descriptionUz": "Kalkulus, fizika, kimyo kurslari va IELTS 7.0 / TOEFL 100 / DET 130 topshiring.",
+      "descriptionRu": "Обеспечьте подготовку по математике, физике, химии и сдайте IELTS 7.0/TOEFL 100.",
+      "descriptionEn": "Complete calculus, physics, chemistry coursework and meet strict English minimums."
+    },
+    {
+      "order": 2,
+      "titleUz": "Common App va esselar",
+      "titleRu": "Подача заявки и эссе",
+      "titleEn": "Submit Common App & STEM Essays",
+      "descriptionUz": "1-noyabr (REA) yoki 5-yanvar (RD) gacha ariza yuboring.",
+      "descriptionRu": "Отправьте заявку до 1 нояб (REA) или 5 янв (RD).",
+      "descriptionEn": "Submit Common Application, supplemental essays, and two teacher evaluations."
+    }
+  ],
+  "location": {
+    "address": "Pasadena, Los Angeles County, California, United States",
+    "city": "Pasadena, CA",
+    "country": "USA",
+    "latitude": 34.147651,
+    "longitude": -118.144155,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.caltech.edu",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/caltech/campus-1-full.webp",
+      "cardPath": "/media/universities/caltech/campus-1-card.webp",
+      "thumbPath": "/media/universities/caltech/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "California Institute of Technology (Caltech) kampusi ko'rinishi",
+      "altTextRu": "Кампус California Institute of Technology (Caltech)",
+      "altTextEn": "California Institute of Technology (Caltech) campus view",
+      "caption": "blog.kevitivity.com",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laboratories_of_the_Biological_Sciences,_Caltech_2.jpg",
+      "licenseName": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "authorCredit": "Kevin Stanchfield from Pasadena, CA., America",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "AQShning kichik, o‘ta kuchli STEM tadqiqot universiteti. SAT/ACT va ingliz tili imtihonlarida aniq minimal ballar (IELTS 7.0, TOEFL 100, DET 130) e'lon qilingan.",
+    "shortSummaryRu": "Элитный научно-технический университет США. Установлены строгие минимумы по английскому: IELTS 7.0 (каждая секция), TOEFL 100 (по 25) или DET 130.",
+    "shortSummaryEn": "Elite STEM research institute in Pasadena. Publishes strict English proficiency minimums (IELTS 7.0 each band, TOEFL 100, Duolingo 130) alongside standardized testing.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.admissions.caltech.edu/apply/first-year-applicants",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://www.admissions.caltech.edu/apply/first-year-applicants",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

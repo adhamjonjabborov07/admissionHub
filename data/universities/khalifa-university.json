@@ -1,0 +1,282 @@
+{
+  "slug": "khalifa-university",
+  "nameUz": "Xalifa Universiteti (Khalifa University)",
+  "nameRu": "Университет Халифа (Khalifa University)",
+  "nameEn": "Khalifa University",
+  "country": "United Arab Emirates",
+  "city": "Abu Dhabi",
+  "website": "https://www.ku.ac.ae",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 2007,
+  "studentsCount": null,
+  "descriptionUz": "BAAdagi muhandislik va fan yo‘nalishidagi yetakchi davlat universiteti. Ariza to‘lovi yo‘q (0 AED); xalqaro talabalar uchun 25%–100% grant darajalari avtomatik ko‘rib chiqiladi.",
+  "descriptionRu": "Ведущий государственный университет ОАЭ в области инженерии и наук. Без регистрационного сбора (0 AED); гранты до 100% рассматриваются автоматически.",
+  "descriptionEn": "UAE public STEM university. Zero application fee; automatic merit-based scholarship review (25%–100% tuition waivers) for international students.",
+  "rankPosition": null,
+  "rankingName": null,
+  "rankingYear": null,
+  "rankingSourceUrl": null,
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": 0,
+  "applicationFeeUSDAcademicYear": "2026/2027",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": null,
+  "languageOfInstruction": "English",
+  "scholarshipsText": "Tuition 2026/2027: AED 2,500/credit (~AED 81,250/year; USD not published). Automatic merit tiers: Tier I (100% tuition + textbooks), Tier II (75%), Tier III (50%), Tier IV (25%), Tier V (textbooks).",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.ku.ac.ae/undergraduate-admissions",
+  "lastVerifiedAt": "2026-12-01T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.ku.ac.ae/undergraduate-admissions",
+      "retrievedAt": "2026-12-01",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Mandatory IELTS Academic 6.0 or TOEFL iBT 79. Shortlisted applicants take KUAT (Math & Physics/Chemistry); SAT Math 700+ preferable. Russian/CIS Grade 11 min 4.0 in Math + science; mandatory video recording."
+    },
+    "tuition": {
+      "status": "NULL",
+      "sourceUrl": "https://www.ku.ac.ae/undergraduate-admissions",
+      "retrievedAt": "2026-12-01",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.ku.ac.ae/undergraduate-admissions",
+      "retrievedAt": "2026-12-01",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 6,
+    "minTOEFL": 79,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "Mandatory IELTS Academic 6.0 or TOEFL iBT 79. Shortlisted applicants take KUAT (Math & Physics/Chemistry); SAT Math 700+ preferable. Russian/CIS Grade 11 min 4.0 in Math + science; mandatory video recording.",
+    "requiredDocuments": [
+      "Online application at https://ugapply.ku.ac.ae/apply/ (0 AED fee)",
+      "Attested High School certificate + Grade 10 & 11 transcripts + UAE MOE Equivalency",
+      "IELTS Academic (6.0) or TOEFL iBT (79) certificate",
+      "Mandatory applicant video recording",
+      "Passport copy & photo"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.ku.ac.ae/undergraduate-admissions",
+    "evidenceNote": "Mandatory IELTS Academic 6.0 or TOEFL iBT 79. Shortlisted applicants take KUAT (Math & Physics/Chemistry); SAT Math 700+ preferable. Russian/CIS Grade 11 min 4.0 in Math + science; mandatory video recording."
+  },
+  "scoreRules": [
+    {
+      "criterion": "IELTS",
+      "minValue": 6,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": null,
+      "sourceUrl": "https://www.ku.ac.ae/undergraduate-admissions",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum IELTS 6 stated on official admissions page."
+    },
+    {
+      "criterion": "TOEFL",
+      "minValue": 79,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": null,
+      "sourceUrl": "https://www.ku.ac.ae/undergraduate-admissions",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum TOEFL iBT 79 stated on official admissions page."
+    }
+  ],
+  "programs": [
+    {
+      "name": "Computer Science (BSc)",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Robotics and Artificial Intelligence (BSc)",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Computer Engineering (BSc)",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Aerospace Engineering (BSc)",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Mechanical Engineering (BSc)",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Applied Mathematics, Statistics & Data Science",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Fall 2027 Undergraduate Intake",
+      "intake": null,
+      "academicYear": "2026/2027",
+      "opensAt": null,
+      "closesAt": "2027-02-01T00:00:00.000Z",
+      "decisionDate": null,
+      "notes": "Deadline February 1, 2027.",
+      "sourceUrl": "https://www.ku.ac.ae/undergraduate-admissions"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Portal ariza va video yozuv",
+      "titleRu": "Заявка на портале и видеозапись",
+      "titleEn": "Submit Online Application & Video",
+      "descriptionUz": "ugapply.ku.ac.ae orqali hujjatlar va video yozuvni yuboring (to‘lov 0 AED).",
+      "descriptionRu": "Подайте документы и видеозапись на ugapply.ku.ac.ae (без сбора).",
+      "descriptionEn": "Submit online application at ugapply.ku.ac.ae/apply/ with documents and mandatory video recording."
+    },
+    {
+      "order": 2,
+      "titleUz": "KUAT kirish testi",
+      "titleRu": "Вступительный тест KUAT",
+      "titleEn": "KUAT Entrance Assessment",
+      "descriptionUz": "Saralangan nomzodlar Matematika va Fizika/Kimyo bo‘yicha KUAT testini topshiradi.",
+      "descriptionRu": "Кандидаты из шорт-листа сдают компьютерный тест KUAT по математике и физике/химии.",
+      "descriptionEn": "Shortlisted candidates take computer-based KUAT in Math and Physics/Chemistry (10 days notice)."
+    }
+  ],
+  "location": {
+    "address": "جامعة خليفة, شارع سَيهِيان, حدبة الزعفرانة, أبو ظبي, أبوظبي, أبو ظبي, الإمارات العربية المتحدة",
+    "city": "Abu Dhabi",
+    "country": "United Arab Emirates",
+    "latitude": 24.447951,
+    "longitude": 54.395527,
+    "nearestAirport": "Zayed International Airport (AUH)",
+    "gettingThereNotes": null,
+    "campusType": "URBAN",
+    "sourceUrl": "https://www.ku.ac.ae",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/khalifa-university/campus-1-full.webp",
+      "cardPath": "/media/universities/khalifa-university/campus-1-card.webp",
+      "thumbPath": "/media/universities/khalifa-university/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "Khalifa University kampusi ko'rinishi",
+      "altTextRu": "Кампус Khalifa University",
+      "altTextEn": "Khalifa University campus view",
+      "caption": "This is the new and updated logo of the khalifa University and same is also placed on their website.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khalifa-logo-01(1).png",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "authorCredit": "Suneetduggal",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "BAAdagi muhandislik va fan yo‘nalishidagi yetakchi davlat universiteti. Ariza to‘lovi yo‘q (0 AED); xalqaro talabalar uchun 25%–100% grant darajalari avtomatik ko‘rib chiqiladi.",
+    "shortSummaryRu": "Ведущий государственный университет ОАЭ в области инженерии и наук. Без регистрационного сбора (0 AED); гранты до 100% рассматриваются автоматически.",
+    "shortSummaryEn": "UAE public STEM university. Zero application fee; automatic merit-based scholarship review (25%–100% tuition waivers) for international students.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.ku.ac.ae/undergraduate-admissions",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "foundedYear": 2007,
+    "admissionsEmail": "ugadmissions@ku.ac.ae",
+    "contactAddress": "Shakhbout Bin Sultan St, Hadbat Al Zafranah, Abu Dhabi, UAE",
+    "sourceUrl": "https://www.ku.ac.ae/undergraduate-admissions",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  },
+  "campusLife": {
+    "housingAvailable": true,
+    "safetySupportServices": "International Student Support Office (ISSO) coordinates visas and residence halls.",
+    "cityClimateSummary": "Arid desert climate mild in winter (15 to 25C) and very hot in summer (30 to 43C).",
+    "sourceUrl": "https://www.ku.ac.ae/undergraduate-admissions",
+    "retrievedAt": "2026-12-02T11:27:34.240Z"
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "slug": "osaka-university",
+  "nameUz": "Osaka Universiteti (University of Osaka)",
+  "nameRu": "Осакский университет (University of Osaka)",
+  "nameEn": "University of Osaka (Osaka University)",
+  "country": "Japan",
+  "city": "Osaka",
+  "website": "https://www.osaka-u.ac.jp",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1931,
+  "studentsCount": null,
+  "descriptionUz": "Yaponiyaning yetakchi milliy universiteti. Yillik kontrakt JPY 535,800; ingliz tilidagi IUPS fanlar dasturi 1-dekabr — 8-yanvar oralig‘ida hujjat qabul qiladi.",
+  "descriptionRu": "Крупнейший национальный университет Японии. Контракт JPY 535,800/год; англоязычная программа IUPS (приём 1 дек – 8 янв).",
+  "descriptionEn": "Major Japanese national university. Annual tuition JPY 535,800 (+ admission JPY 282,000); English-pathway IUPS Science program accepts Dec 1–Jan 8 applications.",
+  "rankPosition": 91,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": null,
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #91",
+  "languageOfInstruction": "Japanese, English",
+  "scholarshipsText": "JPY 535,800/yr tuition, JPY 282,000 enrollment fee, JPY 26,800 IUPS exam fee verified on osaka-u.ac.jp. MEXT & tuition exemption options.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.osaka-u.ac.jp/en/admissions/faculty",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.osaka-u.ac.jp/en/admissions/faculty",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "IUPS Science English track (Dec 1 – Jan 8 application window) verified on osaka-u.ac.jp."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.osaka-u.ac.jp/en/admissions/faculty",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "JPY 535,800 tuition & JPY 282,000 admission fee verified on osaka-u.ac.jp."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.osaka-u.ac.jp/en/admissions/faculty",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": null,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "IUPS Science document + interview screening; EJU for standard Japanese-taught faculties.",
+    "requiredDocuments": [
+      "IUPS Online Registration + mailed packet",
+      "Transcripts & recommendation letters",
+      "TOEFL/IELTS + optional SAT/IB"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.osaka-u.ac.jp/en/admissions/faculty",
+    "evidenceNote": "IUPS Science English track (Dec 1 – Jan 8 application window) verified on osaka-u.ac.jp."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "IUPS — Chemistry, Biology, Physics & Math (English/Japanese)",
+      "majorCategory": "Natural Sciences",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "Japanese, English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.osaka-u.ac.jp/en/admissions/faculty",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "School of Engineering Science",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "Japanese, English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.osaka-u.ac.jp/en/admissions/faculty",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "IUPS Online Registration (Apr 2028 Cohort)",
+      "intake": "October 2027 (Prep)",
+      "academicYear": "2026/2027",
+      "opensAt": "2026-12-01T00:00:00.000Z",
+      "closesAt": "2027-01-06T14:59:00.000Z",
+      "decisionDate": null,
+      "notes": "Docs due by Jan 8, 2027",
+      "sourceUrl": "https://www.osaka-u.ac.jp/en/admissions/faculty"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Rasmiy talablarni tekshirish va ariza topshirish",
+      "titleRu": "Проверка требований и подача заявки",
+      "titleEn": "Verify Official Criteria & Submit Application",
+      "descriptionUz": "University of Osaka (Osaka University) rasmiy qabul portalidan hujjatlar ro‘yxati, til sertifikati va muddatlarni tekshirib onlayn topshiring.",
+      "descriptionRu": "Проверьте требования к документам, языковым тестам и дедлайнам на официальном портале University of Osaka (Osaka University) и подайте заявку.",
+      "descriptionEn": "Confirm programme prerequisites, language proficiency, and deadlines directly on University of Osaka (Osaka University)'s official portal before applying."
+    }
+  ],
+  "location": {
+    "address": "大阪市, 大阪府, 日本",
+    "city": "Osaka",
+    "country": "Japan",
+    "latitude": 34.693757,
+    "longitude": 135.501454,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.osaka-u.ac.jp",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/osaka-university/campus-1-full.webp",
+      "cardPath": "/media/universities/osaka-university/campus-1-card.webp",
+      "thumbPath": "/media/universities/osaka-university/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "University of Osaka (Osaka University) kampusi ko'rinishi",
+      "altTextRu": "Кампус University of Osaka (Osaka University)",
+      "altTextEn": "University of Osaka (Osaka University) campus view",
+      "caption": "Building of Osaka_University_Faculty_of_Medicine/大阪大学医学部",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osaka_University_Faculty_of_Medicine.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "authorCredit": "ignis",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Yaponiyaning yetakchi milliy universiteti. Yillik kontrakt JPY 535,800; ingliz tilidagi IUPS fanlar dasturi 1-dekabr — 8-yanvar oralig‘ida hujjat qabul qiladi.",
+    "shortSummaryRu": "Крупнейший национальный университет Японии. Контракт JPY 535,800/год; англоязычная программа IUPS (приём 1 дек – 8 янв).",
+    "shortSummaryEn": "Major Japanese national university. Annual tuition JPY 535,800 (+ admission JPY 282,000); English-pathway IUPS Science program accepts Dec 1–Jan 8 applications.",
+    "languageOfInstruction": "Japanese, English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.osaka-u.ac.jp/en/admissions/faculty",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://www.osaka-u.ac.jp/en/admissions/faculty",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "slug": "university-of-amsterdam",
+  "nameUz": "Amsterdam Universiteti (University of Amsterdam)",
+  "nameRu": "Амстердамский университет (UvA)",
+  "nameEn": "University of Amsterdam (UvA)",
+  "country": "Netherlands",
+  "city": "Amsterdam",
+  "website": "https://www.uva.nl",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1632,
+  "studentsCount": null,
+  "descriptionUz": "Niderlandiyaning yirik universiteti. Ingliz tilidagi biznes, iqtisodiyot va PPLE dasturlari mavjud; IELTS 6.5 / TOEFL 92, Numerus Fixus 15-yanvar.",
+  "descriptionRu": "Крупнейший университет Нидерландов. Программы на английском; IELTS 6.5 / TOEFL 92; дедлайны 15 янв (Numerus Fixus) и 1 мая.",
+  "descriptionEn": "Major Dutch research university offering English-taught Bachelor programmes in Economics, Business, Data Science, PPLE, and Communication.",
+  "rankPosition": 53,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": null,
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #53",
+  "languageOfInstruction": "English, Dutch",
+  "scholarshipsText": "2027/28 statutory EUR €2,694 (AUC €5,580, PPLE €5,659) on uva.nl; non-EU institutional rate published per faculty.",
+  "financialAidAvailable": false,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Standard IELTS 6.5 (6.0 each) / TOEFL 92; PPLE & selective tracks IELTS 7.0 / TOEFL 100 (uva.nl)."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Statutory fees in EUR verified on uva.nl; non-EU institutional rate depends on faculty."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 6.5,
+    "minTOEFL": 92,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "Numerus Fixus selection for Psychology/Business/PPLE.",
+    "requiredDocuments": [
+      "Studielink registration + SIS upload",
+      "Secondary diploma & transcripts",
+      "IELTS 6.5+ or TOEFL 92+"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees",
+    "evidenceNote": "Standard IELTS 6.5 (6.0 each) / TOEFL 92; PPLE & selective tracks IELTS 7.0 / TOEFL 100 (uva.nl)."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "BSc Business Administration / Economics",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English, Dutch",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "BSc PPLE (Politics, Psychology, Law & Economics)",
+      "majorCategory": "Social Sciences",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English, Dutch",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "IELTS 7.0",
+      "programUrl": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "BSc Communication Science",
+      "majorCategory": "Humanities",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English, Dutch",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Numerus Fixus Deadline",
+      "intake": "September 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2027-01-15T22:59:00.000Z",
+      "decisionDate": null,
+      "notes": "Selective tracks",
+      "sourceUrl": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees"
+    },
+    {
+      "roundName": "General Non-Selective Deadline",
+      "intake": "September 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2027-05-01T21:59:00.000Z",
+      "decisionDate": null,
+      "notes": "International diplomas",
+      "sourceUrl": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Rasmiy talablarni tekshirish va ariza topshirish",
+      "titleRu": "Проверка требований и подача заявки",
+      "titleEn": "Verify Official Criteria & Submit Application",
+      "descriptionUz": "University of Amsterdam (UvA) rasmiy qabul portalidan hujjatlar ro‘yxati, til sertifikati va muddatlarni tekshirib onlayn topshiring.",
+      "descriptionRu": "Проверьте требования к документам, языковым тестам и дедлайнам на официальном портале University of Amsterdam (UvA) и подайте заявку.",
+      "descriptionEn": "Confirm programme prerequisites, language proficiency, and deadlines directly on University of Amsterdam (UvA)'s official portal before applying."
+    }
+  ],
+  "location": {
+    "address": "Universiteit van Amsterdam, Spui, Centrum, Amsterdam, Noord-Holland, Nederland, 1012 XA, Nederland",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "latitude": 52.368133,
+    "longitude": 4.889804,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.uva.nl",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/university-of-amsterdam/campus-1-full.webp",
+      "cardPath": "/media/universities/university-of-amsterdam/campus-1-card.webp",
+      "thumbPath": "/media/universities/university-of-amsterdam/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "University of Amsterdam (UvA) kampusi ko'rinishi",
+      "altTextRu": "Кампус University of Amsterdam (UvA)",
+      "altTextEn": "University of Amsterdam (UvA) campus view",
+      "caption": "University of Amsterdam, the facade at Oudezijds Achterburgwal 235.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:University_of_Amsterdam_235_2094.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "authorCredit": "C messier",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Niderlandiyaning yirik universiteti. Ingliz tilidagi biznes, iqtisodiyot va PPLE dasturlari mavjud; IELTS 6.5 / TOEFL 92, Numerus Fixus 15-yanvar.",
+    "shortSummaryRu": "Крупнейший университет Нидерландов. Программы на английском; IELTS 6.5 / TOEFL 92; дедлайны 15 янв (Numerus Fixus) и 1 мая.",
+    "shortSummaryEn": "Major Dutch research university offering English-taught Bachelor programmes in Economics, Business, Data Science, PPLE, and Communication.",
+    "languageOfInstruction": "English, Dutch",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

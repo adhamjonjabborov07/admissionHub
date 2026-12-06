@@ -1,0 +1,203 @@
+{
+  "slug": "carnegie-mellon-university",
+  "nameUz": "Karnegi Mellon Universiteti (Carnegie Mellon University)",
+  "nameRu": "Университет Карнеги — Меллона (CMU)",
+  "nameEn": "Carnegie Mellon University (CMU)",
+  "country": "USA",
+  "city": "Pittsburgh, PA",
+  "website": "https://www.cmu.edu",
+  "logoUrl": null,
+  "type": "PRIVATE",
+  "foundedYear": 1900,
+  "studentsCount": null,
+  "descriptionUz": "Kompyuter fanlari, muhandislik va san’at bo‘yicha AQSh yetakchisi. 2026/27 to‘lovi $69,702; $75 ariza to‘lovi; School of CS uchun SAT/ACT majburiy.",
+  "descriptionRu": "Ведущий университет США в области CS, инженерии и искусств. Контракт 2026-27 $69,702, сбор $75; для SCS требуется SAT/ACT.",
+  "descriptionEn": "World-renowned US research university for Computer Science, Engineering, and Arts. 2026/27 tuition $69,702 ($96,707 COA); $75 fee; SAT/ACT required for School of CS.",
+  "rankPosition": 52,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": 69702,
+  "tuitionMaxUSD": 69702,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": 69702,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": 75,
+  "applicationFeeUSDAcademicYear": "2026/2027",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #52",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "2026/27 COA (cmu.edu): Tuition $69,702, Fees $1,862, Housing $11,700, Food $7,950, Total $96,707. No institutional financial aid for international undergraduates.",
+  "financialAidAvailable": false,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.cmu.edu/admission/admission/international-applicants",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.cmu.edu/admission/admission/international-applicants",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "School of CS requires SAT/ACT; Fine Arts test-optional; others test-flexible (cmu.edu); English test required."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.cmu.edu/admission/admission/international-applicants",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "2026/27 tuition $69,702 and $75 fee verified on cmu.edu/sfs/tuition/undergraduate/."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.cmu.edu/admission/admission/international-applicants",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": null,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "SAT/ACT mandatory for Computer Science; portfolio/audition for Fine Arts; TOEFL/IELTS/DET required.",
+    "requiredDocuments": [
+      "Common Application + $75 fee",
+      "High school transcripts & School Report",
+      "SAT/ACT (mandatory for CS) + English test score"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.cmu.edu/admission/admission/international-applicants",
+    "evidenceNote": "School of CS requires SAT/ACT; Fine Arts test-optional; others test-flexible (cmu.edu); English test required."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "B.S. Computer Science (SCS)",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "SAT/ACT mandatory",
+      "programUrl": "https://www.cmu.edu/admission/admission/international-applicants",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.S. Electrical & Computer Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.cmu.edu/admission/admission/international-applicants",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.S. Business Administration (Tepper)",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": "https://www.cmu.edu/admission/admission/international-applicants",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Early Decision (Binding)",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2026-11-02T23:59:00.000Z",
+      "decisionDate": "2026-12-15T00:00:00.000Z",
+      "notes": "CMU ED",
+      "sourceUrl": "https://www.cmu.edu/admission/admission/international-applicants"
+    },
+    {
+      "roundName": "Regular Decision (RD)",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2027-01-04T23:59:00.000Z",
+      "decisionDate": "2027-03-31T00:00:00.000Z",
+      "notes": "Drama/Music RD due Dec 1",
+      "sourceUrl": "https://www.cmu.edu/admission/admission/international-applicants"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Rasmiy talablarni tekshirish va ariza topshirish",
+      "titleRu": "Проверка требований и подача заявки",
+      "titleEn": "Verify Official Criteria & Submit Application",
+      "descriptionUz": "Carnegie Mellon University (CMU) rasmiy qabul portalidan hujjatlar ro‘yxati, til sertifikati va muddatlarni tekshirib onlayn topshiring.",
+      "descriptionRu": "Проверьте требования к документам, языковым тестам и дедлайнам на официальном портале Carnegie Mellon University (CMU) и подайте заявку.",
+      "descriptionEn": "Confirm programme prerequisites, language proficiency, and deadlines directly on Carnegie Mellon University (CMU)'s official portal before applying."
+    }
+  ],
+  "location": {
+    "address": "Pittsburgh, Allegheny County, Pennsylvania, United States",
+    "city": "Pittsburgh, PA",
+    "country": "USA",
+    "latitude": 40.440697,
+    "longitude": -80.002567,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.cmu.edu",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/carnegie-mellon-university/campus-1-full.webp",
+      "cardPath": "/media/universities/carnegie-mellon-university/campus-1-card.webp",
+      "thumbPath": "/media/universities/carnegie-mellon-university/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "Carnegie Mellon University (CMU) kampusi ko'rinishi",
+      "altTextRu": "Кампус Carnegie Mellon University (CMU)",
+      "altTextEn": "Carnegie Mellon University (CMU) campus view",
+      "caption": "C.M.U. Loyal Scot Sign, Forbes Ave.",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carnegie_Mellon_University,_Loyal_Scot_sign.JPG",
+      "licenseName": "Public Domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "authorCredit": "S.MacMillen",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Kompyuter fanlari, muhandislik va san’at bo‘yicha AQSh yetakchisi. 2026/27 to‘lovi $69,702; $75 ariza to‘lovi; School of CS uchun SAT/ACT majburiy.",
+    "shortSummaryRu": "Ведущий университет США в области CS, инженерии и искусств. Контракт 2026-27 $69,702, сбор $75; для SCS требуется SAT/ACT.",
+    "shortSummaryEn": "World-renowned US research university for Computer Science, Engineering, and Arts. 2026/27 tuition $69,702 ($96,707 COA); $75 fee; SAT/ACT required for School of CS.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.cmu.edu/admission/admission/international-applicants",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://www.cmu.edu/admission/admission/international-applicants",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

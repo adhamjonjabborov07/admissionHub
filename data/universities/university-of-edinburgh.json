@@ -1,0 +1,205 @@
+{
+  "slug": "university-of-edinburgh",
+  "nameUz": "Edinburg Universiteti (University of Edinburgh)",
+  "nameRu": "Эдинбургский университет (University of Edinburgh)",
+  "nameEn": "The University of Edinburgh",
+  "country": "UK",
+  "city": "Edinburgh",
+  "website": "https://www.ed.ac.uk",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1583,
+  "studentsCount": null,
+  "descriptionUz": "Shotlandiyaning 4 yillik bakalavr dasturlari bo‘yicha yetakchi universiteti. Qat’iy belgilangan yillik GBP kontrakt (2026/27); standart IELTS 6.5 (5.5 each) / TOEFL 92 (20 each).",
+  "descriptionRu": "Ведущий университет Шотландии (4-летний бакалавриат). Фиксированный контракт на весь срок обучения; стандартный минимум IELTS 6.5 (по 5.5) или TOEFL 92 (по 20).",
+  "descriptionEn": "Premier Scottish university offering 4-year Honours degrees with fixed annual tuition rates. Standard entry IELTS 6.5 (5.5 each) or TOEFL 92 (20 each).",
+  "rankPosition": 34,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": null,
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #34",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "Fixed international GBP tuition rate per year of entry (ed.ac.uk: classroom ~£26.5k–£31.1k, Science/Informatics/Eng ~£35k–£40.9k+). Edinburgh Global Undergraduate Mathematics Scholarships.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://registryservices.ed.ac.uk/tuition-fees",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://registryservices.ed.ac.uk/tuition-fees",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Baseline IELTS 6.5 (min 5.5 each) or TOEFL 92 (min 20 each); Business/Medicine require 7.0+."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://registryservices.ed.ac.uk/tuition-fees",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Fixed annual GBP fee bands verified on ed.ac.uk Registry Services."
+    },
+    "deadlines": {
+      "status": "NULL",
+      "sourceUrl": "https://registryservices.ed.ac.uk/tuition-fees",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 6.5,
+    "minTOEFL": 92,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "UCAT required for Medicine/Vet; International Foundation Programme (IFP) accepted for non-direct national diplomas.",
+    "requiredDocuments": [
+      "UCAS undergraduate application",
+      "Academic transcripts / A-Level / IB / International Foundation",
+      "IELTS 6.5+ or TOEFL 92+"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://registryservices.ed.ac.uk/tuition-fees",
+    "evidenceNote": "Baseline IELTS 6.5 (min 5.5 each) or TOEFL 92 (min 20 each); Business/Medicine require 7.0+."
+  },
+  "scoreRules": [
+    {
+      "criterion": "IELTS",
+      "minValue": 6.5,
+      "recommendedValue": 7,
+      "weightingFormula": null,
+      "formulaCode": "EDINBURGH_ENG",
+      "sourceUrl": "https://www.ed.ac.uk",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Standard IELTS 6.5 (5.5 each); Business/Medicine 7.0."
+    },
+    {
+      "criterion": "TOEFL",
+      "minValue": 92,
+      "recommendedValue": 100,
+      "weightingFormula": null,
+      "formulaCode": "EDINBURGH_ENG",
+      "sourceUrl": "https://www.ed.ac.uk",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Standard TOEFL iBT 92 with min 20 in each section."
+    }
+  ],
+  "programs": [
+    {
+      "name": "BSc/MEng Informatics & Computer Science",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Strong Mathematics; 4-year Honours",
+      "programUrl": "https://www.ed.ac.uk",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "BEng/MEng Mechanical & Electrical Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Math & Physics",
+      "programUrl": "https://www.ed.ac.uk",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "MA (Hons) Economics & Business",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Business School requires IELTS 7.0",
+      "programUrl": "https://www.ed.ac.uk",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "UCAS orqali hujjat topshirish",
+      "titleRu": "Подача через UCAS",
+      "titleEn": "Apply via UCAS",
+      "descriptionUz": "4 yillik bakalavr yo‘nalishini UCAS orqali tanlang (Tibbiyot Oct 15, qolganlar Jan).",
+      "descriptionRu": "Подайте заявку через UCAS на 4-летний бакалавриат.",
+      "descriptionEn": "Apply via UCAS ahead of equal consideration or Medicine deadlines."
+    }
+  ],
+  "location": {
+    "address": "Edinburgh University Library, 30, George Square, Pleasance, Southside, City of Edinburgh, Alba / Scotland, EH8 9LJ, United Kingdom",
+    "city": "Edinburgh",
+    "country": "UK",
+    "latitude": 55.942668,
+    "longitude": -3.188993,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.ed.ac.uk",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/university-of-edinburgh/campus-1-full.webp",
+      "cardPath": "/media/universities/university-of-edinburgh/campus-1-card.webp",
+      "thumbPath": "/media/universities/university-of-edinburgh/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "The University of Edinburgh kampusi ko'rinishi",
+      "altTextRu": "Кампус The University of Edinburgh",
+      "altTextEn": "The University of Edinburgh campus view",
+      "caption": "Edinburgh University Library",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edinburgh_University_Library.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "authorCredit": "FrederickIIisg",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Shotlandiyaning 4 yillik bakalavr dasturlari bo‘yicha yetakchi universiteti. Qat’iy belgilangan yillik GBP kontrakt (2026/27); standart IELTS 6.5 (5.5 each) / TOEFL 92 (20 each).",
+    "shortSummaryRu": "Ведущий университет Шотландии (4-летний бакалавриат). Фиксированный контракт на весь срок обучения; стандартный минимум IELTS 6.5 (по 5.5) или TOEFL 92 (по 20).",
+    "shortSummaryEn": "Premier Scottish university offering 4-year Honours degrees with fixed annual tuition rates. Standard entry IELTS 6.5 (5.5 each) or TOEFL 92 (20 each).",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://registryservices.ed.ac.uk/tuition-fees",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://registryservices.ed.ac.uk/tuition-fees",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

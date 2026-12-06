@@ -1,0 +1,303 @@
+{
+  "slug": "nyu-abu-dhabi",
+  "nameUz": "NYU Abu Dhabi",
+  "nameRu": "NYU Abu Dhabi",
+  "nameEn": "NYU Abu Dhabi",
+  "country": "United Arab Emirates",
+  "city": "Abu Dhabi",
+  "website": "https://nyuad.nyu.edu",
+  "logoUrl": null,
+  "type": "PRIVATE",
+  "foundedYear": 2010,
+  "studentsCount": null,
+  "descriptionUz": "Nyu-York Universitetining Abu-Dabidagi kampusi (26 ta bakalavriat yo‘nalishi). SAT/ACT 2027–2028 sikligacha ixtiyoriy; moliyaviy yordam CSS Profile orqali ehtiyojga ko‘ra 100% gacha beriladi.",
+  "descriptionRu": "Кампус Нью-Йоркского университета в Абу-Даби (26 программ бакалавриата). SAT/ACT необязательны до цикла 2027–2028; потребностные гранты через CSS Profile.",
+  "descriptionEn": "NYU degree-granting campus in Abu Dhabi offering 26 undergraduate majors. Test-optional through 2027–2028 cycle; 100% need-based aid via CSS Profile for non-Emirati citizens.",
+  "rankPosition": null,
+  "rankingName": null,
+  "rankingYear": null,
+  "rankingSourceUrl": null,
+  "tuitionMinUSD": 68574,
+  "tuitionMaxUSD": 68574,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": 68574,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": 15946,
+  "applicationFeeUSD": 85,
+  "applicationFeeUSDAcademicYear": "2026/2027",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": null,
+  "languageOfInstruction": "English",
+  "scholarshipsText": "Non-Emirati citizens: 100% need-based institutional grants determined via CSS Profile (may cover direct costs $84,520 plus personal support & travel). Total COA 2026/2027: $90,434.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://nyuad.nyu.edu/en/apply/undergraduate/apply/entry-requirements.html",
+  "lastVerifiedAt": "2026-12-01T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://nyuad.nyu.edu/en/apply/undergraduate/apply/entry-requirements.html",
+      "retrievedAt": "2026-12-01",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Test-optional for SAT/ACT through 2027–2028. English competitive benchmarks (no strict cutoff): IELTS 7.5+, TOEFL iBT 100+ (or 5+ on new scale after Jan 21, 2026), DET 135+."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://nyuad.nyu.edu/en/apply/undergraduate/apply/entry-requirements.html",
+      "retrievedAt": "2026-12-01",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://nyuad.nyu.edu/en/apply/undergraduate/apply/entry-requirements.html",
+      "retrievedAt": "2026-12-01",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 7.5,
+    "minTOEFL": 100,
+    "minDuolingo": 135,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "Test-optional for SAT/ACT through 2027–2028. English competitive benchmarks (no strict cutoff): IELTS 7.5+, TOEFL iBT 100+ (or 5+ on new scale after Jan 21, 2026), DET 135+.",
+    "requiredDocuments": [
+      "Common Application ($85 fee or fee waiver)",
+      "High school transcripts & STARS (Self-reported Transcript)",
+      "One letter of recommendation",
+      "NYU Abu Dhabi Applicant Profile",
+      "English proficiency scores (if non-native)",
+      "CSS Profile (for need-based financial aid)"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://nyuad.nyu.edu/en/apply/undergraduate/apply/entry-requirements.html",
+    "evidenceNote": "Test-optional for SAT/ACT through 2027–2028. English competitive benchmarks (no strict cutoff): IELTS 7.5+, TOEFL iBT 100+ (or 5+ on new scale after Jan 21, 2026), DET 135+."
+  },
+  "scoreRules": [
+    {
+      "criterion": "IELTS",
+      "minValue": 7.5,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": null,
+      "sourceUrl": "https://nyuad.nyu.edu/en/apply/undergraduate/apply/entry-requirements.html",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum IELTS 7.5 stated on official admissions page."
+    },
+    {
+      "criterion": "TOEFL",
+      "minValue": 100,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": null,
+      "sourceUrl": "https://nyuad.nyu.edu/en/apply/undergraduate/apply/entry-requirements.html",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum TOEFL iBT 100 stated on official admissions page."
+    },
+    {
+      "criterion": "DUOLINGO",
+      "minValue": 135,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": null,
+      "sourceUrl": "https://nyuad.nyu.edu/en/apply/undergraduate/apply/entry-requirements.html",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Duolingo benchmark 135 stated on official admissions page."
+    }
+  ],
+  "programs": [
+    {
+      "name": "Computer Science",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Economics",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Business, Organizations and Society",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Computer Engineering",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Mechanical Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Political Science",
+      "majorCategory": "Natural Sciences",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Early Decision I",
+      "intake": null,
+      "academicYear": "2026/2027",
+      "opensAt": null,
+      "closesAt": "2026-11-01T00:00:00.000Z",
+      "decisionDate": "2026-12-15T00:00:00.000Z",
+      "notes": "CSS Profile due November 10.",
+      "sourceUrl": "https://nyuad.nyu.edu/en/apply/undergraduate/apply/entry-requirements.html"
+    },
+    {
+      "roundName": "Early Decision II",
+      "intake": null,
+      "academicYear": "2026/2027",
+      "opensAt": null,
+      "closesAt": "2027-01-01T00:00:00.000Z",
+      "decisionDate": "2027-02-15T00:00:00.000Z",
+      "notes": "CSS Profile due January 10.",
+      "sourceUrl": "https://nyuad.nyu.edu/en/apply/undergraduate/apply/entry-requirements.html"
+    },
+    {
+      "roundName": "Regular Decision",
+      "intake": null,
+      "academicYear": "2026/2027",
+      "opensAt": null,
+      "closesAt": "2027-01-05T00:00:00.000Z",
+      "decisionDate": "2027-04-01T00:00:00.000Z",
+      "notes": "CSS Profile due February 1.",
+      "sourceUrl": "https://nyuad.nyu.edu/en/apply/undergraduate/apply/entry-requirements.html"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Common App, STARS va Profil",
+      "titleRu": "Common App, STARS и профиль NYUAD",
+      "titleEn": "Complete Common App, STARS & Profile",
+      "descriptionUz": "Common App orqali NYU Abu Dhabi ni tanlang, STARS va Applicant Profile ni to‘ldiring.",
+      "descriptionRu": "Подайте Common App (кампус Abu Dhabi), заполните STARS и NYUAD Applicant Profile.",
+      "descriptionEn": "Submit Common App (Abu Dhabi campus), complete STARS and NYUAD Applicant Profile, and send documents."
+    },
+    {
+      "order": 2,
+      "titleUz": "Candidate Weekend",
+      "titleRu": "Candidate Weekend (по приглашению)",
+      "titleEn": "Invitation-Only Candidate Weekend",
+      "descriptionUz": "Saralangan nomzodlar yakuniy baholash bosqichiga taklif etiladi.",
+      "descriptionRu": "Отобранные кандидаты приглашаются на финальный этап Candidate Weekend.",
+      "descriptionEn": "Select applicants are invited to Candidate Weekend as the final evaluative component."
+    }
+  ],
+  "location": {
+    "address": "NYU Abu Dhabi Fitness Center, طريق الجزر الوسطية, جزيرة السعديات, أبو ظبي, أبوظبي, أبو ظبي, الإمارات العربية المتحدة",
+    "city": "Abu Dhabi",
+    "country": "United Arab Emirates",
+    "latitude": 24.524412,
+    "longitude": 54.434916,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://nyuad.nyu.edu",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/nyu-abu-dhabi/campus-1-full.webp",
+      "cardPath": "/media/universities/nyu-abu-dhabi/campus-1-card.webp",
+      "thumbPath": "/media/universities/nyu-abu-dhabi/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "NYU Abu Dhabi kampusi ko'rinishi",
+      "altTextRu": "Кампус NYU Abu Dhabi",
+      "altTextEn": "NYU Abu Dhabi campus view",
+      "caption": "Seating area on NYU Abu Dhabi Highline facing Gulf and Louvre",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NYU_Abu_Dhabi_Highline.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "authorCredit": "Slywire",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Nyu-York Universitetining Abu-Dabidagi kampusi (26 ta bakalavriat yo‘nalishi). SAT/ACT 2027–2028 sikligacha ixtiyoriy; moliyaviy yordam CSS Profile orqali ehtiyojga ko‘ra 100% gacha beriladi.",
+    "shortSummaryRu": "Кампус Нью-Йоркского университета в Абу-Даби (26 программ бакалавриата). SAT/ACT необязательны до цикла 2027–2028; потребностные гранты через CSS Profile.",
+    "shortSummaryEn": "NYU degree-granting campus in Abu Dhabi offering 26 undergraduate majors. Test-optional through 2027–2028 cycle; 100% need-based aid via CSS Profile for non-Emirati citizens.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://nyuad.nyu.edu/en/apply/undergraduate/apply/entry-requirements.html",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://nyuad.nyu.edu/en/apply/undergraduate/apply/entry-requirements.html",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

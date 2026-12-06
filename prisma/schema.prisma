@@ -1,0 +1,521 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model University {
+  id                               String             @id @default(cuid())
+  slug                             String             @unique
+  nameUz                           String
+  nameRu                           String
+  nameEn                           String
+  country                          String
+  city                             String
+  website                          String
+  logoUrl                          String?
+  type                             String             @default("PUBLIC") // PUBLIC or PRIVATE
+  foundedYear                      Int?
+  studentsCount                    Int?
+  studentsCountYear                Int?
+  internationalStudentShare        Float?
+  accreditation                    String?
+  admissionsEmail                  String?
+  admissionsPhone                  String?
+  internationalOfficeUrl           String?
+  visaInfoUrl                      String?
+  housingUrl                       String?
+  scholarshipPageUrl               String?
+  contactAddress                   String?
+  officialInfoSourceUrl            String?
+  officialInfoRetrievedAt          DateTime?
+  descriptionUz                    String
+  descriptionRu                    String
+  descriptionEn                    String
+  rankPosition                     Int?
+  rankingName                      String?
+  rankingYear                      Int?
+  rankingSourceUrl                 String?
+  tuitionMinUSD                    Float?
+  tuitionMaxUSD                    Float?
+  tuitionDomesticUZS               Float?
+  tuitionDomesticAcademicYear      String?
+  tuitionInternationalUSD          Float?
+  tuitionInternationalAcademicYear String?
+  livingCostUSD                    Float?
+  applicationFeeUSD                Float?
+  applicationFeeUSDAcademicYear    String?
+  applicationFeeUZS                Float?
+  applicationFeeUZSAcademicYear    String?
+  acceptanceRatePercent            Float?
+  worldRankingNote                 String?
+  languageOfInstruction            String
+  scholarshipsText                 String?
+  financialAidAvailable            Boolean            @default(false)
+  academicYear                     String?
+  fieldGroupsMeta                  String             @default("{}") // JSON: per-group status, sourceUrl, retrievedAt, academicYear, evidenceNote
+  sourceUrl                        String
+  lastVerifiedAt                   DateTime
+  dataStatus                       String             @default("UNVERIFIED") // VERIFIED or UNVERIFIED
+  createdAt                        DateTime           @default(now())
+  updatedAt                        DateTime           @updatedAt
+
+  programs                         Program[]
+  requirement                      Requirement?
+  deadlines                        Deadline[]
+  admissionSteps                   AdmissionStep[]
+  scoreRules                       ScoreRule[]
+  campusLife                       CampusLife?
+  location                         Location?
+  media                            UniversityMedia[]
+  reviews                          Review[]
+  essayPrompts                     EssayPrompt[]
+  essaySamples                     EssaySampleLink[]
+  essaySubmissions                 EssaySubmission[]
+  contentReports                   ContentReport[]
+  savedBy                          SavedUniversity[]
+  checklists                       ChecklistItem[]
+  changeLogs                       DataChangeLog[]
+
+  @@index([slug])
+  @@index([country])
+  @@index([type])
+  @@index([dataStatus])
+  @@index([rankPosition])
+  @@index([tuitionMinUSD])
+}
+
+model Program {
+  id                          String     @id @default(cuid())
+  universityId                String
+  university                  University @relation(fields: [universityId], references: [id], onDelete: Cascade)
+  slug                        String     @default("")
+  name                        String
+  majorCategory               String     @default("General")
+  department                  String?
+  degreeLevel                 String     @default("BACHELOR") // BACHELOR only
+  durationYears               Int        @default(4)
+  languageOfInstruction       String?
+  tuitionPerYearUSD           Float?
+  programTuitionNote          String?
+  academicYear                String?
+  curriculumHighlights        String?
+  careerOutcomes              String?
+  programSpecificRequirements String?
+  extraRequirements           String?
+  intakes                     String?
+  coopInternshipInfo          String?
+  programUrl                  String?
+  subjectRankNote             String?
+  isStrongIn                  Boolean    @default(false)
+  createdAt                   DateTime   @default(now())
+
+  @@unique([universityId, slug])
+  @@index([universityId])
+  @@index([majorCategory])
+  @@index([slug])
+}
+
+model Requirement {
+  id                String     @id @default(cuid())
+  universityId      String     @unique
+  university        University @relation(fields: [universityId], references: [id], onDelete: Cascade)
+  minIELTS          Float?
+  minTOEFL          Float?
+  minDuolingo       Int?
+  minSAT            Int?
+  minACT            Int?
+  minDTM            Float?
+  minGPA            Float?
+  minCEFR           String?
+  otherExams        String?
+  requiredDocuments String     @default("[]") // JSON array string
+  academicYear      String?
+  sourceUrl         String?
+  evidenceNote      String?
+  createdAt         DateTime   @default(now())
+  updatedAt         DateTime   @updatedAt
+}
+
+model ScoreRule {
+  id               String     @id @default(cuid())
+  universityId     String
+  university       University @relation(fields: [universityId], references: [id], onDelete: Cascade)
+  programId        String?
+  criterion        String     // IELTS, TOEFL, DUOLINGO, SAT, ACT, GPA, DTM, OTHER
+  minValue         Float?
+  recommendedValue Float?
+  weightingFormula String?
+  formulaCode      String?
+  sourceUrl        String
+  academicYear     String?
+  evidenceNote     String?
+  createdAt        DateTime   @default(now())
+
+  @@index([universityId])
+  @@index([criterion])
+}
+
+model Deadline {
+  id           String     @id @default(cuid())
+  universityId String
+  university   University @relation(fields: [universityId], references: [id], onDelete: Cascade)
+  roundName    String
+  intake       String?
+  academicYear String?
+  opensAt      DateTime?
+  closesAt     DateTime
+  decisionDate DateTime?
+  notes        String?
+  sourceUrl    String?
+  createdAt    DateTime   @default(now())
+
+  @@index([universityId])
+  @@index([closesAt])
+}
+
+model AdmissionStep {
+  id            String     @id @default(cuid())
+  universityId  String
+  university    University @relation(fields: [universityId], references: [id], onDelete: Cascade)
+  order         Int        @default(1)
+  titleUz       String
+  titleRu       String
+  titleEn       String
+  descriptionUz String
+  descriptionRu String
+  descriptionEn String
+
+  @@index([universityId])
+}
+
+model CampusLife {
+  id                      String     @id @default(cuid())
+  universityId            String     @unique
+  university              University @relation(fields: [universityId], references: [id], onDelete: Cascade)
+  housingAvailable        Boolean?
+  housingCostNote         String?
+  housingAcademicYear     String?
+  housingUrl              String?
+  diningNote              String?
+  clubsCount              Int?
+  sportsFacilities        String?
+  cityClimateSummary      String?
+  safetySupportServices   String?
+  uzbekCommunityNote      String?
+  uzbekCommunityUrl       String?
+  monthlyLivingCostNote   String?
+  monthlyLivingAcademicYear String?
+  sourceUrl               String?
+  retrievedAt             DateTime?
+  createdAt               DateTime   @default(now())
+  updatedAt               DateTime   @updatedAt
+}
+
+model Location {
+  id                String     @id @default(cuid())
+  universityId      String     @unique
+  university        University @relation(fields: [universityId], references: [id], onDelete: Cascade)
+  address           String?
+  city              String
+  country           String
+  latitude          Float?
+  longitude         Float?
+  nearestAirport    String?
+  gettingThereNotes String?
+  campusType        String?    // URBAN, SUBURBAN, RURAL
+  sourceUrl         String?
+  retrievedAt       DateTime?
+  createdAt         DateTime   @default(now())
+  updatedAt         DateTime   @updatedAt
+
+  @@index([latitude, longitude])
+}
+
+model UniversityMedia {
+  id           String     @id @default(cuid())
+  universityId String
+  university   University @relation(fields: [universityId], references: [id], onDelete: Cascade)
+  kind         String     @default("PHOTO") // PHOTO or OFFICIAL_VIDEO_EMBED
+  storagePath  String?    // full/display WebP path under /media/universities/...
+  cardPath     String?    // medium 800px WebP path
+  thumbPath    String?    // small 400px WebP path
+  embedUrl     String?    // YouTube/Vimeo embed URL (click-to-load only)
+  altTextUz    String
+  altTextRu    String
+  altTextEn    String
+  caption      String?
+  sourceUrl    String
+  licenseName  String
+  licenseUrl   String
+  authorCredit String
+  retrievedAt  DateTime
+  approved     Boolean    @default(false)
+  status       String     @default("PENDING") // PENDING, APPROVED, REJECTED
+  moderatedBy  String?
+  moderatedAt  DateTime?
+  createdAt    DateTime   @default(now())
+
+  @@index([universityId, approved, status, createdAt])
+}
+
+model Review {
+  id                      String          @id @default(cuid())
+  userId                  String
+  user                    User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  universityId            String
+  university              University      @relation(fields: [universityId], references: [id], onDelete: Cascade)
+  teachingRating          Int
+  campusLifeRating        Int
+  intlSupportRating       Int
+  valueRating             Int
+  admissionsClarityRating Int
+  overallRating           Float
+  text                    String
+  relationship            String          // STUDENT, ALUMNI, APPLICANT
+  intakeYear              Int
+  verified                Boolean         @default(false)
+  helpfulCount            Int             @default(0)
+  isDemoSample            Boolean         @default(false)
+  status                  String          @default("PENDING") // PENDING, APPROVED, REJECTED
+  moderatedBy             String?
+  moderatedAt             DateTime?
+  deletedAt               DateTime?
+  createdAt               DateTime        @default(now())
+  updatedAt               DateTime        @updatedAt
+
+  reports                 ReviewReport[]
+  helpfulVotes            ReviewHelpful[]
+
+  @@unique([userId, universityId])
+  @@index([universityId, status, createdAt])
+}
+
+model ReviewHelpful {
+  id        String   @id @default(cuid())
+  reviewId  String
+  review    Review   @relation(fields: [reviewId], references: [id], onDelete: Cascade)
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+
+  @@unique([reviewId, userId])
+  @@index([reviewId])
+}
+
+model ReviewReport {
+  id          String    @id @default(cuid())
+  reviewId    String
+  review      Review    @relation(fields: [reviewId], references: [id], onDelete: Cascade)
+  reporterId  String?
+  reason      String
+  details     String?
+  status      String    @default("PENDING")
+  moderatedBy String?
+  moderatedAt DateTime?
+  createdAt   DateTime  @default(now())
+
+  @@index([reviewId])
+  @@index([status, createdAt])
+}
+
+model EssayPrompt {
+  id           String     @id @default(cuid())
+  universityId String
+  university   University @relation(fields: [universityId], references: [id], onDelete: Cascade)
+  title        String
+  promptText   String
+  wordLimit    Int?
+  academicYear String?
+  required     Boolean    @default(true)
+  sourceUrl    String
+  retrievedAt  DateTime   @default(now())
+  createdAt    DateTime   @default(now())
+
+  @@index([universityId])
+}
+
+model EssaySampleLink {
+  id             String     @id @default(cuid())
+  universityId   String
+  university     University @relation(fields: [universityId], references: [id], onDelete: Cascade)
+  title          String
+  sourceUrl      String
+  summaryUz      String
+  summaryRu      String
+  summaryEn      String
+  commentaryNote String?
+  retrievedAt    DateTime   @default(now())
+  createdAt      DateTime   @default(now())
+
+  @@index([universityId])
+}
+
+model EssaySubmission {
+  id                String         @id @default(cuid())
+  authorId          String
+  author            User           @relation(fields: [authorId], references: [id], onDelete: Cascade)
+  universityId      String
+  university        University     @relation(fields: [universityId], references: [id], onDelete: Cascade)
+  programName       String
+  intakeYear        Int
+  promptText        String
+  essayText         String
+  admissionResult   String         // ADMITTED, SCHOLARSHIP, ADMITTED_WITH_AID
+  anonymous         Boolean        @default(false)
+  authorDisplayName String?
+  consentAt         DateTime
+  verified          Boolean        @default(false)
+  helpfulCount      Int            @default(0)
+  isDemoSample      Boolean        @default(false)
+  status            String         @default("PENDING") // PENDING, APPROVED, REJECTED
+  moderatedBy       String?
+  moderatedAt       DateTime?
+  withdrawnAt       DateTime?
+  createdAt         DateTime       @default(now())
+  updatedAt         DateTime       @updatedAt
+
+  helpfulVotes      EssayHelpful[]
+
+  @@index([universityId, status, createdAt])
+  @@index([authorId])
+}
+
+model EssayHelpful {
+  id        String          @id @default(cuid())
+  essayId   String
+  essay     EssaySubmission @relation(fields: [essayId], references: [id], onDelete: Cascade)
+  userId    String
+  user      User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt DateTime        @default(now())
+
+  @@unique([essayId, userId])
+  @@index([essayId])
+}
+
+model ContentReport {
+  id            String      @id @default(cuid())
+  targetType    String      // MEDIA, REVIEW, ESSAY, COPYRIGHT
+  targetId      String?
+  universityId  String?
+  university    University? @relation(fields: [universityId], references: [id], onDelete: SetNull)
+  reporterId    String?
+  reporterEmail String?
+  reason        String
+  details       String?
+  sourceUrl     String?
+  status        String      @default("PENDING")
+  moderatedBy   String?
+  moderatedAt   DateTime?
+  createdAt     DateTime    @default(now())
+
+  @@index([status, createdAt])
+  @@index([universityId])
+}
+
+model ModerationLog {
+  id          String   @id @default(cuid())
+  entityType  String   // REVIEW, ESSAY, MEDIA, REPORT
+  entityId    String
+  action      String   // APPROVE, REJECT, HIDE, REMOVE
+  reason      String?
+  moderatedBy String
+  moderatedAt DateTime @default(now())
+
+  @@index([entityType, entityId])
+  @@index([moderatedAt])
+}
+
+model User {
+  id                String            @id @default(cuid())
+  email             String            @unique
+  passwordHash      String
+  name              String
+  role              String            @default("USER") // USER or ADMIN
+  createdAt         DateTime          @default(now())
+  updatedAt         DateTime          @updatedAt
+  profile           Profile?
+  savedUniversities SavedUniversity[]
+  checklistItems    ChecklistItem[]
+  reviews           Review[]
+  reviewHelpfuls    ReviewHelpful[]
+  essaySubmissions  EssaySubmission[]
+  essayHelpfuls     EssayHelpful[]
+}
+
+model Profile {
+  id              String        @id @default(cuid())
+  userId          String        @unique
+  user            User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  gpa             Float?
+  gpaScale        Float?        @default(4.0)
+  ieltsOverall    Float?
+  toeflTotal      Float?
+  duolingo        Int?
+  satTotal        Int?
+  actScore        Int?
+  dtmScore        Float?
+  intendedMajor   String?
+  intendedMajors  String?       // JSON array of up to 3 majors
+  targetCountries String?       // JSON array of strings
+  budgetMaxUSD    Float?
+  createdAt       DateTime      @default(now())
+  updatedAt       DateTime      @updatedAt
+  achievements    Achievement[]
+}
+
+model Achievement {
+  id          String   @id @default(cuid())
+  profileId   String
+  profile     Profile  @relation(fields: [profileId], references: [id], onDelete: Cascade)
+  type        String
+  title       String
+  level       String
+  year        Int
+  description String?
+  createdAt   DateTime @default(now())
+
+  @@index([profileId])
+}
+
+model SavedUniversity {
+  id           String     @id @default(cuid())
+  userId       String
+  user         User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  universityId String
+  university   University @relation(fields: [universityId], references: [id], onDelete: Cascade)
+  note         String?
+  createdAt    DateTime   @default(now())
+
+  @@unique([userId, universityId])
+  @@index([userId])
+}
+
+model ChecklistItem {
+  id           String     @id @default(cuid())
+  userId       String
+  user         User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  universityId String
+  university   University @relation(fields: [universityId], references: [id], onDelete: Cascade)
+  label        String
+  done         Boolean    @default(false)
+  createdAt    DateTime   @default(now())
+
+  @@index([userId, universityId])
+}
+
+model DataChangeLog {
+  id           String     @id @default(cuid())
+  universityId String
+  university   University @relation(fields: [universityId], references: [id], onDelete: Cascade)
+  field        String
+  oldValue     String?
+  newValue     String?
+  changedBy    String
+  changedAt    DateTime   @default(now())
+
+  @@index([universityId])
+}

@@ -1,0 +1,239 @@
+{
+  "slug": "ucla",
+  "nameUz": "Kaliforniya Universiteti, Los-Anjeles (UCLA)",
+  "nameRu": "Калифорнийский университет в Лос-Анджелесе (UCLA)",
+  "nameEn": "University of California, Los Angeles (UCLA)",
+  "country": "USA",
+  "city": "Los Angeles, CA",
+  "website": "https://www.ucla.edu",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1919,
+  "studentsCount": null,
+  "descriptionUz": "AQShning eng ommabop davlat universiteti. UC Application 30-noyabrgacha; 2026/27 norezident qo‘shimcha to‘lov $39,270 + bazaviy $16,430 (~$55,700); raqobatbardosh IELTS 7.5 / TOEFL 100+.",
+  "descriptionRu": "Ведущий государственный университет в Лос-Анджелесе. Заявка UC до 30 ноября; контракт ~55,700 USD (включая надбавку $39,270); конкурентные IELTS 7.5 / TOEFL 100+; SAT/ACT не учитываются.",
+  "descriptionEn": "Top US public university in Los Angeles. Uses UC Application (deadline Nov 30, test-free SAT/ACT); 2026/27 nonresident tuition & fees ~$55,700 ($84,770 total COA); competitive IELTS 7.5+ / TOEFL 100+.",
+  "rankPosition": 45,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": 55700,
+  "tuitionMaxUSD": 55700,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": 55700,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": 95,
+  "applicationFeeUSDAcademicYear": "2026/2027",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #45",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "2026-2027 Nonresident budget (ucla.edu): ~$16,430 base tuition/fees + $39,270 Nonresident Supplemental Tuition (~$55,700 tuition; $84,770 total COA). No institutional aid for internationals.",
+  "financialAidAvailable": false,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://admission.ucla.edu/apply/international-applicants",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admission.ucla.edu/apply/international-applicants",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Test-free SAT/ACT. Competitive English targets: IELTS 7.5+, TOEFL 100+ (or 5+ revised), DET 135+ verified on ucla.edu."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admission.ucla.edu/apply/international-applicants",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "2026/27 ~$16,430 base + $39,270 nonresident supplemental tuition ($84,770 total COA) verified on ucla.edu."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admission.ucla.edu/apply/international-applicants",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": null,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "UC test-free (SAT/ACT not considered). Competitive English: IELTS 7.5+, TOEFL 100+ (legacy) / 5+ (revised), DET 135+.",
+    "requiredDocuments": [
+      "UC Application (Oct 1 – Nov 30) + 4 PIQs + $95 international fee",
+      "Self-reported secondary coursework",
+      "TOEFL / IELTS / Duolingo English Test report"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://admission.ucla.edu/apply/international-applicants",
+    "evidenceNote": "Test-free SAT/ACT. Competitive English targets: IELTS 7.5+, TOEFL 100+ (or 5+ revised), DET 135+ verified on ucla.edu."
+  },
+  "scoreRules": [
+    {
+      "criterion": "IELTS",
+      "minValue": null,
+      "recommendedValue": 7.5,
+      "weightingFormula": null,
+      "formulaCode": "UCLA_ENG",
+      "sourceUrl": "https://admission.ucla.edu/apply/international-applicants",
+      "academicYear": "2026/2027",
+      "evidenceNote": "UCLA looks for competitive IELTS 7.5 or higher."
+    },
+    {
+      "criterion": "TOEFL",
+      "minValue": null,
+      "recommendedValue": 100,
+      "weightingFormula": null,
+      "formulaCode": "UCLA_ENG",
+      "sourceUrl": "https://admission.ucla.edu/apply/international-applicants",
+      "academicYear": "2026/2027",
+      "evidenceNote": "UCLA looks for competitive TOEFL above 100 (subscores >24) or 5+ on revised scale."
+    },
+    {
+      "criterion": "DUOLINGO",
+      "minValue": null,
+      "recommendedValue": 135,
+      "weightingFormula": null,
+      "formulaCode": "UCLA_ENG",
+      "sourceUrl": "https://admission.ucla.edu/apply/international-applicants",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Competitive Duolingo English Test 135+."
+    }
+  ],
+  "programs": [
+    {
+      "name": "B.S. Computer Science (Samueli Engineering)",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Highly selective engineering admission",
+      "programUrl": "https://admission.ucla.edu/apply/international-applicants",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.S. Aerospace & Mechanical Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Strong Calculus & Physics",
+      "programUrl": "https://admission.ucla.edu/apply/international-applicants",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.A. Business Economics",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "College of Letters & Science",
+      "programUrl": "https://admission.ucla.edu/apply/international-applicants",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "UC Filing Window",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "opensAt": "2026-10-01T00:00:00.000Z",
+      "closesAt": "2026-11-30T23:59:00.000Z",
+      "decisionDate": "2027-03-25T00:00:00.000Z",
+      "notes": "Single filing deadline",
+      "sourceUrl": "https://admission.ucla.edu/apply/international-applicants"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "UC Application va PIQ",
+      "titleRu": "UC Application и 4 эссе PIQ",
+      "titleEn": "Submit UC Application by Nov 30",
+      "descriptionUz": "1-oktabrdan 30-noyabrgacha UC portalida ariza va 4 ta PIQ javobini yuboring.",
+      "descriptionRu": "Подайте UC Application до 30 ноября с 4 ответами PIQ.",
+      "descriptionEn": "Apply via UC portal before November 30 and submit IELTS/TOEFL/DET."
+    }
+  ],
+  "location": {
+    "address": "Los Angeles, Los Angeles County, California, United States",
+    "city": "Los Angeles, CA",
+    "country": "USA",
+    "latitude": 34.053692,
+    "longitude": -118.242768,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.ucla.edu",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/ucla/campus-1-full.webp",
+      "cardPath": "/media/universities/ucla/campus-1-card.webp",
+      "thumbPath": "/media/universities/ucla/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "University of California, Los Angeles (UCLA) kampusi ko'rinishi",
+      "altTextRu": "Кампус University of California, Los Angeles (UCLA)",
+      "altTextEn": "University of California, Los Angeles (UCLA) campus view",
+      "caption": "Exterior view of the California State Normal School, Los Angeles, ca.1905 Photograph of the exterior view of the California State Normal School , on southern Bunker Hill , downtown Los Angeles, ca.1905. The four-story Vi",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_the_California_State_Normal_School,_Los_Angeles,_ca.1905_(CHS-5389).jpg",
+      "licenseName": "Public Domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "authorCredit": "C. C. Pierce",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "AQShning eng ommabop davlat universiteti. UC Application 30-noyabrgacha; 2026/27 norezident qo‘shimcha to‘lov $39,270 + bazaviy $16,430 (~$55,700); raqobatbardosh IELTS 7.5 / TOEFL 100+.",
+    "shortSummaryRu": "Ведущий государственный университет в Лос-Анджелесе. Заявка UC до 30 ноября; контракт ~55,700 USD (включая надбавку $39,270); конкурентные IELTS 7.5 / TOEFL 100+; SAT/ACT не учитываются.",
+    "shortSummaryEn": "Top US public university in Los Angeles. Uses UC Application (deadline Nov 30, test-free SAT/ACT); 2026/27 nonresident tuition & fees ~$55,700 ($84,770 total COA); competitive IELTS 7.5+ / TOEFL 100+.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://admission.ucla.edu/apply/international-applicants",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "foundedYear": 1919,
+    "contactAddress": "Los Angeles, CA 90095, USA",
+    "sourceUrl": "https://admission.ucla.edu/apply/international-applicants",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  },
+  "essayPrompts": [
+    {
+      "title": "UC Personal Insight Questions (Choose 4 of 8)",
+      "promptText": "Answer 4 out of 8 UC freshman prompts (max 350 words each) covering leadership, creativity, skill, academic inspiration, and community impact.",
+      "wordLimit": 350,
+      "academicYear": "2025/2026",
+      "required": true,
+      "sourceUrl": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-freshman/personal-insight-questions.html",
+      "retrievedAt": "2026-12-02T11:32:26.169Z"
+    }
+  ]
+}

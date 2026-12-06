@@ -1,0 +1,169 @@
+{
+  "slug": "politecnico-di-milano",
+  "nameUz": "Milan Politexnika Universiteti (Politecnico di Milano)",
+  "nameRu": "Миланский политехнический университет (Polimi)",
+  "nameEn": "Politecnico di Milano",
+  "country": "Italy",
+  "city": "Milan",
+  "website": "https://www.polimi.it",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1863,
+  "studentsCount": null,
+  "descriptionUz": "Italiyaning #1 muhandislik va dizayn universiteti. Yillik to‘lov max €3,943.04 (1-qism €880.04); TOL/TOLD/ARCHED kirish imtihoni shart.",
+  "descriptionRu": "Ведущий инженерно-архитектурный вуз Италии (Милан). Оплата макс. €3,943.04/год; обязательны вступительные тесты TOL / TOLD / ARCHED.",
+  "descriptionEn": "Italy’s #1 Engineering, Architecture, and Design university. Income-based/flat tuition max €3,943.04/yr (1st installment €880.04 + €16 stamp); requires TOL, TOLD, or ARCHED entrance test.",
+  "rankPosition": 98,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": null,
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #98",
+  "languageOfInstruction": "Italian, English",
+  "scholarshipsText": "Max €3,943.04/yr EUR tuition (1st installment €880.04 + €16 duty) verified on polimi.it; ISEE reductions & DSU scholarships.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.polimi.it",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.polimi.it",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "TOL (Engineering), TOLD (Design), ARCHED (Architecture) + B2 Italian/English verified on polimi.it."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.polimi.it",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Max €3,943.04/yr and €880.04 first installment verified on polimi.it."
+    },
+    "deadlines": {
+      "status": "NULL",
+      "sourceUrl": "https://www.polimi.it",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": null,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": "B2",
+    "otherExams": "Polimi TOL (or SAT/TOLC-I equivalent), TOLD (Design), ARCHED (Architecture).",
+    "requiredDocuments": [
+      "Polimi Online Services registration + Universitaly pre-enrollment",
+      "Secondary school transcripts (12 years)",
+      "TOL/TOLD/ARCHED score + B2 language certificate"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.polimi.it",
+    "evidenceNote": "TOL (Engineering), TOLD (Design), ARCHED (Architecture) + B2 Italian/English verified on polimi.it."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "Laurea Architectural Design (English/Italian)",
+      "majorCategory": "Arts & Design",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "Italian, English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "ARCHED required",
+      "programUrl": "https://www.polimi.it",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Laurea Civil / Mechanical / Computer Engineering",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "Italian, English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "TOL / SAT required",
+      "programUrl": "https://www.polimi.it",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "Rasmiy talablarni tekshirish va ariza topshirish",
+      "titleRu": "Проверка требований и подача заявки",
+      "titleEn": "Verify Official Criteria & Submit Application",
+      "descriptionUz": "Politecnico di Milano rasmiy qabul portalidan hujjatlar ro‘yxati, til sertifikati va muddatlarni tekshirib onlayn topshiring.",
+      "descriptionRu": "Проверьте требования к документам, языковым тестам и дедлайнам на официальном портале Politecnico di Milano и подайте заявку.",
+      "descriptionEn": "Confirm programme prerequisites, language proficiency, and deadlines directly on Politecnico di Milano's official portal before applying."
+    }
+  ],
+  "location": {
+    "address": "Politecnico di Milano, Sede Milano Città Studi, Largo Volontari del Sangue, Città Studi, Municipio 3, Milano, Rodano, Milano, Lombardia, 20133, Italia",
+    "city": "Milan",
+    "country": "Italy",
+    "latitude": 45.48001,
+    "longitude": 9.228239,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.polimi.it",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/politecnico-di-milano/campus-1-full.webp",
+      "cardPath": "/media/universities/politecnico-di-milano/campus-1-card.webp",
+      "thumbPath": "/media/universities/politecnico-di-milano/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "Politecnico di Milano kampusi ko'rinishi",
+      "altTextRu": "Кампус Politecnico di Milano",
+      "altTextEn": "Politecnico di Milano campus view",
+      "caption": "Politecnico di Milano Bovisa, Milan, Italy",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Politecnico_di_Milano_Bovisa_3.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "authorCredit": "Ita140188",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Italiyaning #1 muhandislik va dizayn universiteti. Yillik to‘lov max €3,943.04 (1-qism €880.04); TOL/TOLD/ARCHED kirish imtihoni shart.",
+    "shortSummaryRu": "Ведущий инженерно-архитектурный вуз Италии (Милан). Оплата макс. €3,943.04/год; обязательны вступительные тесты TOL / TOLD / ARCHED.",
+    "shortSummaryEn": "Italy’s #1 Engineering, Architecture, and Design university. Income-based/flat tuition max €3,943.04/yr (1st installment €880.04 + €16 stamp); requires TOL, TOLD, or ARCHED entrance test.",
+    "languageOfInstruction": "Italian, English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.polimi.it",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://www.polimi.it",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

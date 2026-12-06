@@ -1,0 +1,283 @@
+{
+  "slug": "tu-munich",
+  "nameUz": "Myunxen Texnika Universiteti (TUM)",
+  "nameRu": "Мюнхенский технический университет (TUM)",
+  "nameEn": "Technical University of Munich (TUM)",
+  "country": "Germany",
+  "city": "Munich",
+  "website": "https://www.tum.de",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1868,
+  "studentsCount": null,
+  "descriptionUz": "53 ta bakalavriat dasturi (7 tasi ingliz tilida). Yevropa Ittifoqidan tashqari talabalar uchun semestriga 2,000–3,000 EUR kontrakt (2024/25–2027 yoz); 2027/28 qishdan 2,300–3,400 EUR/semestr. Semestr yig‘imi 97 EUR (Myunxen).",
+  "descriptionRu": "53 программы бакалавриата (7 на английском). Для студентов не из ЕС стоимость 2 000–3 000 EUR/семестр (до лета 2027); с зимы 2027/28 — 2 300–3 400 EUR/семестр. Семестровый взнос 97 EUR.",
+  "descriptionEn": "53 Bachelor’s degree programs (7 taught in English). Non-EU/EEA Bachelor’s tuition is 2,000–3,000 EUR/semester through Summer 2027 (2,300–3,400 EUR/semester from WS 2027/28); semester fee 97 EUR (Munich/Garching).",
+  "rankPosition": 22,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": 0,
+  "applicationFeeUSDAcademicYear": "2026/2027",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #22",
+  "languageOfInstruction": "German, English",
+  "scholarshipsText": "Non-EU tuition (2026/2027): 2,000 or 3,000 EUR/semester (USD not published). Tuition Waiver Scholarships (need-based 1st sem, merit 3rd+ sem) and TUM Scholarship for International Students (500–1,800 EUR/sem). Studienkolleg is tuition-free.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://www.tum.de/en/studies/fees/tuition",
+  "lastVerifiedAt": "2026-12-01T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.tum.de/en/studies/fees/tuition",
+      "retrievedAt": "2026-12-01",
+      "academicYear": "2026/2027",
+      "evidenceNote": "English-taught: IELTS 6.5 or TOEFL iBT 88. German-taught: DSH-2 or TestDaF 4. Mandatory uni-assist VPD (handling fee applies at uni-assist; TUMonline itself charges 0 EUR). Check Uzbekistan HZB equivalence via DAAD/anabin (Studienkolleg B2 German if not directly equivalent)."
+    },
+    "tuition": {
+      "status": "NULL",
+      "sourceUrl": "https://www.tum.de/en/studies/fees/tuition",
+      "retrievedAt": "2026-12-01",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.tum.de/en/studies/fees/tuition",
+      "retrievedAt": "2026-12-01",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 6.5,
+    "minTOEFL": 88,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "English-taught: IELTS 6.5 or TOEFL iBT 88. German-taught: DSH-2 or TestDaF 4. Mandatory uni-assist VPD (handling fee applies at uni-assist; TUMonline itself charges 0 EUR). Check Uzbekistan HZB equivalence via DAAD/anabin (Studienkolleg B2 German if not directly equivalent).",
+    "requiredDocuments": [
+      "Secondary school HZB (+ Feststellungsprüfung if Studienkolleg required)",
+      "uni-assist Preliminary Documentation (VPD)",
+      "German (DSH-2/TestDaF 4) or English (IELTS 6.5 / TOEFL 88) certificate",
+      "Gapless current CV & passport",
+      "Motivation letter / essay (program-specific)",
+      "German statutory health insurance notification (enrollment)"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://www.tum.de/en/studies/fees/tuition",
+    "evidenceNote": "English-taught: IELTS 6.5 or TOEFL iBT 88. German-taught: DSH-2 or TestDaF 4. Mandatory uni-assist VPD (handling fee applies at uni-assist; TUMonline itself charges 0 EUR). Check Uzbekistan HZB equivalence via DAAD/anabin (Studienkolleg B2 German if not directly equivalent)."
+  },
+  "scoreRules": [
+    {
+      "criterion": "IELTS",
+      "minValue": 6.5,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": null,
+      "sourceUrl": "https://www.tum.de/en/studies/fees/tuition",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum IELTS 6.5 stated on official admissions page."
+    },
+    {
+      "criterion": "TOEFL",
+      "minValue": 88,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": null,
+      "sourceUrl": "https://www.tum.de/en/studies/fees/tuition",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum TOEFL iBT 88 stated on official admissions page."
+    }
+  ],
+  "programs": [
+    {
+      "name": "Aerospace (B.Sc.)",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 3,
+      "languageOfInstruction": "German, English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Management and Data Science (B.Sc.)",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 3,
+      "languageOfInstruction": "German, English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Chemical Engineering (B.Sc.)",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 3,
+      "languageOfInstruction": "German, English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Electronics and Data Engineering (B.Sc.)",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 3,
+      "languageOfInstruction": "German, English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Management and Technology (Heilbronn)",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 3,
+      "languageOfInstruction": "German, English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Sustainable Management and Technology",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 3,
+      "languageOfInstruction": "German, English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": null,
+      "programUrl": null,
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Summer Semester VPD / Studienkolleg",
+      "intake": null,
+      "academicYear": "2026/2027",
+      "opensAt": null,
+      "closesAt": "2027-01-15T00:00:00.000Z",
+      "decisionDate": null,
+      "notes": "VPD deadline January 15; Studienkolleg Nov 15 – Jan 15.",
+      "sourceUrl": "https://www.tum.de/en/studies/fees/tuition"
+    },
+    {
+      "roundName": "Winter Semester VPD / Bachelor",
+      "intake": null,
+      "academicYear": "2026/2027",
+      "opensAt": null,
+      "closesAt": "2027-07-15T00:00:00.000Z",
+      "decisionDate": null,
+      "notes": "VPD deadline July 15; e.g. Aerospace B.Sc. May 15 – July 15.",
+      "sourceUrl": "https://www.tum.de/en/studies/fees/tuition"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "HZB tekshiruvi va uni-assist VPD",
+      "titleRu": "Проверка аттестата и VPD через uni-assist",
+      "titleEn": "Check HZB Equivalence & Apply for VPD",
+      "descriptionUz": "DAAD/anabin orqali HZB ekvivalentini tekshiring va uni-assist VPD oling.",
+      "descriptionRu": "Проверьте эквивалентность через DAAD/anabin и получите VPD в uni-assist.",
+      "descriptionEn": "Verify secondary diploma equivalence via DAAD/anabin and apply for uni-assist VPD."
+    },
+    {
+      "order": 2,
+      "titleUz": "TUMonline orqali ariza",
+      "titleRu": "Подача заявки в TUMonline",
+      "titleEn": "Submit Application in TUMonline",
+      "descriptionUz": "VPD bilan birga TUMonline portalida alohida ariza va hujjatlarni yuklang.",
+      "descriptionRu": "Подайте отдельную заявку в TUMonline с VPD и языковым сертификатом.",
+      "descriptionEn": "Submit separate program application in TUMonline with VPD and PDF documents."
+    }
+  ],
+  "location": {
+    "address": "München, Bayern, Deutschland",
+    "city": "Munich",
+    "country": "Germany",
+    "latitude": 48.137108,
+    "longitude": 11.575382,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.tum.de",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/tu-munich/campus-1-full.webp",
+      "cardPath": "/media/universities/tu-munich/campus-1-card.webp",
+      "thumbPath": "/media/universities/tu-munich/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "Technical University of Munich (TUM) kampusi ko'rinishi",
+      "altTextRu": "Кампус Technical University of Munich (TUM)",
+      "altTextEn": "Technical University of Munich (TUM) campus view",
+      "caption": "Τεχνικό Πανεπιστήμιο Μονάχου, Κεντρικό κτήριο",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Technische_Universitaet_Muenchen-1.jpg",
+      "licenseName": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "authorCredit": "Rufus46",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "53 ta bakalavriat dasturi (7 tasi ingliz tilida). Yevropa Ittifoqidan tashqari talabalar uchun semestriga 2,000–3,000 EUR kontrakt (2024/25–2027 yoz); 2027/28 qishdan 2,300–3,400 EUR/semestr. Semestr yig‘imi 97 EUR (Myunxen).",
+    "shortSummaryRu": "53 программы бакалавриата (7 на английском). Для студентов не из ЕС стоимость 2 000–3 000 EUR/семестр (до лета 2027); с зимы 2027/28 — 2 300–3 400 EUR/семестр. Семестровый взнос 97 EUR.",
+    "shortSummaryEn": "53 Bachelor’s degree programs (7 taught in English). Non-EU/EEA Bachelor’s tuition is 2,000–3,000 EUR/semester through Summer 2027 (2,300–3,400 EUR/semester from WS 2027/28); semester fee 97 EUR (Munich/Garching).",
+    "languageOfInstruction": "German, English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://www.tum.de/en/studies/fees/tuition",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://www.tum.de/en/studies/fees/tuition",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

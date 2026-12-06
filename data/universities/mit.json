@@ -1,0 +1,292 @@
+{
+  "slug": "mit",
+  "nameUz": "Massachusets Texnologiya Instituti (MIT)",
+  "nameRu": "Массачусетский технологический институт (MIT)",
+  "nameEn": "Massachusetts Institute of Technology (MIT)",
+  "country": "USA",
+  "city": "Cambridge, MA",
+  "website": "https://www.mit.edu",
+  "logoUrl": null,
+  "type": "PRIVATE",
+  "foundedYear": 1861,
+  "studentsCount": null,
+  "descriptionUz": "AQShning yetakchi tadqiqot universiteti. SAT/ACT majburiy; xalqaro va mahalliy abituriyentlar uchun need-blind qabul va to'liq moliyaviy yordam mavjud.",
+  "descriptionRu": "Ведущий исследовательский университет США. SAT/ACT обязателен; действует политика need-blind для иностранных абитуриентов и 100% покрытие финансовой нужды.",
+  "descriptionEn": "Top US research university. SAT or ACT required; need-blind admissions and 100% demonstrated need met for both domestic and international undergraduates.",
+  "rankPosition": 1,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": 64310,
+  "tuitionMaxUSD": 66720,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": 66720,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": 75,
+  "applicationFeeUSDAcademicYear": "2026/2027",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": 4.6,
+  "worldRankingNote": "QS 2026 #1",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "Need-blind & full-need for international students. 2026/2027 tuition $66,720 (2025/2026: $64,310). Families with income under $200,000 attend tuition-free; under $100,000 zero parent contribution.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://mitadmissions.org/apply/firstyear/international/",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://mitadmissions.org/apply/firstyear/tests-scores/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "SAT or ACT required (no cutoff). IELTS min 7.0 (rec 7.5), TOEFL pre-1/21/26 min 90 (rec 100), Duolingo min 120 (rec 125). Class of 2029 acceptance rate 4.6%."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://sfs.mit.edu/undergraduate-students/the-cost-of-attendance/making-mit-affordable/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "2026/2027 MIT tuition $66,720 ($64,310 in 2025/2026); need-blind & full need met per MIT SFS."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 7,
+    "minTOEFL": 90,
+    "minDuolingo": 120,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "SAT or ACT mandatory for all first-year applicants (no official SAT/ACT cutoff; holistic review).",
+    "requiredDocuments": [
+      "MIT First-Year online application + $75 fee (or waiver)",
+      "Secondary School Report (SSR) & high school transcripts",
+      "Two teacher recommendations (1 math/science, 1 humanities/social science)",
+      "SAT or ACT official score report",
+      "English proficiency score strongly recommended (TOEFL/IELTS/DET/C1)"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://mitadmissions.org/apply/firstyear/tests-scores/",
+    "evidenceNote": "SAT or ACT required (no cutoff). IELTS min 7.0 (rec 7.5), TOEFL pre-1/21/26 min 90 (rec 100), Duolingo min 120 (rec 125). Class of 2029 acceptance rate 4.6%."
+  },
+  "scoreRules": [
+    {
+      "criterion": "IELTS",
+      "minValue": 7,
+      "recommendedValue": 7.5,
+      "weightingFormula": null,
+      "formulaCode": "MIT_ENG",
+      "sourceUrl": "https://mitadmissions.org/apply/firstyear/tests-scores/",
+      "academicYear": "2026/2027",
+      "evidenceNote": "MIT requires minimum IELTS 7.0 (recommended 7.5) for non-native speakers."
+    },
+    {
+      "criterion": "TOEFL",
+      "minValue": 90,
+      "recommendedValue": 100,
+      "weightingFormula": null,
+      "formulaCode": "MIT_ENG",
+      "sourceUrl": "https://mitadmissions.org/apply/firstyear/tests-scores/",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Legacy TOEFL iBT min 90 (recommended 100); 1-6 scale min 5.0 (rec 5.5) on/after 1/21/2026."
+    },
+    {
+      "criterion": "DUOLINGO",
+      "minValue": 120,
+      "recommendedValue": 125,
+      "weightingFormula": null,
+      "formulaCode": "MIT_ENG",
+      "sourceUrl": "https://mitadmissions.org/apply/firstyear/tests-scores/",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Duolingo English Test min 120, recommended 125."
+    }
+  ],
+  "programs": [
+    {
+      "name": "Computer Science & Engineering (Course 6-3)",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "SAT or ACT + English proficiency strongly recommended",
+      "programUrl": "https://mitadmissions.org/apply/firstyear/international/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Electrical Engineering & Computer Science (6-2)",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "SAT or ACT + calculus/physics readiness",
+      "programUrl": "https://mitadmissions.org/apply/firstyear/international/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Mechanical Engineering (Course 2)",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "SAT or ACT",
+      "programUrl": "https://mitadmissions.org/apply/firstyear/international/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Mathematics (Course 18)",
+      "majorCategory": "Natural Sciences",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "SAT or ACT",
+      "programUrl": "https://mitadmissions.org/apply/firstyear/international/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Business Analytics & Management (Course 15)",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "SAT or ACT",
+      "programUrl": "https://mitadmissions.org/apply/firstyear/international/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Early Action (EA)",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2026-11-01T23:59:00.000Z",
+      "decisionDate": "2026-12-15T00:00:00.000Z",
+      "notes": "Tests due before Nov 30; financial aid due Nov 30",
+      "sourceUrl": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/"
+    },
+    {
+      "roundName": "Regular Action (RA)",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2027-01-04T23:59:00.000Z",
+      "decisionDate": "2027-03-14T00:00:00.000Z",
+      "notes": "Financial aid docs due Feb 15",
+      "sourceUrl": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "SAT/ACT va ingliz tili imtihoni",
+      "titleRu": "Сдача SAT/ACT и языкового теста",
+      "titleEn": "Take SAT/ACT & English test",
+      "descriptionUz": "EA uchun 30-noyabrgacha, RA uchun 31-dekabrgacha imtihon topshiring.",
+      "descriptionRu": "Сдайте SAT или ACT до 30 нояб (EA) или 31 дек (RA).",
+      "descriptionEn": "Complete SAT or ACT and English proficiency test prior to MIT cycle cutoffs."
+    },
+    {
+      "order": 2,
+      "titleUz": "MyMIT ariza va hujjatlar",
+      "titleRu": "Заявка MyMIT и документы",
+      "titleEn": "Submit MyMIT Application & SSR",
+      "descriptionUz": "Ariza, transkript, 2 ta o‘qituvchi tavsiyanomasi va $75 to‘lovni yuboring.",
+      "descriptionRu": "Подайте форму, транскрипт, 2 рекомендации учителей и сбор $75.",
+      "descriptionEn": "Submit MIT First-Year portal form, Secondary School Report, two teacher letters, and $75 fee or waiver."
+    },
+    {
+      "order": 3,
+      "titleUz": "Suhbat va moliyaviy yordam",
+      "titleRu": "Интервью и финпомощь",
+      "titleEn": "Interview & Financial Aid",
+      "descriptionUz": "Mavjud bo‘lsa EC bilan suhbat va SFS moliyaviy yordam shakllarini topshiring.",
+      "descriptionRu": "Пройдите интервью (при наличии EC) и подайте CSS Profile/документы в SFS.",
+      "descriptionEn": "Complete EC interview if available and submit SFS financial aid documents."
+    }
+  ],
+  "location": {
+    "address": "Massachusetts Institute of Technology, Dr. Paul Dudley White Path, MIT, Cambridge, Middlesex County, Massachusetts, 02142, United States",
+    "city": "Cambridge, MA",
+    "country": "USA",
+    "latitude": 42.358253,
+    "longitude": -71.096627,
+    "nearestAirport": "Boston Logan International Airport (BOS)",
+    "gettingThereNotes": "MBTA Red Line (Kendall/MIT station) connects directly to campus.",
+    "campusType": "URBAN",
+    "sourceUrl": "https://www.mit.edu",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "officialInfo": {
+    "shortSummaryUz": "AQShning yetakchi tadqiqot universiteti. SAT/ACT majburiy; xalqaro va mahalliy abituriyentlar uchun need-blind qabul va to'liq moliyaviy yordam mavjud.",
+    "shortSummaryRu": "Ведущий исследовательский университет США. SAT/ACT обязателен; действует политика need-blind для иностранных абитуриентов и 100% покрытие финансовой нужды.",
+    "shortSummaryEn": "Top US research university. SAT or ACT required; need-blind admissions and 100% demonstrated need met for both domestic and international undergraduates.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://mitadmissions.org/apply/firstyear/international/",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "foundedYear": 1861,
+    "accreditation": "New England Commission of Higher Education (NECHE)",
+    "admissionsEmail": "admissions@mit.edu",
+    "housingUrl": "https://housing.mit.edu/",
+    "internationalOfficeUrl": "https://mitadmissions.org/apply/international/",
+    "visaInfoUrl": "https://iso.mit.edu/",
+    "contactAddress": "77 Massachusetts Ave, Cambridge, MA 02139, USA",
+    "sourceUrl": "https://mitadmissions.org/apply/firstyear/international/",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  },
+  "campusLife": {
+    "housingAvailable": true,
+    "housingAcademicYear": "2025/2026",
+    "housingUrl": "https://housing.mit.edu/",
+    "safetySupportServices": "International Students Office (ISO) provides visa, orientation, and peer support.",
+    "cityClimateSummary": "Temperate continental climate with cold snowy winters (-5 to 3C) and warm summers (20 to 29C).",
+    "sourceUrl": "https://mitadmissions.org/apply/firstyear/international/",
+    "retrievedAt": "2026-12-02T11:27:34.240Z"
+  },
+  "essayPrompts": [
+    {
+      "title": "MIT Short Essays & Responses",
+      "promptText": "Describe the world you come from and how that world shaped your dreams and aspirations; plus short responses on collaboration, daily joy, and challenge navigation.",
+      "wordLimit": 200,
+      "academicYear": "2025/2026",
+      "required": true,
+      "sourceUrl": "https://mitadmissions.org/apply/firstyear/essays-activities/",
+      "retrievedAt": "2026-12-02T11:32:26.169Z"
+    }
+  ]
+}

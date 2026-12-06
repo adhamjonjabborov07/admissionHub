@@ -1,0 +1,234 @@
+{
+  "slug": "columbia-university",
+  "nameUz": "Kolumbiya Universiteti (Columbia University)",
+  "nameRu": "Колумбийский университет (Columbia University)",
+  "nameEn": "Columbia University",
+  "country": "USA",
+  "city": "New York, NY",
+  "website": "https://www.columbia.edu",
+  "logoUrl": null,
+  "type": "PRIVATE",
+  "foundedYear": 1754,
+  "studentsCount": null,
+  "descriptionUz": "Nyu-Yorkdagi Ivy League universiteti. 2026/27 o‘quv to‘lovi $72,800 (jami byudjet $99,774); $85 ariza to‘lovi; IELTS 7.5 yoki TOEFL 105 minimum talab etiladi.",
+  "descriptionRu": "Университет Лиги Плюща в Нью-Йорке. Контракт 2026-27: $72,800 (общий бюджет $99,774), сбор $85; требуются IELTS 7.5 или TOEFL 105.",
+  "descriptionEn": "Ivy League research university in New York City. 2026/27 tuition $72,800 ($99,774 total COA); $85 fee; strict IELTS 7.5 / TOEFL 105 minimum for non-native English applicants.",
+  "rankPosition": 38,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": 72800,
+  "tuitionMaxUSD": 72800,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": 72800,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": 19650,
+  "applicationFeeUSD": 85,
+  "applicationFeeUSDAcademicYear": "2026/2027",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #38",
+  "languageOfInstruction": "English",
+  "scholarshipsText": "2026-2027 COA (columbia.edu): Tuition $72,800, Mandatory Fees $4,160, Housing $12,522, Food $7,128, Total $99,774. Meets 100% demonstrated need (need-aware for internationals).",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://undergrad.admissions.columbia.edu/apply/international",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://undergrad.admissions.columbia.edu/apply/international",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "IELTS min 7.5 and TOEFL iBT min 105 verified on columbia.edu."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://undergrad.admissions.columbia.edu/apply/international",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "2026-2027 tuition $72,800, room & board $19,650, total COA $99,774, fee $85 verified on columbia.edu."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://undergrad.admissions.columbia.edu/apply/international",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": 7.5,
+    "minTOEFL": 105,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "Test-optional for SAT/ACT per Columbia policy; IELTS 7.5 or TOEFL 105 required if English is not native/high school medium.",
+    "requiredDocuments": [
+      "Common App / Coalition / QuestBridge + $85 fee/waiver",
+      "Secondary transcripts + School Report + Mid-Year Report",
+      "Two teacher recommendations",
+      "IELTS 7.5 or TOEFL 105 (if applicable)"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://undergrad.admissions.columbia.edu/apply/international",
+    "evidenceNote": "IELTS min 7.5 and TOEFL iBT min 105 verified on columbia.edu."
+  },
+  "scoreRules": [
+    {
+      "criterion": "IELTS",
+      "minValue": 7.5,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "COLUMBIA_ENG",
+      "sourceUrl": "https://undergrad.admissions.columbia.edu/apply/international",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum IELTS overall 7.5 required."
+    },
+    {
+      "criterion": "TOEFL",
+      "minValue": 105,
+      "recommendedValue": null,
+      "weightingFormula": null,
+      "formulaCode": "COLUMBIA_ENG",
+      "sourceUrl": "https://undergrad.admissions.columbia.edu/apply/international",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Minimum TOEFL iBT 105 required."
+    }
+  ],
+  "programs": [
+    {
+      "name": "B.A./B.S. Computer Science (Columbia College / SEAS)",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Math readiness",
+      "programUrl": "https://undergrad.admissions.columbia.edu/apply/firstyear",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.S. Financial Engineering & Operations Research",
+      "majorCategory": "Engineering",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Columbia Engineering",
+      "programUrl": "https://undergrad.admissions.columbia.edu/apply/firstyear",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "B.A. Economics & Political Science",
+      "majorCategory": "Social Sciences",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Columbia College Core Curriculum",
+      "programUrl": "https://undergrad.admissions.columbia.edu/apply/firstyear",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "Early Decision (Binding)",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2026-11-01T23:59:00.000Z",
+      "decisionDate": "2026-12-15T00:00:00.000Z",
+      "notes": "Columbia ED",
+      "sourceUrl": "https://undergrad.admissions.columbia.edu/apply/firstyear"
+    },
+    {
+      "roundName": "Regular Decision (RD)",
+      "intake": "Fall 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2027-01-01T23:59:00.000Z",
+      "decisionDate": "2027-03-27T00:00:00.000Z",
+      "notes": "Columbia RD",
+      "sourceUrl": "https://undergrad.admissions.columbia.edu/apply/firstyear"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "IELTS 7.5 / TOEFL 105 topshirish",
+      "titleRu": "Сдача IELTS 7.5 / TOEFL 105",
+      "titleEn": "Complete English Proficiency",
+      "descriptionUz": "Ingliz tilidan kamida IELTS 7.5 yoki TOEFL 105 oling.",
+      "descriptionRu": "Получите минимум IELTS 7.5 или TOEFL 105.",
+      "descriptionEn": "Achieve at least IELTS 7.5 or TOEFL 105 if required."
+    },
+    {
+      "order": 2,
+      "titleUz": "Common App va $85 to‘lov",
+      "titleRu": "Common App и сбор $85",
+      "titleEn": "Submit Common/Coalition App",
+      "descriptionUz": "1-noyabr (ED) yoki 1-yanvar (RD) gacha ariza topshiring.",
+      "descriptionRu": "Отправьте заявку до 1 нояб (ED) или 1 янв (RD).",
+      "descriptionEn": "Submit Common App, essays, transcripts, and CSS Profile for aid."
+    }
+  ],
+  "location": {
+    "address": "Columbia University, Cherry Walk, Morningside Heights, Manhattan Community Board 9, Manhattan, New York County, New York, 10027, United States",
+    "city": "New York, NY",
+    "country": "USA",
+    "latitude": 40.807751,
+    "longitude": -73.96249,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.columbia.edu",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/columbia-university/campus-1-full.webp",
+      "cardPath": "/media/universities/columbia-university/campus-1-card.webp",
+      "thumbPath": "/media/universities/columbia-university/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "Columbia University kampusi ko'rinishi",
+      "altTextRu": "Кампус Columbia University",
+      "altTextEn": "Columbia University campus view",
+      "caption": "British Columbia Parliament Building , Victoria , British Columbia , Canada",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Columbia_Parliament_Building_in_Victoria,_British_Columbia,_Canada_07.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "authorCredit": "Michal Klajban",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Nyu-Yorkdagi Ivy League universiteti. 2026/27 o‘quv to‘lovi $72,800 (jami byudjet $99,774); $85 ariza to‘lovi; IELTS 7.5 yoki TOEFL 105 minimum talab etiladi.",
+    "shortSummaryRu": "Университет Лиги Плюща в Нью-Йорке. Контракт 2026-27: $72,800 (общий бюджет $99,774), сбор $85; требуются IELTS 7.5 или TOEFL 105.",
+    "shortSummaryEn": "Ivy League research university in New York City. 2026/27 tuition $72,800 ($99,774 total COA); $85 fee; strict IELTS 7.5 / TOEFL 105 minimum for non-native English applicants.",
+    "languageOfInstruction": "English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://undergrad.admissions.columbia.edu/apply/international",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://undergrad.admissions.columbia.edu/apply/international",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}

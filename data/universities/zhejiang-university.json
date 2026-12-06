@@ -1,0 +1,203 @@
+{
+  "slug": "zhejiang-university",
+  "nameUz": "Chjetszyan Universiteti (Zhejiang University)",
+  "nameRu": "Чжэцзянский университет (ZJU)",
+  "nameEn": "Zhejiang University (ZJU)",
+  "country": "China",
+  "city": "Hangzhou",
+  "website": "https://www.zju.edu.cn",
+  "logoUrl": null,
+  "type": "PUBLIC",
+  "foundedYear": 1897,
+  "studentsCount": null,
+  "descriptionUz": "Xanchjoudagi yetakchi Xitoy universiteti. Ariza to‘lovi RMB 800; asosiy muddat 28-fevral (ayrim yo‘nalishlar 31-may); ZIBS/Haining ingliz tilidagi dasturlar RMB 65,000+.",
+  "descriptionRu": "Ведущий университет в Ханчжоу (Китай). Сбор RMB 800; основной дедлайн 28 февраля (ряд программ до 31 мая); англоязычные треки от RMB 65,000/год.",
+  "descriptionEn": "Top Chinese research university in Hangzhou. Application fee RMB 800; general deadline Feb 28 (May 31 selected majors); English-taught GCM/ZJU tracks from RMB 65,000/yr.",
+  "rankPosition": 47,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2026,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "tuitionMinUSD": null,
+  "tuitionMaxUSD": null,
+  "tuitionDomesticUZS": null,
+  "tuitionDomesticAcademicYear": null,
+  "tuitionInternationalUSD": null,
+  "tuitionInternationalAcademicYear": "2026/2027",
+  "livingCostUSD": null,
+  "applicationFeeUSD": null,
+  "applicationFeeUSDAcademicYear": "2026/2027",
+  "applicationFeeUZS": null,
+  "applicationFeeUZSAcademicYear": null,
+  "acceptanceRatePercent": null,
+  "worldRankingNote": "QS 2026 #47",
+  "languageOfInstruction": "Chinese, English",
+  "scholarshipsText": "2026/27 RMB (zju.edu.cn): App fee RMB 800; English ZIBS Global Communication & Management RMB 65,000/yr; CGS & Zhejiang Gov Scholarships available.",
+  "financialAidAvailable": true,
+  "academicYear": "2026/2027",
+  "sourceUrl": "https://iczu.zju.edu.cn/admissionsen/",
+  "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
+  "dataStatus": "VERIFIED",
+  "fieldGroupsMeta": {
+    "requirements": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://iczu.zju.edu.cn/admissionsen/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "Deadlines (Feb 28 general, May 31 select majors) verified on zju.edu.cn."
+    },
+    "tuition": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://iczu.zju.edu.cn/admissionsen/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": "RMB 800 app fee and RMB 65,000 English GCM tuition verified on zju.edu.cn."
+    },
+    "deadlines": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://iczu.zju.edu.cn/admissionsen/",
+      "retrievedAt": "2026-12-02",
+      "academicYear": "2026/2027",
+      "evidenceNote": null
+    }
+  },
+  "requirement": {
+    "minIELTS": null,
+    "minTOEFL": null,
+    "minDuolingo": null,
+    "minSAT": null,
+    "minACT": null,
+    "minDTM": null,
+    "minGPA": null,
+    "minCEFR": null,
+    "otherExams": "HSK for Chinese-taught tracks; IELTS/TOEFL & interview for English-taught programs.",
+    "requiredDocuments": [
+      "ZJU International Application + RMB 800 fee",
+      "Passport & high school transcripts",
+      "Two recommendation letters + language proof"
+    ],
+    "academicYear": "2026/2027",
+    "sourceUrl": "https://iczu.zju.edu.cn/admissionsen/",
+    "evidenceNote": "Deadlines (Feb 28 general, May 31 select majors) verified on zju.edu.cn."
+  },
+  "scoreRules": [],
+  "programs": [
+    {
+      "name": "B.Eng. Computer Engineering (ZJU-UIUC Haining)",
+      "majorCategory": "Computer Science",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "International Campus Haining",
+      "programUrl": "https://iczu.zju.edu.cn/admissionsen/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "Bachelor of Global Communication & Management (ZIBS)",
+      "majorCategory": "Business",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "RMB 65,000/yr",
+      "programUrl": "https://iczu.zju.edu.cn/admissionsen/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    },
+    {
+      "name": "MBBS (English-taught)",
+      "majorCategory": "Medicine",
+      "department": null,
+      "degreeLevel": "BACHELOR",
+      "durationYears": 4,
+      "languageOfInstruction": "English",
+      "tuitionPerYearUSD": null,
+      "programTuitionNote": null,
+      "academicYear": "2026/2027",
+      "programSpecificRequirements": "Science background + interview",
+      "programUrl": "https://iczu.zju.edu.cn/admissionsen/",
+      "subjectRankNote": null,
+      "isStrongIn": false
+    }
+  ],
+  "deadlines": [
+    {
+      "roundName": "General Application Deadline",
+      "intake": "September 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2027-02-28T15:59:00.000Z",
+      "decisionDate": null,
+      "notes": "Main round deadline Feb 28 (Beijing time)",
+      "sourceUrl": "https://iczu.zju.edu.cn/admissionsen/"
+    },
+    {
+      "roundName": "Extended Deadline (Selected Majors)",
+      "intake": "September 2027",
+      "academicYear": "2026/2027",
+      "closesAt": "2027-05-31T15:59:00.000Z",
+      "decisionDate": null,
+      "notes": "Selected self-funded programs",
+      "sourceUrl": "https://iczu.zju.edu.cn/admissionsen/"
+    }
+  ],
+  "admissionSteps": [
+    {
+      "order": 1,
+      "titleUz": "ICZU portalidan ariza (RMB 800)",
+      "titleRu": "Заявка на портале ICZU (RMB 800)",
+      "titleEn": "Apply via ZJU ICZU Portal",
+      "descriptionUz": "28-fevralgacha ariza to‘ldiring va RMB 800 to‘lang.",
+      "descriptionRu": "Подайте форму и оплатите RMB 800 до 28 февраля.",
+      "descriptionEn": "Submit application with RMB 800 fee and transcripts before Feb 28."
+    }
+  ],
+  "location": {
+    "address": "杭州市, 浙江省, 中国",
+    "city": "Hangzhou",
+    "country": "China",
+    "latitude": 30.248963,
+    "longitude": 120.205234,
+    "nearestAirport": null,
+    "gettingThereNotes": null,
+    "campusType": null,
+    "sourceUrl": "https://www.zju.edu.cn",
+    "retrievedAt": "2026-12-02T00:00:00.000Z"
+  },
+  "media": [
+    {
+      "kind": "PHOTO",
+      "storagePath": "/media/universities/zhejiang-university/campus-1-full.webp",
+      "cardPath": "/media/universities/zhejiang-university/campus-1-card.webp",
+      "thumbPath": "/media/universities/zhejiang-university/campus-1-thumb.webp",
+      "embedUrl": null,
+      "altTextUz": "Zhejiang University (ZJU) kampusi ko'rinishi",
+      "altTextRu": "Кампус Zhejiang University (ZJU)",
+      "altTextEn": "Zhejiang University (ZJU) campus view",
+      "caption": "​ 之江大学 旧址图书馆，位于中国 浙江省 杭州市 。",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hangzhou_Zhijiang_Daxue_20120518-25.jpg",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "authorCredit": "Zhangzhugang",
+      "retrievedAt": "2026-12-02T00:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "officialInfo": {
+    "shortSummaryUz": "Xanchjoudagi yetakchi Xitoy universiteti. Ariza to‘lovi RMB 800; asosiy muddat 28-fevral (ayrim yo‘nalishlar 31-may); ZIBS/Haining ingliz tilidagi dasturlar RMB 65,000+.",
+    "shortSummaryRu": "Ведущий университет в Ханчжоу (Китай). Сбор RMB 800; основной дедлайн 28 февраля (ряд программ до 31 мая); англоязычные треки от RMB 65,000/год.",
+    "shortSummaryEn": "Top Chinese research university in Hangzhou. Application fee RMB 800; general deadline Feb 28 (May 31 selected majors); English-taught GCM/ZJU tracks from RMB 65,000/yr.",
+    "languageOfInstruction": "Chinese, English",
+    "scholarshipPageUrl": null,
+    "officialInfoSourceUrl": "https://iczu.zju.edu.cn/admissionsen/",
+    "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
+    "sourceUrl": "https://iczu.zju.edu.cn/admissionsen/",
+    "retrievedAt": "2026-12-02T11:32:26.169Z"
+  }
+}
