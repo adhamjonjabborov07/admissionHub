@@ -1,4 +1,5 @@
 import { unstable_cache } from 'next/cache';
+import { cache } from 'react';
 import { prisma } from './db';
 import { estimateReadingMinutes } from './moderation';
 import type {
@@ -349,7 +350,7 @@ export interface UniversityFilterParams {
 const getCachedAllFull = unstable_cache(
   async (): Promise<UniversitySummary[]> => {
     const rows = await prisma.university.findMany({
-      orderBy: [{ rankPosition: 'asc' }, { nameUz: 'asc' }],
+      orderBy: [{ rankPosition: { sort: 'asc', nulls: 'last' } }, { nameUz: 'asc' }],
       include: {
         requirement: true,
         scoreRules: true,
@@ -360,14 +361,14 @@ const getCachedAllFull = unstable_cache(
     });
     return rows.map(serializeUniversity);
   },
-  ['universities-all-full-v1'],
+  ['universities-all-full-v2'],
   { tags: ['universities'], revalidate: 3600 }
 );
 
 export const getCompactUniversityIndex = unstable_cache(
   async (): Promise<CompactUniversityIndexItem[]> => {
     const rows = await prisma.university.findMany({
-      orderBy: [{ rankPosition: 'asc' }, { nameUz: 'asc' }],
+      orderBy: [{ rankPosition: { sort: 'asc', nulls: 'last' } }, { nameUz: 'asc' }],
       select: {
         id: true,
         slug: true,
@@ -496,7 +497,7 @@ export const getCompactUniversityIndex = unstable_cache(
       };
     });
   },
-  ['universities-compact-index-v1'],
+  ['universities-compact-index-v2'],
   { tags: ['universities'], revalidate: 3600 }
 );
 
@@ -608,7 +609,7 @@ export async function queryUniversities(params: UniversityFilterParams = {}) {
   };
 }
 
-export async function getUniversityBySlug(slug: string): Promise<UniversitySummary | null> {
+export const getUniversityBySlug = cache(async (slug: string): Promise<UniversitySummary | null> => {
   return unstable_cache(
     async (): Promise<UniversitySummary | null> => {
       const row = await prisma.university.findUnique({
@@ -631,10 +632,10 @@ export async function getUniversityBySlug(slug: string): Promise<UniversitySumma
       });
       return row ? serializeUniversity(row) : null;
     },
-    [`university-by-slug-v2-${slug}`],
+    [`university-by-slug-v3-${slug}`],
     { tags: ['universities', `university-${slug}`], revalidate: 3600 }
   )();
-}
+});
 
 export async function getUniversityProgramBySlug(uniSlug: string, programSlug: string) {
   const uni = await getUniversityBySlug(uniSlug);
@@ -653,7 +654,7 @@ export const getMapMarkers = unstable_cache(
           longitude: { not: null },
         },
       },
-      orderBy: [{ rankPosition: 'asc' }, { nameUz: 'asc' }],
+      orderBy: [{ rankPosition: { sort: 'asc', nulls: 'last' } }, { nameUz: 'asc' }],
       select: {
         id: true,
         slug: true,
@@ -701,7 +702,7 @@ export const getMapMarkers = unstable_cache(
         thumbPath: r.media[0]?.thumbPath ?? null,
       }));
   },
-  ['universities-map-markers-v1'],
+  ['universities-map-markers-v2'],
   { tags: ['universities'], revalidate: 3600 }
 );
 

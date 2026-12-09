@@ -6,7 +6,7 @@ import Link from 'next/link';
 import { Globe2, MapPin, Filter, ArrowUpRight, Search } from 'lucide-react';
 import { useLocale } from 'next-intl';
 import type { UniversityMapMarker } from '@/lib/types';
-import { MAJOR_CATEGORIES } from '@/lib/university-data-schema';
+import { MAJOR_CATEGORIES } from '@/lib/major-categories';
 import { Input } from '@/components/ui/input';
 import { Select } from '@/components/ui/select';
 import { Button } from '@/components/ui/button';

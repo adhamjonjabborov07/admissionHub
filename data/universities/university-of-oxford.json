@@ -15,8 +15,8 @@
   "descriptionEn": "Historic UK collegiate research university. All undergraduate applications go through UCAS by 15 October with course-specific admissions tests and English requirements.",
   "rankPosition": 4,
   "rankingName": "QS World University Rankings",
-  "rankingYear": 2026,
-  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings",
+  "rankingYear": 2027,
+  "rankingSourceUrl": "https://www.topuniversities.com/world-university-rankings/2027",
   "tuitionMinUSD": null,
   "tuitionMaxUSD": null,
   "tuitionDomesticUZS": null,
@@ -29,7 +29,7 @@
   "applicationFeeUZS": null,
   "applicationFeeUZSAcademicYear": null,
   "acceptanceRatePercent": null,
-  "worldRankingNote": "QS 2026 #4",
+  "worldRankingNote": "QS 2027 #4",
   "languageOfInstruction": "English",
   "scholarshipsText": "Overseas fees charged in GBP per course on ox.ac.uk/course-fees. Reach Oxford Scholarships cover course fees and living costs for low-income countries (including Uzbekistan).",
   "financialAidAvailable": true,
@@ -54,7 +54,7 @@
     },
     "deadlines": {
       "status": "VERIFIED",
-      "sourceUrl": "https://www.ox.ac.uk/admissions/undergraduate/applying-to-oxford/dates-and-deadlines",
+      "sourceUrl": "https://www.ox.ac.uk/admissions/undergraduate/applying/admissions-timeline",
       "retrievedAt": "2026-12-02",
       "academicYear": "2026/2027",
       "evidenceNote": null
@@ -177,7 +177,7 @@
       "closesAt": "2026-10-15T18:00:00.000Z",
       "decisionDate": "2027-01-14T00:00:00.000Z",
       "notes": "Strict UCAS deadline for all Oxford undergraduate courses",
-      "sourceUrl": "https://www.ox.ac.uk/admissions/undergraduate/applying-to-oxford/dates-and-deadlines"
+      "sourceUrl": "https://www.ox.ac.uk/admissions/undergraduate/applying/admissions-timeline"
     }
   ],
   "admissionSteps": [

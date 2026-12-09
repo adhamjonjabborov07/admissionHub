@@ -7,14 +7,8 @@ import { Search, GraduationCap, Calculator, Scale, Bookmark, User, ArrowRight, G
 import { Modal } from '@/components/ui/modal';
 import { Input } from '@/components/ui/input';
 
-interface QuickUni {
-  slug: string;
-  nameUz: string;
-  nameRu: string;
-  nameEn: string;
-  country: string;
-  city: string;
-}
+import { loadUniversityIndex } from '@/lib/university-index-client';
+import type { CompactUniversityIndexItem } from '@/lib/types';
 
 export function CommandPalette({
   open,
@@ -27,16 +21,19 @@ export function CommandPalette({
   const locale = useLocale();
   const router = useRouter();
   const [query, setQuery] = React.useState('');
-  const [universities, setUniversities] = React.useState<QuickUni[]>([]);
+  const [universities, setUniversities] = React.useState<CompactUniversityIndexItem[]>([]);
 
   React.useEffect(() => {
     if (!open || universities.length > 0) return;
-    fetch('/api/universities?compact=1')
-      .then((r) => r.json())
-      .then((data) => {
-        if (Array.isArray(data.items)) setUniversities(data.items);
+    let active = true;
+    loadUniversityIndex()
+      .then((items) => {
+        if (active) setUniversities(items);
       })
       .catch(() => {});
+    return () => {
+      active = false;
+    };
   }, [open, universities.length]);
 
   const filtered = React.useMemo(() => {
@@ -63,6 +60,7 @@ export function CommandPalette({
   const quickRoutes = [
     { href: '/universities', label: t('universities'), icon: GraduationCap },
     { href: '/majors', label: t('majors'), icon: Search },
+    { href: '/summer-programs', label: t('summerPrograms'), icon: GraduationCap },
     { href: '/map', label: 'Xarita', icon: Globe2 },
     { href: '/calculator', label: t('calculator'), icon: Calculator },
     { href: '/essays/submit', label: 'Essay yuborish', icon: FileText },

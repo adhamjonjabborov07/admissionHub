@@ -22,3 +22,11 @@ All admission requirements, tuition, fees, deadlines, and programs are sourced e
   - `npm run validate:data`: 116 JSON files validated cleanly (`db:seed` loaded all 116 universities).
   - `npm run data:report`: 0 Fully Verified (`<= 4 nulls`), 111 Partly Verified, 5 Unverified (`central-asian-university`, `new-uzbekistan-university`, `nuuz`, `tuit`, `turin-tashkent`).
   - `npm run data:links` (222 unique URLs): OK=204, WAF/403/429=17 (including `topuniversities.com`, `columbia.edu`, `durham.ac.uk`, `imperial.ac.uk`, `jhu.edu`, `princeton.edu`, `umich.edu`, `unimelb.edu.au`, `ox.ac.uk`), Broken=1 (`TIMEOUT` on `https://www.utoronto.ca` from automated Node/curl client on this host).
+
+
+## December 2026 source refresh
+
+- Queried the official admissions or university page listed for each of the 116 entries. Where the original link redirected, timed out or returned a block, looked for an official admissions page or a university-published source. A reachable page confirms the link. Verification of tuition, deadlines and requirements still depends on the source for each field.
+- [QS World University Rankings 2027](https://www.topuniversities.com/world-university-rankings/2027) replaces the previous ranking for 101 existing catalog entries. The [National University of Uzbekistan](https://www.topuniversities.com/universities/national-university-uzbekistan-named-after-mirzo-ulugbek) is shown with its 801–850 band. The catalog also includes regional universities and several institutions outside the 2027 top 100.
+- Added verified admissions guidance for Central Asian University, New Uzbekistan University, the National University of Uzbekistan, TUIT and Turin Polytechnic University in Tashkent. The records retain the intake year stated by each source. The notes explain qualification rules that depend on the program.
+- The 2027 summer catalog uses links from the program organizers. It defaults to programs open to international students and labels the MITES citizenship requirement separately.

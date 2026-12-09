@@ -24,7 +24,11 @@ async function main() {
   console.log(`Seeding UniPath database (${universities.length} universities from /data/universities)...`);
 
   const adminEmail = process.env.ADMIN_EMAIL || 'admin@unipath.uz';
-  const adminPassword = process.env.ADMIN_PASSWORD || 'AdminPassword2025!';
+  const isProduction = process.env.NODE_ENV === 'production';
+  const adminPassword = process.env.ADMIN_PASSWORD || (isProduction ? '' : 'AdminPassword2025!');
+  if (adminPassword.length < 12 || (isProduction && adminPassword === 'AdminPassword2025!')) {
+    throw new Error('Set a unique ADMIN_PASSWORD of at least 12 characters before seeding.');
+  }
   const adminHash = await bcrypt.hash(adminPassword, 10);
 
   await prisma.user.upsert({
@@ -41,41 +45,43 @@ async function main() {
     },
   });
 
-  const studentHash = await bcrypt.hash('Student123!', 10);
-  await prisma.user.upsert({
-    where: { email: 'student@unipath.uz' },
-    update: {},
-    create: {
-      email: 'student@unipath.uz',
-      name: 'Azizbek Toshmatov',
-      passwordHash: studentHash,
-      role: 'USER',
-      profile: {
-        create: {
-          gpa: 4.5,
-          gpaScale: 5,
-          ieltsOverall: 6.5,
-          satTotal: 1280,
-          dtmScore: 155,
-          intendedMajor: 'Computer Science',
-          intendedMajors: JSON.stringify(['Computer Science', 'Engineering']),
-          targetCountries: JSON.stringify(['Uzbekistan', 'Kazakhstan', 'South Korea']),
-          budgetMaxUSD: 5000,
-          achievements: {
-            create: [
-              {
-                type: 'OLYMPIAD',
-                title: 'Respublika informatika olimpiadasi sovrindori',
-                level: 'NATIONAL',
-                year: 2026,
-                description: '3-o‘rin',
-              },
-            ],
+  if (!isProduction) {
+    const studentHash = await bcrypt.hash('Student123!', 10);
+    await prisma.user.upsert({
+      where: { email: 'student@unipath.uz' },
+      update: {},
+      create: {
+        email: 'student@unipath.uz',
+        name: 'Azizbek Toshmatov',
+        passwordHash: studentHash,
+        role: 'USER',
+        profile: {
+          create: {
+            gpa: 4.5,
+            gpaScale: 5,
+            ieltsOverall: 6.5,
+            satTotal: 1280,
+            dtmScore: 155,
+            intendedMajor: 'Computer Science',
+            intendedMajors: JSON.stringify(['Computer Science', 'Engineering']),
+            targetCountries: JSON.stringify(['Uzbekistan', 'Kazakhstan', 'South Korea']),
+            budgetMaxUSD: 5000,
+            achievements: {
+              create: [
+                {
+                  type: 'OLYMPIAD',
+                  title: 'Respublika informatika olimpiadasi sovrindori',
+                  level: 'NATIONAL',
+                  year: 2026,
+                  description: '3-o‘rin',
+                },
+              ],
+            },
           },
         },
       },
-    },
-  });
+    });
+  }
 
   await prisma.university.deleteMany({
     where: {

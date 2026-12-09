@@ -9,9 +9,12 @@ import { UniversityCard } from '@/components/university/UniversityCard';
 export const revalidate = 60;
 
 export default async function HomePage() {
-  const t = await getTranslations('home');
-  const tCommon = await getTranslations('common');
-  const universities = await getCompactUniversityIndex();
+  const [t, tCommon, tNav, universities] = await Promise.all([
+    getTranslations('home'),
+    getTranslations('common'),
+    getTranslations('nav'),
+    getCompactUniversityIndex(),
+  ]);
 
   const countriesCount = new Set(universities.map((u) => u.country)).size;
   const verifiedCount = universities.filter((u) => u.dataStatus === 'VERIFIED').length;
@@ -63,6 +66,13 @@ export default async function HomePage() {
 
               <div className="space-y-3">
                 <HomeSearchBox />
+                <Link
+                  href="/summer-programs"
+                  className="inline-flex min-h-11 items-center gap-1.5 rounded-xl border border-border bg-card px-3 text-sm font-semibold hover:bg-muted"
+                >
+                  {tNav('summerPrograms')}
+                  <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
+                </Link>
                 <p className="font-mono text-xs text-muted-foreground">
                   {tCommon('disclaimer')}
                 </p>

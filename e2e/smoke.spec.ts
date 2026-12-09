@@ -18,6 +18,7 @@ test.describe('UniPath Smoke, Latency & Responsive Visual E2E', () => {
     const routes = [
       '/',
       '/universities',
+      '/summer-programs',
       '/majors',
       '/map',
       '/universities/westminster-tashkent',
@@ -54,7 +55,7 @@ test.describe('UniPath Smoke, Latency & Responsive Visual E2E', () => {
     // Verify verified university shows Rasmiy badge & QS rank on MIT
     await page.goto('/universities/mit');
     await expect(page.locator('body')).toContainText('Rasmiy');
-    await expect(page.locator('body')).toContainText(/QS 2026, #1/i);
+    await expect(page.locator('body')).toContainText(/QS 2027\s*,?\s*#1/i);
 
     // Exercise all 9 lazy-loaded tabs on MIT profile
     const tabLabels = [
@@ -148,10 +149,13 @@ test.describe('UniPath Smoke, Latency & Responsive Visual E2E', () => {
   });
 
   test('Admin login, end-to-end university update, and users management', async ({ page }) => {
+    const adminEmail = process.env.PW_ADMIN_EMAIL ?? 'admin@unipath.uz';
+    const adminPassword = process.env.PW_ADMIN_PASSWORD;
+    test.skip(!adminPassword, 'Set PW_ADMIN_PASSWORD for the seeded test admin.');
     test.setTimeout(60000);
     await page.goto('/auth/login');
-    await page.locator('#login-email').fill('admin@unipath.uz');
-    await page.locator('#login-password').fill('AdminPassword2025!');
+    await page.locator('#login-email').fill(adminEmail);
+    await page.locator('#login-password').fill(adminPassword!);
     await page.getByRole('button', { name: /Kirish|Log in/i }).click();
 
     await page.waitForURL('**/profile', { timeout: 15000 });
@@ -178,10 +182,10 @@ test.describe('UniPath Smoke, Latency & Responsive Visual E2E', () => {
 
     // Confirm audit log captured update
     await page.goto('/admin');
-    await expect(page.locator('body')).toContainText('admin@unipath.uz');
+    await expect(page.locator('body')).toContainText(adminEmail);
 
     await page.goto('/admin/users');
-    await expect(page.locator('body')).toContainText('admin@unipath.uz');
+    await expect(page.locator('body')).toContainText(adminEmail);
   });
 
   test('Capture responsive visual screenshots (360, 390, 768, 1280 light & dark)', async ({

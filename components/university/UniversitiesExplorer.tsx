@@ -16,8 +16,9 @@ import {
   Calculator,
   X,
 } from 'lucide-react';
+import { loadUniversityIndex } from '@/lib/university-index-client';
 import type { CompactUniversityIndexItem } from '@/lib/types';
-import { MAJOR_CATEGORIES } from '@/lib/university-data-schema';
+import { MAJOR_CATEGORIES } from '@/lib/major-categories';
 import {
   calculateFitForItem,
   getDisplayEnglishIelts,
@@ -68,14 +69,11 @@ export function UniversitiesExplorer({
   const ensureFullIndex = React.useCallback(() => {
     if (fullLoadedRef.current) return;
     fullLoadedRef.current = true;
-    fetch('/api/universities?compact=1')
-      .then((r) => (r.ok ? r.json() : null))
-      .then((data) => {
-        if (Array.isArray(data?.items) && data.items.length > 0) {
-          React.startTransition(() => setAllItems(data.items));
-        }
-      })
-      .catch(() => {});
+    loadUniversityIndex()
+      .then((items) => React.startTransition(() => setAllItems(items)))
+      .catch(() => {
+        fullLoadedRef.current = false;
+      });
   }, []);
 
   React.useEffect(() => {
@@ -331,7 +329,7 @@ export function UniversitiesExplorer({
       {/* Header */}
       <div className="flex flex-col gap-4 border-b border-border pb-6 lg:flex-row lg:items-end lg:justify-between">
         <div>
-          <span className="bento-label">Bakalavriat · Katalog · QS 2026 Top 100 + UZ</span>
+          <span className="bento-label">Bakalavriat · QS 2027</span>
           <h1 className="mt-1 font-display text-3xl font-extrabold tracking-tight sm:text-5xl">
             {t('title')}
           </h1>
@@ -611,7 +609,7 @@ export function UniversitiesExplorer({
                 }}
                 className="min-h-[44px] rounded-2xl border border-input bg-background px-3 text-xs font-semibold"
               >
-                <option value="rank">QS 2026 Reyting</option>
+                <option value="rank">{tMajors('sortRank')}</option>
                 <option value="fit">{t('sortFit')}</option>
                 <option value="tuition">{t('sortTuition')}</option>
                 <option value="deadline">{tMajors('sortDeadline')}</option>

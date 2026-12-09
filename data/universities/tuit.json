@@ -10,9 +10,9 @@
   "type": "PUBLIC",
   "foundedYear": 1955,
   "studentsCount": null,
-  "descriptionUz": "Axborot texnologiyalari, dasturiy injiniring va telekommunikatsiya yo‘nalishlari bo‘yicha davlat universiteti. Rasmiy qabul ma’lumotlari tekshirilmoqda.",
-  "descriptionRu": "Государственный университет в сфере ИТ, программной инженерии и телекоммуникаций. Данные требуют официальной проверки.",
-  "descriptionEn": "Public university specializing in IT, software engineering, and telecommunications. Official admissions figures pending verification on tuit.uz.",
+  "descriptionUz": "Muhammad al-Xorazmiy nomidagi Toshkent axborot texnologiyalari universiteti IT va telekommunikatsiya yo‘nalishlariga ixtisoslashgan. Bakalavriat qabuli rasmiy portalda e’lon qilinadi.",
+  "descriptionRu": "Ташкентский университет информационных технологий имени Мухаммада аль-Хорезми специализируется на ИТ и телекоммуникациях. Приём на бакалавриат публикуется на официальном портале.",
+  "descriptionEn": "A public university in Tashkent specializing in IT and telecommunications. Bachelor’s admissions are announced on the official portal.",
   "rankPosition": null,
   "rankingName": null,
   "rankingYear": null,
@@ -34,8 +34,8 @@
   "scholarshipsText": null,
   "financialAidAvailable": false,
   "academicYear": "2026/2027",
-  "sourceUrl": "https://tuit.uz",
-  "lastVerifiedAt": "2026-12-01T00:00:00.000Z",
+  "sourceUrl": "https://admission.tuit.uz/",
+  "lastVerifiedAt": "2026-12-09T00:00:00.000Z",
   "dataStatus": "UNVERIFIED",
   "fieldGroupsMeta": {
     "requirements": {
@@ -111,14 +111,15 @@
     }
   ],
   "officialInfo": {
-    "shortSummaryUz": "Axborot texnologiyalari, dasturiy injiniring va telekommunikatsiya yo‘nalishlari bo‘yicha davlat universiteti. Rasmiy qabul ma’lumotlari tekshirilmoqda.",
-    "shortSummaryRu": "Государственный университет в сфере ИТ, программной инженерии и телекоммуникаций. Данные требуют официальной проверки.",
-    "shortSummaryEn": "Public university specializing in IT, software engineering, and telecommunications. Official admissions figures pending verification on tuit.uz.",
+    "shortSummaryUz": "Muhammad al-Xorazmiy nomidagi Toshkent axborot texnologiyalari universiteti IT va telekommunikatsiya yo‘nalishlariga ixtisoslashgan. Bakalavriat qabuli rasmiy portalda e’lon qilinadi.",
+    "shortSummaryRu": "Ташкентский университет информационных технологий имени Мухаммада аль-Хорезми специализируется на ИТ и телекоммуникациях. Приём на бакалавриат публикуется на официальном портале.",
+    "shortSummaryEn": "A public university in Tashkent specializing in IT and telecommunications. Bachelor’s admissions are announced on the official portal.",
     "languageOfInstruction": "Uzbek, Russian",
     "scholarshipPageUrl": null,
     "officialInfoSourceUrl": "https://tuit.uz",
     "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
-    "sourceUrl": "https://tuit.uz",
-    "retrievedAt": "2026-12-02T11:32:26.169Z"
+    "sourceUrl": "https://admission.tuit.uz/",
+    "retrievedAt": "2026-12-09T00:00:00.000Z",
+    "internationalOfficeUrl": "https://tuit.uz/en/xorijiy-fuqarolar-qabuli"
   }
 }

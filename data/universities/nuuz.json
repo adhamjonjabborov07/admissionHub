@@ -10,13 +10,13 @@
   "type": "PUBLIC",
   "foundedYear": 1918,
   "studentsCount": null,
-  "descriptionUz": "O‘zbekistondagi klassik davlat universiteti. Rasmiy bakalavriat qabul talablari va kontrakt ko‘rsatkichlari tekshirilmoqda.",
-  "descriptionRu": "Классический государственный университет Узбекистана. Официальные требования и стоимость обучения требуют проверки.",
-  "descriptionEn": "National public research university of Uzbekistan. Official undergraduate admissions figures pending verification on nuu.uz.",
+  "descriptionUz": "Mirzo Ulug‘bek nomidagi O‘zbekiston Milliy universiteti — Toshkentdagi davlat tadqiqot universiteti. Bakalavriat yo‘nalishlari va qabul e’lonlari rasmiy portalda beriladi.",
+  "descriptionRu": "Национальный университет Узбекистана имени Мирзо Улугбека — государственный исследовательский университет в Ташкенте. Программы бакалавриата и объявления о приёме публикуются на официальном портале.",
+  "descriptionEn": "A public research university in Tashkent named after Mirzo Ulugbek. Bachelor’s options and admission notices are available on the official admissions portal.",
   "rankPosition": null,
-  "rankingName": null,
-  "rankingYear": null,
-  "rankingSourceUrl": null,
+  "rankingName": "QS World University Rankings",
+  "rankingYear": 2027,
+  "rankingSourceUrl": "https://www.topuniversities.com/universities/national-university-uzbekistan-named-after-mirzo-ulugbek",
   "tuitionMinUSD": null,
   "tuitionMaxUSD": null,
   "tuitionDomesticUZS": null,
@@ -29,13 +29,13 @@
   "applicationFeeUZS": null,
   "applicationFeeUZSAcademicYear": null,
   "acceptanceRatePercent": null,
-  "worldRankingNote": null,
+  "worldRankingNote": "QS 2027 #801–850",
   "languageOfInstruction": "Uzbek, Russian",
   "scholarshipsText": null,
   "financialAidAvailable": false,
   "academicYear": "2026/2027",
-  "sourceUrl": "https://nuu.uz",
-  "lastVerifiedAt": "2026-12-01T00:00:00.000Z",
+  "sourceUrl": "https://qabul.nuu.uz/en",
+  "lastVerifiedAt": "2026-12-09T00:00:00.000Z",
   "dataStatus": "UNVERIFIED",
   "fieldGroupsMeta": {
     "requirements": {
@@ -92,14 +92,15 @@
     "retrievedAt": "2026-12-02T00:00:00.000Z"
   },
   "officialInfo": {
-    "shortSummaryUz": "O‘zbekistondagi klassik davlat universiteti. Rasmiy bakalavriat qabul talablari va kontrakt ko‘rsatkichlari tekshirilmoqda.",
-    "shortSummaryRu": "Классический государственный университет Узбекистана. Официальные требования и стоимость обучения требуют проверки.",
-    "shortSummaryEn": "National public research university of Uzbekistan. Official undergraduate admissions figures pending verification on nuu.uz.",
+    "shortSummaryUz": "Mirzo Ulug‘bek nomidagi O‘zbekiston Milliy universiteti — Toshkentdagi davlat tadqiqot universiteti. Bakalavriat yo‘nalishlari va qabul e’lonlari rasmiy portalda beriladi.",
+    "shortSummaryRu": "Национальный университет Узбекистана имени Мирзо Улугбека — государственный исследовательский университет в Ташкенте. Программы бакалавриата и объявления о приёме публикуются на официальном портале.",
+    "shortSummaryEn": "A public research university in Tashkent named after Mirzo Ulugbek. Bachelor’s options and admission notices are available on the official admissions portal.",
     "languageOfInstruction": "Uzbek, Russian",
     "scholarshipPageUrl": null,
     "officialInfoSourceUrl": "https://nuu.uz",
     "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
-    "sourceUrl": "https://nuu.uz",
-    "retrievedAt": "2026-12-02T11:32:26.169Z"
+    "sourceUrl": "https://qabul.nuu.uz/en",
+    "retrievedAt": "2026-12-09T00:00:00.000Z",
+    "internationalOfficeUrl": "https://isa.nuu.uz/"
   }
 }

@@ -4,8 +4,9 @@ import * as React from 'react';
 import Link from 'next/link';
 import { useLocale, useTranslations } from 'next-intl';
 import { ArrowUpRight, CheckCircle2, AlertTriangle, XCircle } from 'lucide-react';
+import { loadUniversityIndex } from '@/lib/university-index-client';
 import type { CompactUniversityIndexItem } from '@/lib/types';
-import { MAJOR_CATEGORIES } from '@/lib/university-data-schema';
+import { MAJOR_CATEGORIES } from '@/lib/major-categories';
 import { calculateFitForItem } from '@/lib/compact-fit';
 import { evaluateUniversityScoreRules } from '@/lib/score-formulas';
 import { getLocalizedField } from '@/lib/utils';
@@ -32,14 +33,11 @@ export function QuickCalculatorWidget({
   const ensureFullIndex = React.useCallback(() => {
     if (fullLoadedRef.current) return;
     fullLoadedRef.current = true;
-    fetch('/api/universities?compact=1')
-      .then((r) => (r.ok ? r.json() : null))
-      .then((data) => {
-        if (Array.isArray(data?.items) && data.items.length > 0) {
-          React.startTransition(() => setUniversities(data.items));
-        }
-      })
-      .catch(() => {});
+    loadUniversityIndex()
+      .then((items) => React.startTransition(() => setUniversities(items)))
+      .catch(() => {
+        fullLoadedRef.current = false;
+      });
   }, []);
 
   React.useEffect(() => {

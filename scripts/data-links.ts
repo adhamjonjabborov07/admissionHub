@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { summerPrograms } from '../lib/summer-programs';
 
 const DATA_DIR = path.join(process.cwd(), 'data', 'universities');
 const CONCURRENCY = 8;
@@ -59,6 +60,11 @@ async function main() {
     register(data.slug, 'website', data.website);
     register(data.slug, 'rankingSourceUrl', data.rankingSourceUrl);
     register(data.slug, 'requirement.sourceUrl', data.requirement?.sourceUrl);
+    register(data.slug, 'officialInfo.sourceUrl', data.officialInfo?.sourceUrl);
+    register(data.slug, 'officialInfo.internationalOfficeUrl', data.officialInfo?.internationalOfficeUrl);
+    for (const deadline of data.deadlines ?? []) {
+      register(data.slug, `deadline.${deadline.roundName}`, deadline.sourceUrl);
+    }
     for (const [k, v] of Object.entries(data.fieldGroupsMeta ?? {})) {
       register(data.slug, `fieldGroupsMeta.${k}`, (v as { sourceUrl?: string }).sourceUrl);
     }
@@ -68,6 +74,12 @@ async function main() {
     for (const p of data.programs ?? []) {
       register(data.slug, `program.${p.name}`, p.programUrl);
     }
+  }
+
+  for (const program of summerPrograms) {
+    register(program.universitySlug, `summer.${program.id}`, program.url);
+    register(program.universitySlug, `summer.${program.id}.eligibility`, program.eligibilityUrl);
+    register(program.universitySlug, `summer.${program.id}.deadline`, program.deadlineUrl);
   }
 
   const urls = Array.from(uniqueChecks.keys());

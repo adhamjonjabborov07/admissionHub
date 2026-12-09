@@ -1,7 +1,9 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { getLocale } from 'next-intl/server';
+import { getLocale, getTranslations } from 'next-intl/server';
 import { getUniversityBySlug } from '@/lib/universities-query';
+import { summerPrograms } from '@/lib/summer-programs';
 import { getLocalizedField } from '@/lib/utils';
 import { UniversityDetailClient, type DetailTabKey } from '@/components/university/UniversityDetailClient';
 
@@ -54,6 +56,8 @@ export default async function UniversityDetailPage({
   const university = await getUniversityBySlug(slug);
   if (!university) notFound();
 
+  const hasSummerPrograms = summerPrograms.some((program) => program.universitySlug === slug);
+  const summerLabel = hasSummerPrograms ? (await getTranslations('nav'))('summerPrograms') : null;
   const tabParam = typeof sp.tab === 'string' && VALID_TABS.has(sp.tab) ? (sp.tab as DetailTabKey) : 'overview';
 
   const jsonLd = {
@@ -74,6 +78,13 @@ export default async function UniversityDetailPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
+      {summerLabel && (
+        <div className="container mx-auto max-w-7xl px-4 pt-4">
+          <Link href={`/summer-programs?university=${encodeURIComponent(slug)}`} className="inline-flex min-h-11 items-center rounded-xl border border-border bg-card px-4 text-sm font-semibold hover:bg-muted">
+            {summerLabel}
+          </Link>
+        </div>
+      )}
       <UniversityDetailClient university={university} initialTab={tabParam} />
     </>
   );

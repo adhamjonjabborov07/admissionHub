@@ -8,7 +8,7 @@ export const revalidate = 300;
 export const metadata: Metadata = {
   title: "Yo'nalishlar (Bakalavriat)",
   description:
-    "Bakalavriat yo'nalishlari bo'yicha OTMlar, QS 2026 reytingi, kontrakt narxlari va minimal kirish talablari.",
+    "Bakalavriat yo'nalishlari bo'yicha OTMlar, QS 2027 reytingi, kontrakt narxlari va minimal kirish talablari.",
 };
 
 interface MajorsPageProps {

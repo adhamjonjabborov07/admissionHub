@@ -1,6 +1,7 @@
 'use client';
 
 import * as React from 'react';
+import dynamic from 'next/dynamic';
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
@@ -9,9 +10,13 @@ import { useTranslations } from 'next-intl';
 import { Search, ShieldCheck, LogOut, Menu, X } from 'lucide-react';
 import { ThemeToggle } from './ThemeToggle';
 import { LanguageSwitcher } from './LanguageSwitcher';
-import { CommandPalette } from './CommandPalette';
 import { useUserState } from './Providers';
 import { cn } from '@/lib/utils';
+
+const CommandPalette = dynamic(
+  () => import('./CommandPalette').then((module) => module.CommandPalette),
+  { ssr: false }
+);
 
 export function Navbar() {
   const t = useTranslations('nav');
@@ -37,6 +42,7 @@ export function Navbar() {
   const links = [
     { href: '/universities', label: t('universities') },
     { href: '/majors', label: t('majors') },
+    { href: '/summer-programs', label: t('summerPrograms') },
     { href: '/map', label: 'Xarita' },
     { href: '/calculator', label: t('calculator') },
     {
@@ -70,7 +76,7 @@ export function Navbar() {
               </span>
             </Link>
 
-            <nav aria-label="Main navigation" className="hidden items-center gap-1 lg:flex">
+            <nav aria-label="Main navigation" className="hidden items-center gap-1 xl:flex">
               {links.map((link) => {
                 const active =
                   pathname === link.href ||
@@ -145,7 +151,7 @@ export function Navbar() {
               type="button"
               onClick={() => setMobileMenuOpen((v) => !v)}
               aria-label="Menu"
-              className="flex h-11 w-11 items-center justify-center rounded-2xl border border-border bg-card lg:hidden"
+              className="flex h-11 w-11 items-center justify-center rounded-2xl border border-border bg-card xl:hidden"
             >
               {mobileMenuOpen ? (
                 <X className="h-5 w-5" strokeWidth={1.5} />
@@ -157,7 +163,7 @@ export function Navbar() {
         </div>
 
         {mobileMenuOpen ? (
-          <div className="border-t border-border bg-card px-4 py-3 lg:hidden">
+          <div className="border-t border-border bg-card px-4 py-3 xl:hidden">
             <div className="flex flex-col gap-1">
               {links.map((link) => (
                 <Link
@@ -214,7 +220,7 @@ export function Navbar() {
         ) : null}
       </header>
 
-      <CommandPalette open={cmdOpen} onClose={() => setCmdOpen(false)} />
+      {cmdOpen && <CommandPalette open={cmdOpen} onClose={() => setCmdOpen(false)} />}
     </>
   );
 }
