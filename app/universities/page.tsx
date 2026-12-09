@@ -7,7 +7,7 @@ export const revalidate = 300;
 export const metadata: Metadata = {
   title: 'Universitetlar katalogi',
   description:
-    'O‘zbekiston va dunyoning TOP-100 universitetlari (QS 2026) — rasmiy qabul talablari, kontrakt narxlari va muddatlari.',
+    'O‘zbekiston va QS 2027 reytingidagi xorijiy universitetlar — rasmiy qabul talablari, kontrakt narxlari va muddatlari.',
 };
 
 interface UniversitiesPageProps {

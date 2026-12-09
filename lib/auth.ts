@@ -35,6 +35,10 @@ export const authOptions: NextAuthOptions = {
           },
         });
         if (!user) return null;
+        if (process.env.NODE_ENV === 'production' && (
+          (user.role === 'ADMIN' && parsed.data.password === 'AdminPassword2025!') ||
+          (user.email === 'student@unipath.uz' && parsed.data.password === 'Student123!')
+        )) return null;
 
         const valid = await bcrypt.compare(parsed.data.password, user.passwordHash);
         if (!valid) return null;
@@ -64,7 +68,7 @@ export const authOptions: NextAuthOptions = {
       return session;
     },
   },
-  secret: process.env.NEXTAUTH_SECRET || 'dev-fallback-secret-change-in-production',
+  secret: process.env.NEXTAUTH_SECRET || (process.env.NODE_ENV === 'development' ? 'unipath-local-development' : undefined),
 };
 
 export interface SessionUser {

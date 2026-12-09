@@ -13,8 +13,9 @@ import {
   ExternalLink,
   Search,
 } from 'lucide-react';
+import { loadUniversityIndex } from '@/lib/university-index-client';
 import type { CompactUniversityIndexItem } from '@/lib/types';
-import { MAJOR_CATEGORIES } from '@/lib/university-data-schema';
+import { MAJOR_CATEGORIES } from '@/lib/major-categories';
 import {
   calculateFitForItem,
   getDisplayEnglishIelts,
@@ -53,14 +54,11 @@ export function MajorsClient({
   const ensureFullIndex = React.useCallback(() => {
     if (fullLoadedRef.current) return;
     fullLoadedRef.current = true;
-    fetch('/api/universities?compact=1')
-      .then((r) => (r.ok ? r.json() : null))
-      .then((data) => {
-        if (Array.isArray(data?.items) && data.items.length > 0) {
-          React.startTransition(() => setUniversities(data.items));
-        }
-      })
-      .catch(() => {});
+    loadUniversityIndex()
+      .then((items) => React.startTransition(() => setUniversities(items)))
+      .catch(() => {
+        fullLoadedRef.current = false;
+      });
   }, []);
 
   React.useEffect(() => {

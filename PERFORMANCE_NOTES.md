@@ -62,3 +62,14 @@
 - `/essays/submit`: `200` in `455 ms` (`72.8 KB`)
 - `/calculator`: `200` in `571 ms` (`119.5 KB`)
 - First Load JS: `/universities/[slug]` `150 kB`, `/universities/[slug]/programs/[programSlug]` `139 kB`, `/map` `137 kB`, `/essays/submit` `120 kB` (Leaflet, markercluster, and 6 non-initial detail tabs lazy-loaded on demand via `next/dynamic`).
+
+## December 2026 catalog release
+
+| Production measurement | Before | After |
+| --- | ---: | ---: |
+| Universities catalogue first-load JavaScript | 165 kB | 150 kB |
+| Majors first-load JavaScript | 156 kB | 141 kB |
+| Calculator first-load JavaScript | 162 kB | 147 kB |
+| Compact catalog response transferred with gzip support | 215,379 bytes | 24,344 bytes |
+
+First-load JavaScript is the Next.js build estimate. Transfer size is from localhost using the same gzip-capable HTTP client. The updated catalog is slightly larger before compression because it contains the QS 2027 data. Local HTTP response timings varied between routes and runs.

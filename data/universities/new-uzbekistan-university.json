@@ -10,9 +10,9 @@
   "type": "PUBLIC",
   "foundedYear": 2021,
   "studentsCount": null,
-  "descriptionUz": "Toshkentdagi xalqaro standartlarga asoslangan davlat tadqiqot universiteti. Rasmiy qabul ma’lumotlari tekshirilmoqda.",
-  "descriptionRu": "Государственный исследовательский университет в Ташкенте. Официальные требования требуют проверки.",
-  "descriptionEn": "State research university in Tashkent. Official undergraduate admissions figures pending verification on newuu.uz.",
+  "descriptionUz": "Toshkentdagi davlat tadqiqot universiteti. Ingliz tili talabi yo‘nalishga bog‘liq. Qabulda matematika va mantiqiy fikrlash imtihoni yoki tasdiqlangan imtiyoz qo‘llanadi.",
+  "descriptionRu": "Государственный исследовательский университет в Ташкенте. Требования к английскому зависят от программы. Для поступления предусмотрен экзамен по математике и логике или освобождение по подтверждённому основанию.",
+  "descriptionEn": "A public research university in Tashkent. English requirements vary by program. Applicants sit a math and logic exam unless they qualify for an exemption.",
   "rankPosition": null,
   "rankingName": null,
   "rankingYear": null,
@@ -34,16 +34,16 @@
   "scholarshipsText": null,
   "financialAidAvailable": false,
   "academicYear": "2026/2027",
-  "sourceUrl": "https://newuu.uz",
-  "lastVerifiedAt": "2026-12-01T00:00:00.000Z",
+  "sourceUrl": "https://newuu.uz/en/undergraduate-admissions",
+  "lastVerifiedAt": "2026-12-09T00:00:00.000Z",
   "dataStatus": "UNVERIFIED",
   "fieldGroupsMeta": {
     "requirements": {
-      "status": "UNVERIFIED",
-      "sourceUrl": null,
-      "retrievedAt": "2026-12-01",
+      "status": "VERIFIED",
+      "sourceUrl": "https://newuu.uz/en/undergraduate-admissions",
+      "retrievedAt": "2026-12-09",
       "academicYear": "2026/2027",
-      "evidenceNote": null
+      "evidenceNote": "Fall 2026 requirements: IELTS 5.5 or 6.0 depending on the program, or an accepted equivalent. A math and logical thinking entrance exam applies unless the applicant qualifies for an exemption."
     },
     "tuition": {
       "status": "UNVERIFIED",
@@ -69,11 +69,11 @@
     "minDTM": null,
     "minGPA": null,
     "minCEFR": null,
-    "otherExams": null,
+    "otherExams": "Fall 2026 requirements: IELTS 5.5 or 6.0 depending on the program, or an accepted equivalent. A math and logical thinking entrance exam applies unless the applicant qualifies for an exemption.",
     "requiredDocuments": [],
     "academicYear": "2026/2027",
-    "sourceUrl": null,
-    "evidenceNote": null
+    "sourceUrl": "https://newuu.uz/en/undergraduate-admissions",
+    "evidenceNote": "Fall 2026 requirements: IELTS 5.5 or 6.0 depending on the program, or an accepted equivalent. A math and logical thinking entrance exam applies unless the applicant qualifies for an exemption."
   },
   "scoreRules": [],
   "programs": [],
@@ -111,14 +111,14 @@
     }
   ],
   "officialInfo": {
-    "shortSummaryUz": "Toshkentdagi xalqaro standartlarga asoslangan davlat tadqiqot universiteti. Rasmiy qabul ma’lumotlari tekshirilmoqda.",
-    "shortSummaryRu": "Государственный исследовательский университет в Ташкенте. Официальные требования требуют проверки.",
-    "shortSummaryEn": "State research university in Tashkent. Official undergraduate admissions figures pending verification on newuu.uz.",
+    "shortSummaryUz": "Toshkentdagi davlat tadqiqot universiteti. Ingliz tili talabi yo‘nalishga bog‘liq. Qabulda matematika va mantiqiy fikrlash imtihoni yoki tasdiqlangan imtiyoz qo‘llanadi.",
+    "shortSummaryRu": "Государственный исследовательский университет в Ташкенте. Требования к английскому зависят от программы. Для поступления предусмотрен экзамен по математике и логике или освобождение по подтверждённому основанию.",
+    "shortSummaryEn": "A public research university in Tashkent. English requirements vary by program. Applicants sit a math and logic exam unless they qualify for an exemption.",
     "languageOfInstruction": "English",
     "scholarshipPageUrl": null,
     "officialInfoSourceUrl": "https://newuu.uz",
     "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
-    "sourceUrl": "https://newuu.uz",
-    "retrievedAt": "2026-12-02T11:32:26.169Z"
+    "sourceUrl": "https://newuu.uz/en/undergraduate-admissions",
+    "retrievedAt": "2026-12-09T00:00:00.000Z"
   }
 }

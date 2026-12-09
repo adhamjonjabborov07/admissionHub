@@ -10,9 +10,9 @@
   "type": "PRIVATE",
   "foundedYear": 2019,
   "studentsCount": null,
-  "descriptionUz": "Toshkentdagi xususiy universitet. Rasmiy qabul talablari, kontrakt va muddatlar tekshirilmoqda.",
-  "descriptionRu": "Частный университет в Ташкенте. Официальные требования и стоимость обучения требуют проверки.",
-  "descriptionEn": "Private university in Tashkent. Official undergraduate admissions figures pending verification on centralasian.uz.",
+  "descriptionUz": "Toshkentdagi xususiy universitet. 2027/2028 qabuli 1-fevralda boshlanadi. Tibbiyot hamda boshqa yo‘nalishlar uchun imtihon va sertifikat talablari farq qiladi.",
+  "descriptionRu": "Частный университет в Ташкенте. Приём на 2027/2028 год начинается 1 февраля. Вступительные испытания и правила зачёта сертификатов зависят от программы.",
+  "descriptionEn": "A private university in Tashkent. Applications for 2027/2028 open on February 1. Entrance exams and certificate exemptions depend on the degree.",
   "rankPosition": null,
   "rankingName": null,
   "rankingYear": null,
@@ -33,17 +33,17 @@
   "languageOfInstruction": "English",
   "scholarshipsText": null,
   "financialAidAvailable": false,
-  "academicYear": "2026/2027",
-  "sourceUrl": "https://centralasian.uz",
-  "lastVerifiedAt": "2026-12-01T00:00:00.000Z",
+  "academicYear": "2027/2028",
+  "sourceUrl": "https://www.centralasian.uz/admissionregulations",
+  "lastVerifiedAt": "2026-12-09T00:00:00.000Z",
   "dataStatus": "UNVERIFIED",
   "fieldGroupsMeta": {
     "requirements": {
-      "status": "UNVERIFIED",
-      "sourceUrl": null,
-      "retrievedAt": "2026-12-01",
-      "academicYear": "2026/2027",
-      "evidenceNote": null
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.centralasian.uz/admissionregulations",
+      "retrievedAt": "2026-12-09",
+      "academicYear": "2027/2028",
+      "evidenceNote": "CAU lists IELTS 6.0 or TOEFL iBT 60 for the English exam exemption in Medicine and Dentistry, and IELTS 5.5 or TOEFL iBT 46 for other bachelor’s programs. The relevant entrance exams are another route."
     },
     "tuition": {
       "status": "UNVERIFIED",
@@ -53,11 +53,11 @@
       "evidenceNote": null
     },
     "deadlines": {
-      "status": "NULL",
-      "sourceUrl": null,
-      "retrievedAt": "2026-12-01",
-      "academicYear": "2026/2027",
-      "evidenceNote": null
+      "status": "VERIFIED",
+      "sourceUrl": "https://www.centralasian.uz/admissionregulations",
+      "retrievedAt": "2026-12-09",
+      "academicYear": "2027/2028",
+      "evidenceNote": "The university announced February 1, 2027 as opening day. Exam dates will be announced when admissions open."
     }
   },
   "requirement": {
@@ -69,11 +69,11 @@
     "minDTM": null,
     "minGPA": null,
     "minCEFR": null,
-    "otherExams": null,
+    "otherExams": "CAU lists IELTS 6.0 or TOEFL iBT 60 for the English exam exemption in Medicine and Dentistry, and IELTS 5.5 or TOEFL iBT 46 for other bachelor’s programs. The relevant entrance exams are another route.",
     "requiredDocuments": [],
-    "academicYear": "2026/2027",
-    "sourceUrl": null,
-    "evidenceNote": null
+    "academicYear": "2027/2028",
+    "sourceUrl": "https://www.centralasian.uz/admissionregulations",
+    "evidenceNote": "CAU lists IELTS 6.0 or TOEFL iBT 60 for the English exam exemption in Medicine and Dentistry, and IELTS 5.5 or TOEFL iBT 46 for other bachelor’s programs. The relevant entrance exams are another route."
   },
   "scoreRules": [],
   "programs": [],
@@ -111,14 +111,14 @@
     }
   ],
   "officialInfo": {
-    "shortSummaryUz": "Toshkentdagi xususiy universitet. Rasmiy qabul talablari, kontrakt va muddatlar tekshirilmoqda.",
-    "shortSummaryRu": "Частный университет в Ташкенте. Официальные требования и стоимость обучения требуют проверки.",
-    "shortSummaryEn": "Private university in Tashkent. Official undergraduate admissions figures pending verification on centralasian.uz.",
+    "shortSummaryUz": "Toshkentdagi xususiy universitet. 2027/2028 qabuli 1-fevralda boshlanadi. Tibbiyot hamda boshqa yo‘nalishlar uchun imtihon va sertifikat talablari farq qiladi.",
+    "shortSummaryRu": "Частный университет в Ташкенте. Приём на 2027/2028 год начинается 1 февраля. Вступительные испытания и правила зачёта сертификатов зависят от программы.",
+    "shortSummaryEn": "A private university in Tashkent. Applications for 2027/2028 open on February 1. Entrance exams and certificate exemptions depend on the degree.",
     "languageOfInstruction": "English",
     "scholarshipPageUrl": null,
     "officialInfoSourceUrl": "https://centralasian.uz",
     "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
-    "sourceUrl": "https://centralasian.uz",
-    "retrievedAt": "2026-12-02T11:32:26.169Z"
+    "sourceUrl": "https://www.centralasian.uz/admissionregulations",
+    "retrievedAt": "2026-12-09T00:00:00.000Z"
   }
 }

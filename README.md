@@ -35,7 +35,9 @@ Open [http://localhost:3000](http://localhost:3000).
 | `npm run lint` | Run ESLint checks |
 | `npm test` | Run Vitest unit tests (`lib/fit.test.ts`, `lib/validations.test.ts`) |
 | `npm run test:e2e` | Run Playwright E2E smoke tests (`e2e/smoke.spec.ts`) |
-| `npm run db:setup` | Generate Prisma Client, push schema, and seed database |
+| `npm run db:setup` | Generate Prisma Client, push schema, and seed a local database |
+| `npm run db:refresh-catalog` | Update QS rankings and audited admissions data in an existing database |
+| `npm run bot:telegram` | Start the UniPath Telegram worker |
 | `npx tsx scripts/validate-seed.ts` | Validate seeded universities & admin integrity |
 
 ---
@@ -50,13 +52,25 @@ Configure these in `.env` (see `.env.example`):
 | `NEXTAUTH_URL` | Public URL of the app | `"http://localhost:3000"` |
 | `NEXTAUTH_SECRET` | Random secret (>= 8 chars, 32+ recommended in prod) | `"your-random-32-char-secret"` |
 | `ADMIN_EMAIL` | Seeded admin login email | `"admin@unipath.uz"` |
-| `ADMIN_PASSWORD` | Seeded admin password (change in production!) | `"AdminPassword2025!"` |
+| `ADMIN_PASSWORD` | Unique seeded admin password for production. Use at least 12 characters. | Set in the deployment environment |
+| `UNIPATH_URL` | Public website URL for the Telegram worker | `https://your-unipath-site.example` |
+| `TELEGRAM_BOT_TOKEN` | BotFather token for the Telegram worker | Set in the worker's secret environment |
 
-Seeded demo accounts (for local dev):
+Seeded demo accounts for `npm run dev`:
 - **Admin:** `admin@unipath.uz` / `AdminPassword2025!` (or whatever is set in `.env`)
 - **Demo Student:** `student@unipath.uz` / `Student123!`
 
 ---
+
+### Refresh an existing catalog
+
+Run `npm run db:refresh-catalog` with the deployment's `DATABASE_URL` before starting the new release. The command applies QS 2027 rankings, verified local admissions updates and corrected official links. It preserves account, bookmark, review and checklist records and is safe to rerun. New databases get these changes from the regular seed. Production needs its own database and a fresh `NEXTAUTH_SECRET`.
+
+### Start the Telegram worker
+
+Set `TELEGRAM_BOT_TOKEN` and `UNIPATH_URL` as environment variables on an always-on Node.js worker with project dependencies installed, then run `npm run bot:telegram`. Use the public HTTPS website URL so users can open links on their phones. Run one worker per bot token. Telegram long polling requires any existing webhook for that token to be removed first.
+
+Students can type a university name or use `/universitet`, `/yozgi` and `/kalkulyator`. The worker uses the live university catalog and the same summer program list as the website. If a bot token has been shared, revoke it in BotFather and set the replacement in the worker's environment.
 
 ## 3. Project Architecture
 
@@ -70,7 +84,8 @@ Seeded demo accounts (for local dev):
 │   ├── saved/                       # Saved list, chronological deadlines, checklist progress
 │   ├── auth/                        # Login, Register, Forgot Password (stub)
 │   ├── admin/                       # Role-protected Admin Dashboard, CRUD, Users, Audit Log
-│   └── api/                         # Route handlers (auth, profile, merge, saved, checklist, admin/*)
+│   ├── api/                         # Route handlers (auth, profile, merge, saved, checklist, admin/*)
+│   └── summer-programs/            # Official summer programs for school students
 ├── components/
 │   ├── ui/                          # Accessible Tailwind + CVA primitives (44px touch targets)
 │   ├── layout/                      # Navbar, MobileTabBar, CommandPalette (Cmd/Ctrl+K), Providers

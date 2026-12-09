@@ -333,15 +333,15 @@ export function UniversityDetailClient({
               <div className="space-y-1">
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="bento-label">Bakalavriat · {university.country}</span>
-                  {university.rankPosition ? (
+                  {university.rankingSourceUrl && (university.rankPosition || university.worldRankingNote) ? (
                     <a
-                      href={university.rankingSourceUrl ?? '#'}
+                      href={university.rankingSourceUrl}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="rounded-md border border-border bg-background px-1.5 py-0.5 font-mono text-[10px] font-bold text-foreground hover:border-primary"
                     >
-                      Reyting: {university.rankingName?.startsWith('QS') ? 'QS' : (university.rankingName ?? 'QS')}{' '}
-                      {university.rankingYear ?? 2026}, #{university.rankPosition}
+                      {university.worldRankingNote ??
+                        [university.rankingName, university.rankingYear, `#${university.rankPosition}`].filter(Boolean).join(' ')}
                     </a>
                   ) : null}
                 </div>

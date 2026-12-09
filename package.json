@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "prebuild": "tsx scripts/validate-data.ts",
+    "prebuild": "node --import tsx scripts/validate-data.ts",
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
@@ -13,11 +13,13 @@
     "test:e2e": "playwright test",
     "db:generate": "prisma generate",
     "db:push": "prisma db push",
+    "db:refresh-catalog": "node --import tsx scripts/refresh-catalog.ts",
     "db:seed": "tsx prisma/seed.ts",
     "db:setup": "prisma generate && prisma db push && tsx prisma/seed.ts",
-    "validate:data": "tsx scripts/validate-data.ts",
+    "validate:data": "node --import tsx scripts/validate-data.ts",
     "data:report": "tsx scripts/data-report.ts",
-    "data:links": "tsx scripts/data-links.ts"
+    "bot:telegram": "node --import tsx scripts/telegram-bot.ts",
+    "data:links": "node --import tsx scripts/data-links.ts"
   },
   "dependencies": {
     "@prisma/client": "^5.22.0",

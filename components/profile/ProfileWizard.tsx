@@ -8,7 +8,7 @@ import { useTranslations } from 'next-intl';
 import { Plus, Trash2, CheckCircle2, ArrowRight, ArrowLeft, ShieldAlert } from 'lucide-react';
 import { normalizeGpaTo4 } from '@/lib/fit';
 import type { FitProfileInput } from '@/lib/fit';
-import { MAJOR_CATEGORIES } from '@/lib/university-data-schema';
+import { MAJOR_CATEGORIES } from '@/lib/major-categories';
 import { profileSchema } from '@/lib/validations';
 import { useUserState } from '@/components/layout/Providers';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';

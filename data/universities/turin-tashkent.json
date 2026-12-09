@@ -10,9 +10,9 @@
   "type": "PUBLIC",
   "foundedYear": 2009,
   "studentsCount": null,
-  "descriptionUz": "Italiya Politecnico di Torino bilan hamkorlikdagi muhandislik va IT universiteti. Rasmiy qabul tafsilotlari saytdan tasdiqlanishi kerak.",
-  "descriptionRu": "Инженерный и ИТ-университет в сотрудничестве с Politecnico di Torino. Официальные детали приёма требуют проверки на сайте.",
-  "descriptionEn": "Engineering and IT university in partnership with Politecnico di Torino. Official admissions numbers pending verification on polito.uz.",
+  "descriptionUz": "Toshkentdagi muhandislik va IT universiteti. Rasmiy nizomda kirish imtihonlari, IELTS yoki SAT bilan ayrim imtiyozlar va Italiyadagi 2+2 yo‘li tushuntirilgan.",
+  "descriptionRu": "Инженерный и ИТ-университет в Ташкенте. Правила приёма описывают вступительные испытания, возможные льготы за IELTS или SAT и формат 2+2 с обучением в Италии.",
+  "descriptionEn": "An engineering and IT university in Tashkent. Its admissions regulations explain entrance exams, IELTS or SAT exemptions for eligible applicants, and the 2+2 degree pathway in Italy.",
   "rankPosition": null,
   "rankingName": null,
   "rankingYear": null,
@@ -34,16 +34,16 @@
   "scholarshipsText": null,
   "financialAidAvailable": false,
   "academicYear": "2026/2027",
-  "sourceUrl": "https://polito.uz",
-  "lastVerifiedAt": "2026-12-01T00:00:00.000Z",
+  "sourceUrl": "https://qabul.turin.uz/regulations/bachelor",
+  "lastVerifiedAt": "2026-12-09T00:00:00.000Z",
   "dataStatus": "UNVERIFIED",
   "fieldGroupsMeta": {
     "requirements": {
-      "status": "UNVERIFIED",
-      "sourceUrl": null,
-      "retrievedAt": "2026-12-01",
+      "status": "VERIFIED",
+      "sourceUrl": "https://qabul.turin.uz/regulations/bachelor",
+      "retrievedAt": "2026-12-09",
       "academicYear": "2026/2027",
-      "evidenceNote": null
+      "evidenceNote": "The 2026/2027 regulations specify entrance tests, IELTS or SAT exemption routes and course exceptions. See the regulations for the selected engineering or other program."
     },
     "tuition": {
       "status": "UNVERIFIED",
@@ -69,11 +69,14 @@
     "minDTM": null,
     "minGPA": null,
     "minCEFR": null,
-    "otherExams": null,
-    "requiredDocuments": [],
+    "otherExams": "The 2026/2027 regulations specify entrance tests, IELTS or SAT exemption routes and course exceptions. See the regulations for the selected engineering or other program.",
+    "requiredDocuments": [
+      "Passport or applicable ID",
+      "Secondary school certificate or vocational diploma with transcript"
+    ],
     "academicYear": "2026/2027",
-    "sourceUrl": null,
-    "evidenceNote": null
+    "sourceUrl": "https://qabul.turin.uz/regulations/bachelor",
+    "evidenceNote": "The 2026/2027 regulations specify entrance tests, IELTS or SAT exemption routes and course exceptions. See the regulations for the selected engineering or other program."
   },
   "scoreRules": [],
   "programs": [],
@@ -111,14 +114,14 @@
     }
   ],
   "officialInfo": {
-    "shortSummaryUz": "Italiya Politecnico di Torino bilan hamkorlikdagi muhandislik va IT universiteti. Rasmiy qabul tafsilotlari saytdan tasdiqlanishi kerak.",
-    "shortSummaryRu": "Инженерный и ИТ-университет в сотрудничестве с Politecnico di Torino. Официальные детали приёма требуют проверки на сайте.",
-    "shortSummaryEn": "Engineering and IT university in partnership with Politecnico di Torino. Official admissions numbers pending verification on polito.uz.",
+    "shortSummaryUz": "Toshkentdagi muhandislik va IT universiteti. Rasmiy nizomda kirish imtihonlari, IELTS yoki SAT bilan ayrim imtiyozlar va Italiyadagi 2+2 yo‘li tushuntirilgan.",
+    "shortSummaryRu": "Инженерный и ИТ-университет в Ташкенте. Правила приёма описывают вступительные испытания, возможные льготы за IELTS или SAT и формат 2+2 с обучением в Италии.",
+    "shortSummaryEn": "An engineering and IT university in Tashkent. Its admissions regulations explain entrance exams, IELTS or SAT exemptions for eligible applicants, and the 2+2 degree pathway in Italy.",
     "languageOfInstruction": "English",
     "scholarshipPageUrl": null,
     "officialInfoSourceUrl": "https://polito.uz",
     "officialInfoRetrievedAt": "2026-12-02T11:27:34.240Z",
-    "sourceUrl": "https://polito.uz",
-    "retrievedAt": "2026-12-02T11:32:26.169Z"
+    "sourceUrl": "https://qabul.turin.uz/regulations/bachelor",
+    "retrievedAt": "2026-12-09T00:00:00.000Z"
   }
 }

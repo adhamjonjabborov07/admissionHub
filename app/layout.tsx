@@ -65,7 +65,9 @@ export default async function RootLayout({
 }>) {
   const [locale, messages, session] = await Promise.all([
     getLocale(),
-    getMessages(),
+    getMessages().then((messages) => Object.fromEntries(
+      Object.entries(messages).filter(([namespace]) => namespace !== 'summer')
+    )),
     getServerSession(authOptions),
   ]);
 

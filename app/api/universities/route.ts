@@ -8,10 +8,21 @@ export async function GET(req: Request) {
     const { searchParams } = new URL(req.url);
     if (searchParams.get('compact') === '1') {
       const items = await getCompactUniversityIndex();
-      return NextResponse.json(
-        { items, total: items.length },
-        { headers: { 'Cache-Control': 'public, s-maxage=300, stale-while-revalidate=600' } }
-      );
+      const headers = {
+        'Cache-Control': 'public, max-age=60, s-maxage=300, stale-while-revalidate=600',
+        'Content-Type': 'application/json; charset=utf-8',
+        Vary: 'Accept-Encoding',
+      };
+      const response = new Response(JSON.stringify({ items, total: items.length }), { headers });
+      const acceptsGzip = req.headers.get('accept-encoding')?.split(',').some((entry) => {
+        const [encoding, ...parameters] = entry.toLowerCase().split(';').map((part) => part.trim());
+        return encoding === 'gzip' && !parameters.some((part) => /^q\s*=\s*0(?:\.0*)?$/.test(part));
+      });
+      if (!acceptsGzip || !response.body) return response;
+
+      return new Response(response.body.pipeThrough(new CompressionStream('gzip')), {
+        headers: { ...headers, 'Content-Encoding': 'gzip' },
+      });
     }
     const num = (key: string) => {
       const v = searchParams.get(key);
