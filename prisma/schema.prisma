@@ -15,6 +15,7 @@ model University {
   nameEn                           String
   country                          String
   city                             String
+  scholarships                     Scholarship[]
   website                          String
   logoUrl                          String?
   type                             String             @default("PUBLIC") // PUBLIC or PRIVATE
@@ -252,6 +253,15 @@ model UniversityMedia {
   licenseName  String
   licenseUrl   String
   authorCredit String
+  title        String?
+  assetKey     String?    @unique
+  permissionNote String?
+  attributionRequired Boolean @default(true)
+  width        Int?
+  height       Int?
+  blurDataURL  String?
+  isPrimary    Boolean    @default(false)
+  sortOrder    Int        @default(0)
   retrievedAt  DateTime
   approved     Boolean    @default(false)
   status       String     @default("PENDING") // PENDING, APPROVED, REJECTED
@@ -260,6 +270,7 @@ model UniversityMedia {
   createdAt    DateTime   @default(now())
 
   @@index([universityId, approved, status, createdAt])
+  @@index([universityId, approved, isPrimary, sortOrder])
 }
 
 model Review {
@@ -446,6 +457,25 @@ model User {
   essayHelpfuls     EssayHelpful[]
 }
 
+model Scholarship {
+  id              String     @id @default(cuid())
+  universityId    String
+  university      University @relation(fields: [universityId], references: [id], onDelete: Cascade)
+  name            String
+  coverageType    String
+  coveragePercent Float?
+  coverageText    String
+  eligibilityText String
+  criteria        String     @default("{}")
+  deadline        DateTime?
+  sourceUrl       String
+  lastVerifiedAt  DateTime
+  academicYear    String?
+
+  @@unique([universityId, name])
+  @@index([deadline])
+}
+
 model Profile {
   id              String        @id @default(cuid())
   userId          String        @unique
@@ -462,6 +492,7 @@ model Profile {
   intendedMajors  String?       // JSON array of up to 3 majors
   targetCountries String?       // JSON array of strings
   budgetMaxUSD    Float?
+  needsScholarship Boolean?
   createdAt       DateTime      @default(now())
   updatedAt       DateTime      @updatedAt
   achievements    Achievement[]

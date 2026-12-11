@@ -4,6 +4,7 @@
 
 @layer base {
   :root {
+    --font-inter: var(--font-inter-latin), var(--font-inter-cyrillic), Arial;
     --background: 48 24% 95%; /* #F6F5F1 */
     --foreground: 0 0% 5.5%; /* #0E0E0E */
     --card: 0 0% 100%;
@@ -50,7 +51,7 @@
   }
 
   h1, h2, h3, h4 {
-    font-family: var(--font-inter-tight), var(--font-inter), sans-serif;
+    font-family: var(--font-inter), sans-serif;
     letter-spacing: -0.025em;
   }
 
@@ -94,3 +95,15 @@
     transform: none !important;
   }
 }
+
+@keyframes unipath-enter {
+  from { opacity: .65; transform: translateY(7px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.unipath-enter, [data-reveal].is-visible {
+  animation: unipath-enter 220ms ease-out both;
+}
+
+[data-reveal].is-visible:nth-child(2n) { animation-delay: 35ms; }
+[data-reveal].is-visible:nth-child(3n) { animation-delay: 60ms; }

@@ -1,13 +1,11 @@
-'use client';
-
 import Link from 'next/link';
 import Image from 'next/image';
-import { useTranslations } from 'next-intl';
+import { getTranslations } from 'next-intl/server';
 
-export function Footer() {
-  const tNav = useTranslations('nav');
-  const tCommon = useTranslations('common');
-  const tBrand = useTranslations('brand');
+export async function Footer() {
+  const [tNav, tCommon, tBrand] = await Promise.all([
+    getTranslations('nav'), getTranslations('common'), getTranslations('brand'),
+  ]);
 
   return (
     <footer className="border-t border-border bg-background pb-20 md:pb-10">
@@ -83,6 +81,7 @@ export function Footer() {
                   Mualliflik shikoyati
                 </Link>
               </li>
+              <li><Link href="/settings" className="hover:text-foreground">Sozlamalar / Settings</Link></li>
             </ul>
           </div>
         </div>

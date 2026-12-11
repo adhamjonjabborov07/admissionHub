@@ -4,7 +4,7 @@ import * as React from 'react';
 import dynamic from 'next/dynamic';
 import Link from 'next/link';
 import { Globe2, MapPin, Filter, ArrowUpRight, Search } from 'lucide-react';
-import { useLocale } from 'next-intl';
+import { useLocale } from '@/lib/client-locale';
 import type { UniversityMapMarker } from '@/lib/types';
 import { MAJOR_CATEGORIES } from '@/lib/major-categories';
 import { Input } from '@/components/ui/input';
@@ -16,7 +16,7 @@ const LeafletClusterMap = dynamic(
   {
     ssr: false,
     loading: () => (
-      <div className="h-[540px] w-full animate-pulse rounded-3xl border border-border bg-muted sm:h-[620px]" />
+      <div data-motion="sweep" className="motion-sweep h-[540px] w-full rounded-3xl border border-border bg-muted sm:h-[620px]" />
     ),
   }
 );
@@ -74,7 +74,7 @@ export function GlobalMapClient({ markers }: { markers: UniversityMapMarker[] })
           </div>
         </div>
 
-        <div className="grid gap-3 md:grid-cols-4">
+        <div className="grid grid-cols-1 gap-3 md:grid-cols-4">
           <div className="relative">
             <Search className="pointer-events-none absolute left-3 top-3.5 h-4 w-4 text-muted-foreground" />
             <Input
@@ -144,7 +144,9 @@ export function GlobalMapClient({ markers }: { markers: UniversityMapMarker[] })
         </div>
       </div>
 
-      <LeafletClusterMap markers={filtered} locale={locale} />
+      <div className="min-w-0 max-w-full overflow-hidden rounded-3xl">
+        <LeafletClusterMap markers={filtered} locale={locale} />
+      </div>
 
       <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-muted-foreground">
         <span className="inline-flex items-center gap-1.5">
@@ -161,7 +163,7 @@ export function GlobalMapClient({ markers }: { markers: UniversityMapMarker[] })
 
       <div className="bento-tile space-y-3">
         <p className="bento-label">Xaritadagi universitetlar (birinchi 24 tasi)</p>
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {filtered.slice(0, 24).map((m) => (
             <Link
               key={m.id}

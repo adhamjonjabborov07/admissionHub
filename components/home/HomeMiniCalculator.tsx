@@ -2,7 +2,7 @@
 
 import * as React from 'react';
 import Link from 'next/link';
-import { useLocale } from 'next-intl';
+import { useLocale } from '@/lib/client-locale';
 import { ArrowUpRight } from 'lucide-react';
 import type { UniversitySummary } from '@/lib/types';
 import { calculateUniversityFit } from '@/lib/fit';

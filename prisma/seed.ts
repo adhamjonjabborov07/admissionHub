@@ -19,10 +19,7 @@ export function loadUniversityJsonFiles(): UniversityJson[] {
   });
 }
 
-async function main() {
-  const universities = loadUniversityJsonFiles();
-  console.log(`Seeding UniPath database (${universities.length} universities from /data/universities)...`);
-
+async function seedDemoAccounts() {
   const adminEmail = process.env.ADMIN_EMAIL || 'admin@unipath.uz';
   const isProduction = process.env.NODE_ENV === 'production';
   const adminPassword = process.env.ADMIN_PASSWORD || (isProduction ? '' : 'AdminPassword2025!');
@@ -83,16 +80,28 @@ async function main() {
     });
   }
 
-  await prisma.university.deleteMany({
-    where: {
-      slug: { notIn: universities.map((u) => u.slug) },
-    },
-  });
+}
+
+async function main() {
+  const universities = loadUniversityJsonFiles();
+  const initialCatalog = process.argv.includes('--initial-catalog');
+  console.log(`Seeding UniPath database (${universities.length} universities from /data/universities)...`);
+
+  if (!initialCatalog) {
+    if (/^postgres(?:ql)?:\/\//.test(process.env.DATABASE_URL ?? '')) {
+      throw new Error('Use npm run db:seed -- --initial-catalog to seed a PostgreSQL catalog.');
+    }
+    await seedDemoAccounts();
+    await prisma.university.deleteMany({
+      where: { slug: { notIn: universities.map((u) => u.slug) } },
+    });
+  }
 
   for (const uni of universities) {
     const existing = await prisma.university.findUnique({
       where: { slug: uni.slug },
     });
+    if (initialCatalog && existing) continue;
 
     const off = uni.officialInfo;
     const baseData = {
@@ -297,6 +306,13 @@ async function main() {
       retrievedAt: s.retrievedAt ? new Date(s.retrievedAt) : new Date(),
     }));
 
+    const scholarshipsCreate = uni.scholarships.map((award) => ({
+      ...award,
+      criteria: JSON.stringify(award.criteria),
+      deadline: award.deadline ? new Date(award.deadline) : null,
+      lastVerifiedAt: new Date(award.lastVerifiedAt),
+    }));
+
     if (existing) {
       await prisma.program.deleteMany({ where: { universityId: existing.id } });
       await prisma.deadline.deleteMany({ where: { universityId: existing.id } });
@@ -308,6 +324,7 @@ async function main() {
       await prisma.universityMedia.deleteMany({ where: { universityId: existing.id } });
       await prisma.essayPrompt.deleteMany({ where: { universityId: existing.id } });
       await prisma.essaySampleLink.deleteMany({ where: { universityId: existing.id } });
+      await prisma.scholarship.deleteMany({ where: { universityId: existing.id } });
 
       await prisma.university.update({
         where: { id: existing.id },
@@ -318,6 +335,7 @@ async function main() {
           scoreRules: { create: scoreRulesCreate },
           deadlines: { create: deadlinesCreate },
           admissionSteps: { create: uni.admissionSteps },
+          scholarships: { create: scholarshipsCreate },
           ...(campusLifeCreate ? { campusLife: { create: campusLifeCreate } } : {}),
           ...(locationCreate ? { location: { create: locationCreate } } : {}),
           ...(mediaCreate.length > 0 ? { media: { create: mediaCreate } } : {}),
@@ -334,6 +352,7 @@ async function main() {
           scoreRules: { create: scoreRulesCreate },
           deadlines: { create: deadlinesCreate },
           admissionSteps: { create: uni.admissionSteps },
+          scholarships: { create: scholarshipsCreate },
           ...(campusLifeCreate ? { campusLife: { create: campusLifeCreate } } : {}),
           ...(locationCreate ? { location: { create: locationCreate } } : {}),
           ...(mediaCreate.length > 0 ? { media: { create: mediaCreate } } : {}),
@@ -344,7 +363,7 @@ async function main() {
     }
   }
 
-  console.log(`Seeded ${universities.length} universities and admin user (${adminEmail}).`);
+  console.log(`Catalog initialization complete for ${universities.length} university records.`);
 }
 
 main()

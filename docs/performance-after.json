@@ -1,0 +1,68 @@
+﻿[
+  {
+    "route": "/",
+    "lcp": 1320,
+    "cls": 0,
+    "ttfb": 126,
+    "scripts": 172172,
+    "performance": 85,
+    "accessibility": 100,
+    "seo": 100,
+    "inp": null
+  },
+  {
+    "route": "/universities",
+    "lcp": 2430,
+    "cls": 0,
+    "ttfb": 163,
+    "scripts": 184182,
+    "performance": 70,
+    "accessibility": 100,
+    "seo": 100,
+    "inp": null
+  },
+  {
+    "route": "/universities/mit",
+    "lcp": 945,
+    "cls": 0,
+    "ttfb": 75,
+    "scripts": 189498,
+    "performance": 84,
+    "accessibility": 97,
+    "seo": 100,
+    "inp": null
+  },
+  {
+    "route": "/calculator",
+    "lcp": 1197,
+    "cls": 0,
+    "ttfb": 70,
+    "scripts": 186440,
+    "performance": 82,
+    "accessibility": 98,
+    "seo": 100,
+    "inp": null
+  },
+  {
+    "route": "/compare",
+    "lcp": 957,
+    "cls": 0.001,
+    "ttfb": 51,
+    "scripts": 176615,
+    "performance": 97,
+    "accessibility": 98,
+    "seo": 100,
+    "inp": null
+  },
+  {
+    "route": "/profile",
+    "lcp": 1045,
+    "cls": 0,
+    "ttfb": 132,
+    "scripts": 179965,
+    "performance": 73,
+    "accessibility": 100,
+    "seo": 100,
+    "inp": null
+  }
+]

@@ -1,10 +1,11 @@
 'use client';
 
+import { loadCatalog } from '@/lib/client-catalog';
+
 import * as React from 'react';
 import Link from 'next/link';
-import { useLocale, useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from '@/lib/client-locale';
 import { ArrowUpRight, CheckCircle2, AlertTriangle, XCircle } from 'lucide-react';
-import { loadUniversityIndex } from '@/lib/university-index-client';
 import type { CompactUniversityIndexItem } from '@/lib/types';
 import { MAJOR_CATEGORIES } from '@/lib/major-categories';
 import { calculateFitForItem } from '@/lib/compact-fit';
@@ -21,6 +22,7 @@ export function QuickCalculatorWidget({
   totalCount?: number;
   compact?: boolean;
 }) {
+  const fieldId = React.useId();
   const locale = useLocale() as 'uz' | 'ru' | 'en';
   const t = useTranslations('calculator');
 
@@ -33,8 +35,12 @@ export function QuickCalculatorWidget({
   const ensureFullIndex = React.useCallback(() => {
     if (fullLoadedRef.current) return;
     fullLoadedRef.current = true;
-    loadUniversityIndex()
-      .then((items) => React.startTransition(() => setUniversities(items)))
+    loadCatalog()
+      .then((data) => {
+        if (Array.isArray(data?.items) && data.items.length > 0) {
+          React.startTransition(() => setUniversities(data.items));
+        }
+      })
       .catch(() => {
         fullLoadedRef.current = false;
       });
@@ -139,11 +145,11 @@ export function QuickCalculatorWidget({
 
       <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-5">
         <div>
-          <label htmlFor="quick-ielts" className="bento-label block pb-1">
+          <label htmlFor={fieldId + "-ielts"} className="bento-label block pb-1">
             IELTS
           </label>
           <input
-            id="quick-ielts"
+            id={fieldId + "-ielts"}
             type="number"
             min={4}
             max={9}
@@ -155,11 +161,11 @@ export function QuickCalculatorWidget({
         </div>
 
         <div>
-          <label htmlFor="quick-sat" className="bento-label block pb-1">
+          <label htmlFor={fieldId + "-sat"} className="bento-label block pb-1">
             SAT
           </label>
           <input
-            id="quick-sat"
+            id={fieldId + "-sat"}
             type="number"
             min={400}
             max={1600}
@@ -171,11 +177,11 @@ export function QuickCalculatorWidget({
         </div>
 
         <div>
-          <label htmlFor="quick-gpa" className="bento-label block pb-1">
+          <label htmlFor={fieldId + "-gpa"} className="bento-label block pb-1">
             GPA / 5.0
           </label>
           <input
-            id="quick-gpa"
+            id={fieldId + "-gpa"}
             type="number"
             min={1}
             max={5}
@@ -187,11 +193,11 @@ export function QuickCalculatorWidget({
         </div>
 
         <div>
-          <label htmlFor="quick-budget" className="bento-label block pb-1">
+          <label htmlFor={fieldId + "-budget"} className="bento-label block pb-1">
             Byudjet ($)
           </label>
           <input
-            id="quick-budget"
+            id={fieldId + "-budget"}
             type="number"
             min={0}
             max={100000}
@@ -203,11 +209,11 @@ export function QuickCalculatorWidget({
         </div>
 
         <div className="col-span-2 sm:col-span-1">
-          <label htmlFor="quick-major" className="bento-label block pb-1">
+          <label htmlFor={fieldId + "-major"} className="bento-label block pb-1">
             Yo&apos;nalish
           </label>
           <select
-            id="quick-major"
+            id={fieldId + "-major"}
             value={major}
             onChange={(e) => setMajor(e.target.value)}
             className="min-h-[44px] w-full rounded-2xl border border-input bg-background px-2 text-xs font-semibold text-foreground"

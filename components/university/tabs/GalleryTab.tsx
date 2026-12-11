@@ -1,7 +1,7 @@
 'use client';
 
 import * as React from 'react';
-import Image from 'next/image';
+import { CampusImage, PhotoCredit } from '../CampusImage';
 import Link from 'next/link';
 import {
   Camera,
@@ -18,15 +18,15 @@ import { UniversityAvatar } from '@/components/university/UniversityAvatar';
 export function GalleryTab({
   slug,
   name,
-  logoUrl,
   media,
   locale,
+  website,
 }: {
   slug: string;
   name: string;
-  logoUrl?: string | null;
   media: UniversityMediaSummary[];
   locale: 'uz' | 'ru' | 'en';
+  website?: string;
 }) {
   const photos = React.useMemo(
     () =>
@@ -95,10 +95,11 @@ export function GalleryTab({
 
         {photos.length === 0 ? (
           <div className="flex flex-col items-center justify-center gap-3 rounded-2xl border border-dashed border-border bg-background px-4 py-10 text-center">
-            <UniversityAvatar slug={slug} name={name} logoUrl={logoUrl} size="lg" />
+            <UniversityAvatar slug={slug} name={name} size="lg" />
             <p className="text-sm font-medium text-muted-foreground">
               Hozircha tasdiqlangan litsenziyali fotosurat qo&apos;shilmagan.
             </p>
+            {website && <a className="text-sm underline" href={website}>Rasmiy kampus sahifasi</a>}
           </div>
         ) : (
           <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
@@ -113,15 +114,15 @@ export function GalleryTab({
                     type="button"
                     onClick={() => setLightboxIdx(idx)}
                     aria-label={`${getAlt(m)} kattalashtirish`}
+                    data-motion="clip"
                     className="group relative block aspect-[16/10] w-full overflow-hidden bg-muted focus-visible:ring-2 focus-visible:ring-primary"
                   >
-                    <Image
-                      src={src}
+                    <CampusImage
+                      path={src}
+                      asset={m}
                       alt={getAlt(m)}
-                      fill
                       sizes="(max-width: 768px) 100vw, 50vw"
-                      loading="lazy"
-                      className="object-cover transition-transform duration-200 group-hover:scale-[1.02]"
+                      className="absolute inset-0 h-full w-full object-cover"
                     />
                   </button>
                   <figcaption className="space-y-1 p-3 text-xs">
@@ -129,7 +130,7 @@ export function GalleryTab({
                       <p className="font-medium text-foreground">{m.caption}</p>
                     ) : null}
                     <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] text-muted-foreground">
-                      <span>Muallif: {m.authorCredit}</span>
+                      <PhotoCredit title={m.title ?? m.caption} author={m.authorCredit} license={m.licenseName} licenseUrl={m.licenseUrl} sourceUrl={m.sourceUrl} />
                       <div className="flex items-center gap-2 font-mono">
                         <a
                           href={m.licenseUrl}
@@ -225,19 +226,20 @@ export function GalleryTab({
                 <X className="h-4 w-4" />
               </button>
             </div>
-            <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl bg-black">
-              <Image
-                src={photos[lightboxIdx].storagePath || photos[lightboxIdx].cardPath || ''}
+            <div key={photos[lightboxIdx].id} data-motion="clip" className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl bg-black">
+              <CampusImage
+                asset={photos[lightboxIdx]}
+                path={photos[lightboxIdx].storagePath || photos[lightboxIdx].cardPath || ''}
                 alt={getAlt(photos[lightboxIdx])}
-                fill
-                sizes="100vw"
-                className="object-contain"
+                sizes="(min-width: 900px) 860px, 92vw"
+                className="absolute inset-0 h-full w-full object-contain"
               />
             </div>
             <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-muted-foreground">
               <span>
-                {photos[lightboxIdx].caption || getAlt(photos[lightboxIdx])} ·{' '}
-                {photos[lightboxIdx].authorCredit} ({photos[lightboxIdx].licenseName})
+                <PhotoCredit title={photos[lightboxIdx].title ?? photos[lightboxIdx].caption}
+                  author={photos[lightboxIdx].authorCredit} license={photos[lightboxIdx].licenseName}
+                  licenseUrl={photos[lightboxIdx].licenseUrl} sourceUrl={photos[lightboxIdx].sourceUrl} />
               </span>
               {photos.length > 1 ? (
                 <div className="flex items-center gap-2">

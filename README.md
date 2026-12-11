@@ -137,32 +137,25 @@ Before marking any university as `VERIFIED` (either in `prisma/seed.ts` or via t
 
 ## 6. Switching to PostgreSQL / Supabase
 
-1. Update `prisma/schema.prisma`:
-   ```prisma
-   datasource db {
-     provider = "postgresql"
-     url      = env("DATABASE_URL")
-   }
-   ```
-2. Set `DATABASE_URL` in `.env` (or Vercel project settings) to your PostgreSQL / Supabase connection string (include `?sslmode=require` if required by your host, and use Supabase's pooled + direct URLs if deploying serverless).
-3. Remove old SQLite migrations if starting fresh on Postgres and run:
+The database commands select the Prisma provider from `DATABASE_URL`. A `file:` URL uses SQLite. A `postgresql://` or `postgres://` URL uses PostgreSQL with the same models.
+
+1. Set `DATABASE_URL` in your shell to the direct PostgreSQL connection string for the target database, including TLS parameters required by your host.
+2. Apply the schema and load any missing universities:
    ```bash
-   npx prisma migrate deploy
-   npm run db:seed
+   npm run db:push
+   npm run db:seed -- --initial-catalog
    ```
+   The initial catalog seed can be rerun after an interruption. It preserves existing universities and accounts. To move existing SQLite records, export and migrate them separately before switching the deployment.
 
 ---
 
 ## 7. Deploying to Vercel
 
-1. Switch Prisma datasource to `postgresql` (SQLite files are ephemeral on serverless hosts like Vercel).
-2. Push your repository to GitHub and import into Vercel.
-3. Configure Environment Variables in Vercel:
-   - `DATABASE_URL`
-   - `NEXTAUTH_URL` (your production `https://...` URL)
-   - `NEXTAUTH_SECRET` (strong 32+ character random string)
-   - `ADMIN_EMAIL` and `ADMIN_PASSWORD`
-4. Set Build Command to `prisma generate && prisma migrate deploy && next build` (or run `prisma db seed` once via CLI against production DB).
+1. Prepare the hosted PostgreSQL database using the commands above.
+2. Configure `DATABASE_URL` and `NEXTAUTH_SECRET` in the Vercel environment for the deployment. A pooled PostgreSQL URL can be used for the app if your provider supplies one. Use a strong random auth secret and keep it stable across deployments.
+3. Set `NEXTAUTH_URL` to the public HTTPS URL in the production environment.
+4. Set the Vercel Build Command to `npm run build` and deploy a revision that includes the PostgreSQL build scripts. The build generates Prisma Client, verifies that the homepage's catalog tables and columns are readable, and checks that the university catalog is populated.
+5. Check that `/api/health` returns HTTP 200 with a positive university count, then check `/`, `/api/auth/session`, and `/api/universities?compact=1`.
 
 ---
 

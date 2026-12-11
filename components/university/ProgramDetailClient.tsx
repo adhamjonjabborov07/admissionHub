@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { useLocale, useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from '@/lib/client-locale';
 import { ArrowLeft, ArrowUpRight, Award, BookOpen, Briefcase, Calendar, ExternalLink } from 'lucide-react';
 import type { UniversityProgramSummary, UniversitySummary } from '@/lib/types';
 import { calculateUniversityFit } from '@/lib/fit';

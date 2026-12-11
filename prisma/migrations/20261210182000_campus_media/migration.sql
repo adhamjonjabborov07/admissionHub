@@ -1,0 +1,11 @@
+ALTER TABLE "UniversityMedia" ADD COLUMN "title" TEXT;
+ALTER TABLE "UniversityMedia" ADD COLUMN "assetKey" TEXT;
+ALTER TABLE "UniversityMedia" ADD COLUMN "permissionNote" TEXT;
+ALTER TABLE "UniversityMedia" ADD COLUMN "attributionRequired" BOOLEAN NOT NULL DEFAULT true;
+ALTER TABLE "UniversityMedia" ADD COLUMN "width" INTEGER;
+ALTER TABLE "UniversityMedia" ADD COLUMN "height" INTEGER;
+ALTER TABLE "UniversityMedia" ADD COLUMN "blurDataURL" TEXT;
+ALTER TABLE "UniversityMedia" ADD COLUMN "isPrimary" BOOLEAN NOT NULL DEFAULT false;
+ALTER TABLE "UniversityMedia" ADD COLUMN "sortOrder" INTEGER NOT NULL DEFAULT 0;
+CREATE UNIQUE INDEX "UniversityMedia_assetKey_key" ON "UniversityMedia"("assetKey");
+CREATE INDEX "UniversityMedia_universityId_approved_isPrimary_sortOrder_idx" ON "UniversityMedia"("universityId", "approved", "isPrimary", "sortOrder");

@@ -1,0 +1,42 @@
+[
+  {
+    "assetKey": "uc-berkeley/2987a6ec82b6e264",
+    "title": "FPF Courtyard",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:FPF_Courtyard.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/FPF_Courtyard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "authorCredit": "Jjgphillips",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attributionRequired": true,
+    "retrievedAt": "2026-12-10",
+    "altTextEn": "Campus grounds — University of California, Berkeley (UC Berkeley)",
+    "altTextUz": "Kampus hududi — Kaliforniya Universiteti, Berkli (UC Berkeley)",
+    "altTextRu": "Территория кампуса — Калифорнийский университет в Беркли (UC Berkeley)",
+    "caption": "FPF Courtyard",
+    "approved": false,
+    "width": 1600,
+    "height": 1200,
+    "blurDataURL": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAABwBQCdASoYABIAPwFwqE6rJqOiMBgMAWAgCWYAtsgQb5I1URA6tho90jay/Kfd6HRQ3U9QAPfHaNsoEjRWyOrS9D1D0i3L9GqePQIy8Gn6uQZd1hdaaPYaSdHtTglO8yW9GkiaHAepiBtfTB1B7DD32xInD2/X3Fue3hDkCqz3QfZazA7wAqZ7+KLqnbQfnrWGmpSIr+mJtxCACvrdpSDzcDWhTEaKeAXbHxA56gAAAA==",
+    "hash": "1001001100110011001100101011001000101011010110111010111100101111"
+  },
+  {
+    "assetKey": "uc-berkeley/68af58ebe82a4232",
+    "title": "UC Berkeley campus and surroundings from Berkeley Hills January 2026",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:UC_Berkeley_campus_and_surroundings_from_Berkeley_Hills_January_2026.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/UC_Berkeley_campus_and_surroundings_from_Berkeley_Hills_January_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "authorCredit": "4300streetcar",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "attributionRequired": true,
+    "retrievedAt": "2026-12-10",
+    "altTextEn": "Campus photograph — University of California, Berkeley (UC Berkeley)",
+    "altTextUz": "Kampus surati — Kaliforniya Universiteti, Berkli (UC Berkeley)",
+    "altTextRu": "Фотография кампуса — Калифорнийский университет в Беркли (UC Berkeley)",
+    "caption": "UC Berkeley campus and surroundings from Berkeley Hills January 2026",
+    "approved": false,
+    "width": 1600,
+    "height": 1067,
+    "blurDataURL": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAACwAwCdASoYABAAPwFqrE6rJiQiMAgBYCAJQBOgBDhj1rEnASQcgAD917q1Co1KnWRw22dgr1wsclYMgcWSWaqPTz/EqpCpFuM+pBr61jwvf34/UO44vqbS9uHE4ZHSsiEIOpgJU2VAcIHe0MBtNdNhN4OrQAAA",
+    "hash": "0001011110010111001010111110101111001101000100110011011100001010"
+  }
+]

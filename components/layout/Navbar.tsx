@@ -5,11 +5,13 @@ import dynamic from 'next/dynamic';
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
-import { useSession, signOut } from 'next-auth/react';
-import { useTranslations } from 'next-intl';
+import { useSession, signOut } from '@/lib/session-client';
+import { useTranslations } from '@/lib/client-locale';
 import { Search, ShieldCheck, LogOut, Menu, X } from 'lucide-react';
 import { ThemeToggle } from './ThemeToggle';
 import { LanguageSwitcher } from './LanguageSwitcher';
+import { useLocale } from '@/lib/client-locale';
+import { localized } from '@/lib/localized';
 import { useUserState } from './Providers';
 import { cn } from '@/lib/utils';
 
@@ -20,6 +22,7 @@ const CommandPalette = dynamic(
 
 export function Navbar() {
   const t = useTranslations('nav');
+  const locale = useLocale();
   const pathname = usePathname();
   const { data: session } = useSession();
   const { savedSlugs, compareSlugs } = useUserState();
@@ -55,6 +58,8 @@ export function Navbar() {
     },
     { href: '/profile', label: t('profile') },
     { href: '/methodology', label: t('methodology') },
+    { href: '/scholarships', label: localized(locale, 'Grantlar', 'Стипендии', 'Scholarships') },
+    { href: '/deadlines', label: localized(locale, 'Muddatlar', 'Сроки', 'Deadlines') },
   ];
 
   return (
@@ -69,7 +74,7 @@ export function Navbar() {
                 width={32}
                 height={32}
                 className="h-8 w-8 rounded-xl"
-                priority
+                loading="eager"
               />
               <span className="font-display text-base font-bold tracking-tight text-foreground sm:text-lg">
                 UniPath
@@ -77,7 +82,7 @@ export function Navbar() {
             </Link>
 
             <nav aria-label="Main navigation" className="hidden items-center gap-1 xl:flex">
-              {links.map((link) => {
+              {links.slice(0, 7).map((link) => {
                 const active =
                   pathname === link.href ||
                   (link.href !== '/' && pathname.startsWith(link.href));

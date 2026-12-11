@@ -7,6 +7,7 @@ const KEYS = {
   SAVED: 'unipath_guest_saved_v1',
   COMPARE: 'unipath_guest_compare_v1',
   CHECKLISTS: 'unipath_guest_checklists_v1',
+  RECENT: 'unipath_recent_universities_v1',
 } as const;
 
 export interface GuestChecklistEntry {
@@ -135,4 +136,26 @@ export function clearGuestData(): void {
   window.localStorage.removeItem(KEYS.SAVED);
   window.localStorage.removeItem(KEYS.CHECKLISTS);
   window.dispatchEvent(new Event('unipath-storage-updated'));
+}
+
+export function loadRecentUniversities(): string[] {
+  try {
+    const values = JSON.parse(window.localStorage.getItem(KEYS.RECENT) ?? '[]');
+    return Array.isArray(values) ? values.filter((value) => typeof value === 'string').slice(0, 8) : [];
+  } catch {
+    return [];
+  }
+}
+
+export function recordRecentUniversity(slug: string) {
+  try {
+    const recent = [slug, ...loadRecentUniversities().filter((item) => item !== slug)].slice(0, 8);
+    window.localStorage.setItem(KEYS.RECENT, JSON.stringify(recent));
+  } catch { /* Storage may be disabled. */ }
+}
+
+export function clearPersonalizationStorage() {
+  clearGuestData();
+  window.localStorage.removeItem(KEYS.COMPARE);
+  window.localStorage.removeItem(KEYS.RECENT);
 }

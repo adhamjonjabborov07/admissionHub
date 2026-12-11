@@ -1,0 +1,63 @@
+[
+  {
+    "route": "/",
+    "status": 200,
+    "responseMs": 262,
+    "queryCount": 0,
+    "queryMs": 0,
+    "slowest": []
+  },
+  {
+    "route": "/universities",
+    "status": 200,
+    "responseMs": 171,
+    "queryCount": 0,
+    "queryMs": 0,
+    "slowest": []
+  },
+  {
+    "route": "/universities/mit",
+    "status": 200,
+    "responseMs": 229,
+    "queryCount": 2,
+    "queryMs": 3,
+    "slowest": [
+      {
+        "operation": "SELECT",
+        "table": "Scholarship",
+        "ms": 3,
+        "at": "2026-12-10T11:41:09.571Z"
+      },
+      {
+        "operation": "SELECT",
+        "table": "University",
+        "ms": 0,
+        "at": "2026-12-10T11:41:09.574Z"
+      }
+    ]
+  },
+  {
+    "route": "/calculator",
+    "status": 200,
+    "responseMs": 142,
+    "queryCount": 0,
+    "queryMs": 0,
+    "slowest": []
+  },
+  {
+    "route": "/compare",
+    "status": 200,
+    "responseMs": 127,
+    "queryCount": 0,
+    "queryMs": 0,
+    "slowest": []
+  },
+  {
+    "route": "/profile",
+    "status": 200,
+    "responseMs": 68,
+    "queryCount": 0,
+    "queryMs": 0,
+    "slowest": []
+  }
+]

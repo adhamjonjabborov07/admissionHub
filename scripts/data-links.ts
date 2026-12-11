@@ -65,6 +65,7 @@ async function main() {
     for (const deadline of data.deadlines ?? []) {
       register(data.slug, `deadline.${deadline.roundName}`, deadline.sourceUrl);
     }
+    for (const award of data.scholarships ?? []) register(data.slug, `scholarship.${award.name}`, award.sourceUrl);
     for (const [k, v] of Object.entries(data.fieldGroupsMeta ?? {})) {
       register(data.slug, `fieldGroupsMeta.${k}`, (v as { sourceUrl?: string }).sourceUrl);
     }

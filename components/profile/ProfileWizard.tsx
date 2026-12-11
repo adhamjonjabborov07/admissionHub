@@ -3,13 +3,12 @@
 import * as React from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { signOut, useSession } from 'next-auth/react';
-import { useTranslations } from 'next-intl';
+import { signOut, useSession } from '@/lib/session-client';
+import { useTranslations } from '@/lib/client-locale';
 import { Plus, Trash2, CheckCircle2, ArrowRight, ArrowLeft, ShieldAlert } from 'lucide-react';
 import { normalizeGpaTo4 } from '@/lib/fit';
 import type { FitProfileInput } from '@/lib/fit';
 import { MAJOR_CATEGORIES } from '@/lib/major-categories';
-import { profileSchema } from '@/lib/validations';
 import { useUserState } from '@/components/layout/Providers';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Input, Textarea } from '@/components/ui/input';
@@ -18,6 +17,7 @@ import { Button } from '@/components/ui/button';
 import { Stepper } from '@/components/university/Timeline';
 import { useToast } from '@/components/ui/toast';
 import { MyContentRemovalCard } from '@/components/profile/MyContentRemovalCard';
+import { clearPersonalizationStorage } from '@/lib/guest-storage';
 
 interface AchievementForm {
   type: 'OLYMPIAD' | 'VOLUNTEERING' | 'PROJECT' | 'RESEARCH' | 'SPORT' | 'ARTS' | 'WORK' | 'OTHER';
@@ -150,20 +150,32 @@ export function ProfileWizard() {
       intendedMajors: form.intendedMajors.slice(0, 3),
       budgetMaxUSD: toNum(form.budgetMaxUSD),
       targetCountries: form.targetCountries,
+      needsScholarship: profile?.needsScholarship ?? null,
       achievements: form.achievements.filter((a) => a.title.trim().length >= 2),
     };
-  }, [form]);
+  }, [form, profile?.needsScholarship]);
 
   // Autosave with debounce
+  const initializedPayload = React.useRef<string | null>(null);
   React.useEffect(() => {
     if (!initialized) return;
+    const payload = buildPayload();
+    const serialized = JSON.stringify(payload);
+    if (initializedPayload.current === null) {
+      initializedPayload.current = serialized;
+      return;
+    }
+    if (serialized === initializedPayload.current) return;
+    let cancelled = false;
     const handle = setTimeout(async () => {
-      const payload = buildPayload();
+      const { profileSchema } = await import('@/lib/validations');
+      if (cancelled) return;
       const parsed = profileSchema.safeParse(payload);
       if (!parsed.success) {
         setValidationError(parsed.error.issues[0]?.message || 'Check fields');
         return;
       }
+      initializedPayload.current = serialized;
       setValidationError('');
       setProfileState(parsed.data);
 
@@ -179,7 +191,7 @@ export function ProfileWizard() {
       }
     }, 600);
 
-    return () => clearTimeout(handle);
+    return () => { cancelled = true; clearTimeout(handle); };
   }, [form, initialized, buildPayload, setProfileState, status, t]);
 
   const completeness = React.useMemo(() => {
@@ -256,6 +268,7 @@ export function ProfileWizard() {
     if (!window.confirm(tAuth('deleteAccountConfirm'))) return;
     const res = await fetch('/api/account', { method: 'DELETE' });
     if (res.ok) {
+      clearPersonalizationStorage();
       toast('Hisob o‘chirildi', 'info');
       await signOut({ callbackUrl: '/' });
     }

@@ -94,9 +94,9 @@ test.describe('UniPath Smoke, Latency & Responsive Visual E2E', () => {
 
     // Home quick calculator updates live with zero submit button
     await page.goto('/', { waitUntil: 'networkidle' });
-    await expect(page.locator('#quick-ielts')).toBeVisible();
-    await page.locator('#quick-ielts').fill('7.5');
-    await page.locator('#quick-sat').fill('1480');
+    await expect(page.locator('#quick-fit input[id$="-ielts"]')).toBeVisible();
+    await page.locator('#quick-fit input[id$="-ielts"]').fill('7.5');
+    await page.locator('#quick-fit input[id$="-sat"]').fill('1480');
     await expect(page.locator('a[href^="/calculator?"]').first()).toBeVisible();
 
     // Instant optimistic Save interaction under 150ms visual state update
@@ -159,6 +159,10 @@ test.describe('UniPath Smoke, Latency & Responsive Visual E2E', () => {
     await page.getByRole('button', { name: /Kirish|Log in/i }).click();
 
     await page.waitForURL('**/profile', { timeout: 15000 });
+    await page.goto('/');
+    await expect(page.getByRole('heading', { name: 'Sizga mos', exact: true })).toBeVisible();
+    await page.locator('main').getByRole('link', { name: 'Bosh sahifa', exact: true }).click();
+    await expect(page).toHaveURL(/\/welcome$/);
     await page.goto('/admin');
     await expect(page.locator('body')).toContainText('9-Tab University Completeness Dashboard');
 
@@ -168,6 +172,24 @@ test.describe('UniPath Smoke, Latency & Responsive Visual E2E', () => {
     await expect(page.locator('body')).toContainText('Essays');
     await page.goto('/admin/media');
     await expect(page.locator('body')).toContainText('Campus Photos');
+    for (const university of ['mit', 'harvard-university']) {
+      const photoResult = await page.request.get(`/api/admin/media?status=APPROVED&university=${university}`);
+      expect(photoResult.ok()).toBeTruthy();
+      const { items } = await photoResult.json();
+      const licensed = items.find((item: { assetKey?: string; thumbPath?: string }) =>
+        university === 'mit' ? item.assetKey && item.thumbPath : !item.assetKey && item.thumbPath);
+      if (licensed) {
+        const publicPhoto = () => page.request.get(licensed.thumbPath);
+        expect((await publicPhoto()).status()).toBe(200);
+        try {
+          expect((await page.request.patch('/api/admin/media', { data: { id: licensed.id, action: 'HIDE' } })).ok()).toBeTruthy();
+          expect((await publicPhoto()).status()).toBe(404);
+        } finally {
+          expect((await page.request.patch('/api/admin/media', { data: { id: licensed.id, action: 'APPROVE' } })).ok()).toBeTruthy();
+        }
+        expect((await publicPhoto()).status()).toBe(200);
+      }
+    }
     await page.goto('/admin/reports');
     await expect(page.locator('body')).toContainText('Content Reports');
 

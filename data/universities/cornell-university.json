@@ -31,6 +31,20 @@
   "acceptanceRatePercent": null,
   "worldRankingNote": "QS 2027 #16",
   "languageOfInstruction": "English",
+  "scholarships": [
+    {
+      "name": "Cornell grants for first-year undergraduates",
+      "sourceUrl": "https://admissions.cornell.edu/how-to-apply/first-year-applicants",
+      "coverageText": "Cornell grants are one part of aid offers that cover full demonstrated need for admitted undergraduates. The offers may also include work-study and loans.",
+      "eligibilityText": "Aid depends on total family income and demonstrated financial need. See Cornell?s requirements for domestic and international applicants.",
+      "coverageType": "NEED_BASED",
+      "criteria": {
+        "requiresFinancialNeed": true,
+        "institutionAssessment": true
+      },
+      "lastVerifiedAt": "2026-12-10"
+    }
+  ],
   "scholarshipsText": "2026-27 Billed Costs (cornell.edu): Tuition $73,946 (Endowed) / $49,816 (Contract non-NY); Mandatory Fees $1,024; Housing $13,744; Food $7,604. Need-based aid for internationals (need-aware).",
   "financialAidAvailable": true,
   "academicYear": "2026/2027",

@@ -1,4 +1,37 @@
-# UniPath Performance Diagnosis & Fixes
+# UniPath performance measurements
+
+## December 10, 2026 production audit
+
+The pre-change mobile results are preserved in [docs/performance-baseline.json](docs/performance-baseline.json). The starting working tree had a missing detail component and a syntax error in the scholarship query, so a fresh production baseline could not run before those fixes. The saved baseline did not contain INP samples or per-route database traces.
+
+The after run used an isolated Next.js production build, a SQLite copy seeded with all 116 universities, and Lighthouse mobile simulated throttling. This is a one-run local sample per route. Lighthouse script transfer includes scripts requested during the audit. A separate Chromium pass records compressed JavaScript requested through the load event and individual observed input samples. These lab input samples cannot establish field INP. Prisma counts are from sequential, signed-out production requests after the server readiness check and may include warm cache hits.
+
+| Route | Perf score | LCP (ms) | CLS | TTFB (ms) | Lighthouse script transfer (kB) | Initial JS gzip after (kB) | DB queries after |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| `/` | 68 → 85 | 3345 → 1320 | 0 → 0 | 1139 → 126 | 184.9 → 172.2 | 164.2 | 0 / 0 ms |
+| `/universities` | 72 → 70 | 1319 → 2430 | 0 → 0 | 214 → 163 | 191.2 → 184.2 | 175.8 | 0 / 0 ms |
+| `/universities/mit` | 74 → 84 | 1344 → 945 | 0 → 0 | 83 → 75 | 203.8 → 189.5 | 167.1 | 2 / 3 ms |
+| `/calculator` | 76 → 82 | 1243 → 1197 | 0 → 0 | 112 → 70 | 299.1 → 186.4 | 177.3 | 0 / 0 ms |
+| `/compare` | 92 → 97 | 1093 → 957 | 0 → 0.001 | 112 → 51 | 191.6 → 176.6 | 168.3 | 0 / 0 ms |
+| `/profile` | 93 → 73 | 829 → 1045 | 0.027 → 0 | 108 → 132 | 196.8 → 180.0 | 171.6 | 0 / 0 ms |
+
+The Lighthouse gate failed. The landing met the LCP, CLS, TTFB, accessibility, and SEO thresholds. The catalog was the only route above its LCP target. Compare met the performance-score target, and every route exceeded its JavaScript budget.
+
+Profile, calculator, detail, and catalog showed lab interaction samples below 200 ms. Field INP remains unmeasured. Observed samples were `/` no qualifying event, `/universities` 96 ms, `/universities/mit` 32 ms, `/calculator` 24 ms, `/compare` no qualifying event, `/profile` 32 ms.
+
+The slowest SQL statement in the sampled routes selected structured scholarships and took 3 ms. The university lookup used by the same scholarship request rounded to 0 ms. Build-time reads, authenticated profile reads, and cache misses outside the recorded request windows are excluded.
+
+Machine-readable results are in [Lighthouse](docs/performance-after.json), [browser diagnostics](docs/performance-browser.json), and [database diagnostics](docs/performance-db.json).
+
+The bundle analyzer confirmed that React and Next.js dominate the common startup chunks. The chart library still exists in an asynchronous chunk and now loads when the user opens the chart. The index endpoint is prerendered, and the build enumerates all 116 detail slugs. Cookie-dependent rendering still applies to the shared authenticated and localized UI. The public service worker caches static resources and the public catalog, and routes interrupted offline navigations to the offline page.
+
+Browser screenshots cover the public routes at 360, 390, 768, and 1280 px, with dark-mode captures of the main flows. See [docs/screenshots](docs/screenshots).
+
+Lint and the production build passed. Vitest passed 51 tests. Playwright passed 13 tests and skipped the duplicate mobile screenshot run. The map grid was corrected after the main audit, then rebuilt and recaptured at all four widths. The follow-up browser scan found zero remaining overflow or page errors in the tested public routes.
+
+The data report counted 4 universities with structured scholarships, 2 with institution-published acceptance rates, and 94 with a licensed campus photo. The link checker reached 208 of 228 URLs, encountered access or rate limits for 18, and timed out on 2 (Toronto and Webster Tashkent).
+
+## Earlier historical measurements
 
 ## 1. Root Causes Diagnosed
 1. **Dev mode vs Production server compilation:** In `npm run dev`, Next.js compiles routes lazily on first navigation (`Compiled / in 17.2s (1216 modules)` -> `GET / 200 in 19302ms`; `Compiled /calculator in 9.6s (1917 modules)` -> `GET /calculator 200 in 10259ms`), making localhost feel slow compared to `npm run build && npm run start` (`Ready in 874ms`).

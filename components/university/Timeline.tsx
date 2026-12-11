@@ -1,4 +1,5 @@
 import { Check } from 'lucide-react';
+import { MotionLine } from '@/components/motion/MotionPrimitives';
 
 export interface TimelineStepItem {
   order: number;
@@ -9,6 +10,7 @@ export interface TimelineStepItem {
 export function Timeline({ steps }: { steps: TimelineStepItem[] }) {
   return (
     <ol className="relative space-y-4 border-l border-border pl-6">
+      <li className="pointer-events-none absolute -left-0.5 top-2 bottom-2" aria-hidden="true"><MotionLine vertical /></li>
       {steps.map((step) => (
         <li key={step.order} className="relative">
           <span className="absolute -left-[35px] flex h-6 w-6 items-center justify-center rounded-full border border-border bg-card font-mono text-[11px] font-bold text-foreground">
@@ -46,7 +48,7 @@ export function Stepper({
           <button
             key={label}
             type="button"
-            onClick={() => onStepClick?.(idx)}
+            onClick={onStepClick ? () => onStepClick(idx) : undefined}
             className="flex min-h-[44px] flex-1 items-center gap-2 rounded-2xl px-2 py-1 text-left transition-colors hover:bg-muted"
           >
             <span

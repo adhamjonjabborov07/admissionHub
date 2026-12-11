@@ -28,9 +28,23 @@
   "applicationFeeUSDAcademicYear": "2026/2027",
   "applicationFeeUZS": null,
   "applicationFeeUZSAcademicYear": null,
-  "acceptanceRatePercent": null,
+  "acceptanceRatePercent": 4.8,
   "worldRankingNote": "QS 2027 #16",
   "languageOfInstruction": "English",
+  "scholarships": [
+    {
+      "name": "Yale Scholarship",
+      "sourceUrl": "https://finaid.yale.edu/affordability",
+      "coverageText": "A variable grant. Yale meets the full demonstrated need of undergraduates, regardless of citizenship or immigration status.",
+      "eligibilityText": "Yale assesses demonstrated need using family income, assets, family size, and individual circumstances.",
+      "coverageType": "NEED_BASED",
+      "criteria": {
+        "requiresFinancialNeed": true,
+        "institutionAssessment": true
+      },
+      "lastVerifiedAt": "2026-12-10"
+    }
+  ],
   "scholarshipsText": "2026/2027 Yale College tuition ~$72,500 (yale.edu). Need-blind admissions for all applicants including international; meets 100% need without loans ($0 parent share under $100k income).",
   "financialAidAvailable": true,
   "academicYear": "2026/2027",
@@ -38,6 +52,13 @@
   "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
   "dataStatus": "VERIFIED",
   "fieldGroupsMeta": {
+    "acceptanceRate": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://admissions.yale.edu/sites/default/files/yale_classprofile2029web.pdf",
+      "retrievedAt": "2026-12-10",
+      "academicYear": "2025/2026",
+      "evidenceNote": "The Yale College fall 2025 first-year class profile publishes a 4.8% admission rate."
+    },
     "requirements": {
       "status": "VERIFIED",
       "sourceUrl": "https://admissions.yale.edu/standardized-testing",

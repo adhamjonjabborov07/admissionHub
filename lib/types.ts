@@ -93,6 +93,11 @@ export interface UniversityMediaSummary {
   licenseName: string;
   licenseUrl: string;
   authorCredit: string;
+  title?: string | null;
+  assetKey?: string | null;
+  width?: number | null;
+  height?: number | null;
+  blurDataURL?: string | null;
   retrievedAt: string;
   approved: boolean;
   status: string;
@@ -259,6 +264,19 @@ export interface UniversitySummary {
   essaySamples?: UniversityEssaySampleSummary[];
 }
 
+export interface CampusThumbnail {
+  path: string;
+  credit: string;
+  licenseName: string;
+  licenseUrl: string;
+  sourceUrl: string;
+  title?: string | null;
+  assetKey?: string | null;
+  width?: number | null;
+  height?: number | null;
+  blurDataURL?: string | null;
+}
+
 export interface CompactUniversityIndexItem {
   id: string;
   slug: string;
@@ -298,6 +316,11 @@ export interface CompactUniversityIndexItem {
   minDTM: number | null;
   minGPA: number | null;
   minCEFR: string | null;
+  thumbnail: CampusThumbnail | null;
+  scholarshipsCount: number;
+  studentsCount: number | null;
+  facts: Record<string, import('./catalog-evidence').FactEvidence>;
+  acceptanceRate: ReturnType<typeof import('./catalog-evidence').publishedAcceptance>;
   majorCategories: string[];
   programs: Array<{ name: string; majorCategory: string; isStrongIn: boolean; subjectRankNote: string | null }>;
   nextDeadlineAt: string | null;

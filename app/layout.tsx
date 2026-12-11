@@ -1,34 +1,34 @@
 import type { Metadata } from 'next';
-import { Inter, Inter_Tight, JetBrains_Mono } from 'next/font/google';
-import { NextIntlClientProvider } from 'next-intl';
+import Script from 'next/script';
+import localFont from 'next/font/local';
+import { ClientLocaleProvider } from '@/lib/client-locale';
 import { getLocale, getMessages } from 'next-intl/server';
-import { getServerSession } from 'next-auth';
-import { authOptions } from '@/lib/auth';
+import { getAppSession } from '@/lib/auth';
 import { Providers } from '@/components/layout/Providers';
 import { Navbar } from '@/components/layout/Navbar';
 import { MobileTabBar } from '@/components/layout/MobileTabBar';
 import { Footer } from '@/components/layout/Footer';
 import './globals.css';
+import '@/lib/motion/tokens.css';
 
-const interTight = Inter_Tight({
-  subsets: ['latin', 'cyrillic'],
-  variable: '--font-inter-tight',
-  display: 'optional',
-  fallback: ['system-ui', '-apple-system', 'Segoe UI', 'Arial', 'sans-serif'],
+const interLatin = localFont({
+  src: './fonts/inter-latin.woff2',
+  variable: '--font-inter-latin',
+  weight: '100 900',
+  display: 'swap',
+  preload: false,
+  adjustFontFallback: false,
+  declarations: [{ prop: 'unicode-range', value: 'U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+0300-036F,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD' }],
 });
 
-const inter = Inter({
-  subsets: ['latin', 'cyrillic'],
-  variable: '--font-inter',
-  display: 'optional',
-  fallback: ['system-ui', '-apple-system', 'Segoe UI', 'Arial', 'sans-serif'],
-});
-
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ['latin'],
-  variable: '--font-jetbrains-mono',
-  display: 'optional',
-  fallback: ['ui-monospace', 'SFMono-Regular', 'Consolas', 'monospace'],
+const interCyrillic = localFont({
+  src: './fonts/inter-cyrillic.woff2',
+  variable: '--font-inter-cyrillic',
+  weight: '100 900',
+  display: 'swap',
+  preload: false,
+  adjustFontFallback: false,
+  declarations: [{ prop: 'unicode-range', value: 'U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116' }],
 });
 
 export const metadata: Metadata = {
@@ -68,17 +68,21 @@ export default async function RootLayout({
     getMessages().then((messages) => Object.fromEntries(
       Object.entries(messages).filter(([namespace]) => namespace !== 'summer')
     )),
-    getServerSession(authOptions),
+    getAppSession(),
   ]);
 
   return (
     <html
       lang={locale}
-      className={`${interTight.variable} ${inter.variable} ${jetbrainsMono.variable}`}
+      className={`${interLatin.variable} ${interCyrillic.variable}`}
       suppressHydrationWarning
     >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: "try{if(localStorage.getItem('unipath_reduce_motion')==='1')document.documentElement.setAttribute('data-reduce-motion','')}catch{}" }} />
+      </head>
       <body className="flex min-h-screen flex-col bg-background font-sans text-foreground">
-        <NextIntlClientProvider locale={locale} messages={messages}>
+        <Script src="/unipath-shell.js" strategy="lazyOnload" />
+        <ClientLocaleProvider locale={locale} messages={messages}>
           <Providers session={session}>
             <a
               href="#main-content"
@@ -93,7 +97,7 @@ export default async function RootLayout({
             <Footer />
             <MobileTabBar />
           </Providers>
-        </NextIntlClientProvider>
+        </ClientLocaleProvider>
       </body>
     </html>
   );

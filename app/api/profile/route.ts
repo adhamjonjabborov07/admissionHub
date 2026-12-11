@@ -4,6 +4,13 @@ import { prisma } from '@/lib/db';
 import { profileSchema } from '@/lib/validations';
 import { safeJsonParseArray } from '@/lib/utils';
 
+export async function DELETE() {
+  const user = await getCurrentUser();
+  if (!user) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+  await prisma.profile.deleteMany({ where: { userId: user.id } });
+  return NextResponse.json({ ok: true });
+}
+
 export async function GET() {
   const user = await getCurrentUser();
   if (!user) {
@@ -33,6 +40,7 @@ export async function GET() {
       intendedMajors: safeJsonParseArray(profile.intendedMajors),
       targetCountries: safeJsonParseArray(profile.targetCountries),
       budgetMaxUSD: profile.budgetMaxUSD,
+      needsScholarship: profile.needsScholarship,
       achievements: profile.achievements.map((a) => ({
         id: a.id,
         type: a.type,
@@ -93,6 +101,7 @@ export async function PUT(req: Request) {
           intendedMajors: JSON.stringify(normalizedMajors),
           targetCountries: JSON.stringify(data.targetCountries ?? []),
           budgetMaxUSD: data.budgetMaxUSD ?? null,
+          needsScholarship: data.needsScholarship ?? null,
           achievements: {
             create: (data.achievements ?? []).map((a) => ({
               type: a.type,
@@ -122,6 +131,7 @@ export async function PUT(req: Request) {
         intendedMajors: JSON.stringify(normalizedMajors),
         targetCountries: JSON.stringify(data.targetCountries ?? []),
         budgetMaxUSD: data.budgetMaxUSD ?? null,
+        needsScholarship: data.needsScholarship ?? null,
         achievements: {
           create: (data.achievements ?? []).map((a) => ({
             type: a.type,

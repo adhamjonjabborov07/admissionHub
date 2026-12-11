@@ -1,4 +1,5 @@
 import { PrismaClient } from '@prisma/client';
+import { publishedAcceptance } from '../lib/catalog-evidence';
 
 const prisma = new PrismaClient();
 
@@ -12,8 +13,11 @@ async function main() {
       admissionSteps: true,
       scoreRules: true,
       campusLife: true,
+      _count: { select: { scholarships: true } },
       location: true,
-      media: { where: { approved: true, status: 'APPROVED' } },
+      media: { where: { approved: true, status: 'APPROVED', kind: 'PHOTO',
+        OR: [{ thumbPath: { startsWith: '/media/' } }, { assetKey: { not: null } }],
+        licenseName: { not: '' }, licenseUrl: { startsWith: 'https://' }, authorCredit: { not: '' } } },
       reviews: { where: { status: 'APPROVED', deletedAt: null, isDemoSample: false } },
       essayPrompts: true,
       essaySamples: true,
@@ -66,7 +70,8 @@ async function main() {
       applicationFeeUZSAcademicYear: u.applicationFeeUZSAcademicYear,
       applicationFeeUSD: u.applicationFeeUSD,
       applicationFeeUSDAcademicYear: u.applicationFeeUSDAcademicYear,
-      acceptanceRatePercent: u.acceptanceRatePercent,
+      acceptanceRatePercent: publishedAcceptance(u.acceptanceRatePercent, JSON.parse(u.fieldGroupsMeta || '{}'), u.website)?.percent ?? null,
+      structuredScholarships: u._count.scholarships || null,
       minIELTS: req?.minIELTS ?? null,
       minTOEFL: req?.minTOEFL ?? null,
       minDuolingo: req?.minDuolingo ?? null,
@@ -148,6 +153,10 @@ async function main() {
     console.log(`  - ${tab}: ${count}/${universities.length}`);
   }
   console.log(`Total approved licensed photos: ${totalApprovedPhotos}`);
+  for (const field of ['structuredScholarships', 'acceptanceRatePercent', 'licensedPhotos']) {
+    const missing = fieldGapCounts[field] ?? 0;
+    console.log(`  - ${field}: ${universities.length - missing} filled, ${missing} missing`);
+  }
   console.log('\n=== Summary ===');
   console.log(`Fully Verified (<=4 nulls): ${fullyVerified}`);
   console.log(`Partly Verified: ${partlyVerified}`);

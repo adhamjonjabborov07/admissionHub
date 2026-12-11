@@ -1,9 +1,11 @@
 import type { NextAuthOptions } from 'next-auth';
 import CredentialsProvider from 'next-auth/providers/credentials';
 import { getServerSession } from 'next-auth';
+import { cache } from 'react';
 import bcrypt from 'bcryptjs';
 import { prisma } from './db';
 import { loginSchema } from './validations';
+import { authSecret } from './auth-secret';
 
 export const authOptions: NextAuthOptions = {
   session: {
@@ -68,7 +70,7 @@ export const authOptions: NextAuthOptions = {
       return session;
     },
   },
-  secret: process.env.NEXTAUTH_SECRET || (process.env.NODE_ENV === 'development' ? 'unipath-local-development' : undefined),
+  secret: authSecret,
 };
 
 export interface SessionUser {
@@ -78,8 +80,10 @@ export interface SessionUser {
   role: 'USER' | 'ADMIN';
 }
 
+export const getAppSession = cache(() => getServerSession(authOptions));
+
 export async function getCurrentUser(): Promise<SessionUser | null> {
-  const session = await getServerSession(authOptions);
+  const session = await getAppSession();
   if (!session?.user) return null;
   const u = session.user as { id?: string; email?: string | null; name?: string | null; role?: string };
   if (!u.id || !u.email) return null;

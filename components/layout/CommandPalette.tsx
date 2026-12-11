@@ -1,13 +1,14 @@
 'use client';
 
+import { loadCatalog } from '@/lib/client-catalog';
+
 import * as React from 'react';
 import { useRouter } from 'next/navigation';
-import { useLocale, useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from '@/lib/client-locale';
 import { Search, GraduationCap, Calculator, Scale, Bookmark, User, ArrowRight, Globe2, FileText } from 'lucide-react';
 import { Modal } from '@/components/ui/modal';
 import { Input } from '@/components/ui/input';
 
-import { loadUniversityIndex } from '@/lib/university-index-client';
 import type { CompactUniversityIndexItem } from '@/lib/types';
 
 export function CommandPalette({
@@ -26,9 +27,9 @@ export function CommandPalette({
   React.useEffect(() => {
     if (!open || universities.length > 0) return;
     let active = true;
-    loadUniversityIndex()
-      .then((items) => {
-        if (active) setUniversities(items);
+    loadCatalog()
+      .then((data) => {
+        if (active && Array.isArray(data.items)) setUniversities(data.items);
       })
       .catch(() => {});
     return () => {

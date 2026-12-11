@@ -31,6 +31,20 @@
   "acceptanceRatePercent": null,
   "worldRankingNote": "QS 2027 #5",
   "languageOfInstruction": "English",
+  "scholarships": [
+    {
+      "name": "Harvard Scholarship",
+      "sourceUrl": "https://college.harvard.edu/financial-aid/how-aid-works/types-aid",
+      "coverageText": "A variable grant used to cover remaining demonstrated financial need.",
+      "eligibilityText": "The financial aid office reviews financial circumstances to determine need and the scholarship amount.",
+      "coverageType": "NEED_BASED",
+      "criteria": {
+        "requiresFinancialNeed": true,
+        "institutionAssessment": true
+      },
+      "lastVerifiedAt": "2026-12-10"
+    }
+  ],
   "scholarshipsText": "2026-2027 Tuition $62,226 (2025-2026: $59,320); Housing $14,250, Food $8,942. Need-blind & 100% need-based aid; families up to $200k income cover at least full tuition.",
   "financialAidAvailable": true,
   "academicYear": "2026/2027",

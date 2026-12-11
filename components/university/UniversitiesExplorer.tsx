@@ -1,8 +1,11 @@
 'use client';
 
+import { loadCatalog } from '@/lib/client-catalog';
+import { rankForProfile } from '@/lib/personalization';
+
 import * as React from 'react';
 import Link from 'next/link';
-import { useLocale, useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from '@/lib/client-locale';
 import {
   Search,
   LayoutGrid,
@@ -16,7 +19,6 @@ import {
   Calculator,
   X,
 } from 'lucide-react';
-import { loadUniversityIndex } from '@/lib/university-index-client';
 import type { CompactUniversityIndexItem } from '@/lib/types';
 import { MAJOR_CATEGORIES } from '@/lib/major-categories';
 import {
@@ -37,7 +39,7 @@ import { DataStatusBadge } from './DataStatusBadge';
 import { UniversityAvatar } from './UniversityAvatar';
 import { QuickCalculatorWidget } from '@/components/calculator/QuickCalculatorWidget';
 
-const ITEMS_PER_PAGE = 24;
+const ITEMS_PER_PAGE = 12;
 
 interface ExplorerProps {
   initialItems: CompactUniversityIndexItem[];
@@ -69,8 +71,12 @@ export function UniversitiesExplorer({
   const ensureFullIndex = React.useCallback(() => {
     if (fullLoadedRef.current) return;
     fullLoadedRef.current = true;
-    loadUniversityIndex()
-      .then((items) => React.startTransition(() => setAllItems(items)))
+    loadCatalog()
+      .then((data) => {
+        if (Array.isArray(data?.items) && data.items.length > 0) {
+          React.startTransition(() => setAllItems(data.items));
+        }
+      })
       .catch(() => {
         fullLoadedRef.current = false;
       });
@@ -97,7 +103,8 @@ export function UniversitiesExplorer({
   const [scholarshipOnly, setScholarshipOnly] = React.useState(initialQuery.scholarship === 'true');
   const [maxTuition, setMaxTuition] = React.useState(initialQuery.maxTuition ?? '');
   const [myIelts, setMyIelts] = React.useState(initialQuery.myIelts ?? '');
-  const [sortBy, setSortBy] = React.useState(initialQuery.sort ?? 'rank');
+  const [sortChoice, setSortBy] = React.useState(initialQuery.sort ?? '');
+  const sortBy = sortChoice || (profile ? 'fit' : 'rank');
   const [page, setPage] = React.useState(() => {
     const p = Number(initialQuery.page);
     return Number.isFinite(p) && p >= 1 ? Math.floor(p) : 1;
@@ -125,7 +132,7 @@ export function UniversitiesExplorer({
       scholarshipOnly ||
       maxTuition ||
       myIelts ||
-      (sortBy && sortBy !== 'rank') ||
+      sortChoice ||
       page > 1
     ) {
       ensureFullIndex();
@@ -142,7 +149,7 @@ export function UniversitiesExplorer({
     if (scholarshipOnly) params.set('scholarship', 'true');
     if (maxTuition) params.set('maxTuition', maxTuition);
     if (myIelts) params.set('myIelts', myIelts);
-    if (sortBy && sortBy !== 'rank') params.set('sort', sortBy);
+    if (sortChoice) params.set('sort', sortChoice);
     if (page > 1) params.set('page', String(page));
 
     const qs = params.toString();
@@ -159,7 +166,7 @@ export function UniversitiesExplorer({
     scholarshipOnly,
     maxTuition,
     myIelts,
-    sortBy,
+    sortChoice,
     page,
     ensureFullIndex,
   ]);
@@ -238,12 +245,7 @@ export function UniversitiesExplorer({
 
     const sorted = [...filtered];
     if (sortBy === 'fit' && profile) {
-      sorted.sort((a, b) => {
-        const fa = calculateFitForItem(profile, a).sortScore;
-        const fb = calculateFitForItem(profile, b).sortScore;
-        if (fb !== fa) return fb - fa;
-        return (a.rankPosition ?? 9999) - (b.rankPosition ?? 9999);
-      });
+      return rankForProfile(sorted, profile).map(({ university }) => university);
     } else if (sortBy === 'tuition') {
       sorted.sort((a, b) => {
         const at = getDisplayTuitionUSD(a) ?? Number.MAX_SAFE_INTEGER;
@@ -303,7 +305,7 @@ export function UniversitiesExplorer({
     setScholarshipOnly(false);
     setMaxTuition('');
     setMyIelts('');
-    setSortBy('rank');
+    setSortBy('');
     setPage(1);
   };
 

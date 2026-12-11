@@ -1,6 +1,6 @@
 'use client';
 
-import { useTranslations } from 'next-intl';
+import { useTranslations } from '@/lib/client-locale';
 import { CheckCircle2, AlertCircle, XCircle, MinusCircle } from 'lucide-react';
 import type { CriterionBreakdown } from '@/lib/fit';
 import { cn } from '@/lib/utils';

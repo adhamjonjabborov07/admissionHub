@@ -2,11 +2,12 @@
 
 import * as React from 'react';
 import type { Session } from 'next-auth';
-import { SessionProvider, useSession } from 'next-auth/react';
+import { AppSessionProvider, useSession } from '@/lib/session-client';
 import { ToastProvider, useToast } from '@/components/ui/toast';
 import type { FitProfileInput } from '@/lib/fit';
 import {
   clearGuestData,
+  clearPersonalizationStorage,
   loadAllGuestChecklists,
   loadGuestCompareSlugs,
   loadGuestProfile,
@@ -27,6 +28,7 @@ interface UserStateContextValue {
   setCompareSlugs: (slugs: string[]) => void;
   isLoaded: boolean;
   refreshCloudState: () => Promise<void>;
+  resetPersonalization: () => Promise<boolean>;
 }
 
 const UserStateContext = React.createContext<UserStateContextValue | null>(null);
@@ -94,6 +96,7 @@ function UserStateInner({ children }: { children: React.ReactNode }) {
           .then((r) => {
             if (r.ok) clearGuestData();
           })
+          .catch(() => {})
           .finally(() => refreshCloudState());
       } else {
         refreshCloudState();
@@ -114,6 +117,17 @@ function UserStateInner({ children }: { children: React.ReactNode }) {
   );
 
   const inFlightSaveRef = React.useRef<Set<string>>(new Set());
+  const resetPersonalization = React.useCallback(async () => {
+    if (status === 'authenticated') {
+      const result = await fetch('/api/profile', { method: 'DELETE' }).catch(() => null);
+      if (!result?.ok) return false;
+    }
+    clearPersonalizationStorage();
+    setProfile(null);
+    setCompareSlugsState([]);
+    if (status !== 'authenticated') setSavedSlugs([]);
+    return true;
+  }, [status]);
 
   const toggleSave = React.useCallback(
     async (universityId: string, slug: string) => {
@@ -133,6 +147,8 @@ function UserStateInner({ children }: { children: React.ReactNode }) {
           if (!res.ok) {
             refreshCloudState();
           }
+        } catch {
+          setSavedSlugs((prev) => currentlySaved ? Array.from(new Set([...prev, slug])) : prev.filter((item) => item !== slug));
         } finally {
           inFlightSaveRef.current.delete(slug);
         }
@@ -172,6 +188,7 @@ function UserStateInner({ children }: { children: React.ReactNode }) {
         setCompareSlugs,
         isLoaded,
         refreshCloudState,
+        resetPersonalization,
       }}
     >
       {children}
@@ -195,14 +212,10 @@ export function Providers({
   session?: Session | null;
 }) {
   return (
-    <SessionProvider
-      session={session}
-      refetchOnWindowFocus={false}
-      refetchWhenOffline={false}
-    >
+    <AppSessionProvider session={session ?? null}>
       <ToastProvider>
         <UserStateInner>{children}</UserStateInner>
       </ToastProvider>
-    </SessionProvider>
+    </AppSessionProvider>
   );
 }

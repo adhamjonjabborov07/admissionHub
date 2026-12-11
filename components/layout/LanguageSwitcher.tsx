@@ -2,7 +2,7 @@
 
 import * as React from 'react';
 import { useRouter } from 'next/navigation';
-import { useLocale } from 'next-intl';
+import { useLocale } from '@/lib/client-locale';
 import { Globe } from 'lucide-react';
 import { SUPPORTED_LOCALES, type AppLocale } from '@/lib/i18n';
 

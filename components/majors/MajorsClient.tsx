@@ -1,8 +1,10 @@
 'use client';
 
+import { loadCatalog } from '@/lib/client-catalog';
+
 import * as React from 'react';
 import Link from 'next/link';
-import { useLocale, useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from '@/lib/client-locale';
 import {
   ArrowUpRight,
   Award,
@@ -13,7 +15,6 @@ import {
   ExternalLink,
   Search,
 } from 'lucide-react';
-import { loadUniversityIndex } from '@/lib/university-index-client';
 import type { CompactUniversityIndexItem } from '@/lib/types';
 import { MAJOR_CATEGORIES } from '@/lib/major-categories';
 import {
@@ -54,8 +55,12 @@ export function MajorsClient({
   const ensureFullIndex = React.useCallback(() => {
     if (fullLoadedRef.current) return;
     fullLoadedRef.current = true;
-    loadUniversityIndex()
-      .then((items) => React.startTransition(() => setUniversities(items)))
+    loadCatalog()
+      .then((data) => {
+        if (Array.isArray(data?.items) && data.items.length > 0) {
+          React.startTransition(() => setUniversities(data.items));
+        }
+      })
       .catch(() => {
         fullLoadedRef.current = false;
       });

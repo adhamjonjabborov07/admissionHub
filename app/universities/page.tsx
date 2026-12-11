@@ -15,8 +15,7 @@ interface UniversitiesPageProps {
 }
 
 export default async function UniversitiesPage({ searchParams }: UniversitiesPageProps) {
-  const sp = await searchParams;
-  const allItems = await getCompactUniversityIndex();
+  const [sp, allItems] = await Promise.all([searchParams, getCompactUniversityIndex()]);
 
   const initialQuery: Record<string, string> = {};
   for (const [k, v] of Object.entries(sp)) {
@@ -55,7 +54,7 @@ export default async function UniversitiesPage({ searchParams }: UniversitiesPag
 
   return (
     <UniversitiesExplorer
-      initialItems={initialMatched.slice(0, 24)}
+      initialItems={initialMatched.slice(0, 12)}
       totalCount={allItems.length}
       initialFacets={{ countries, cities, languages }}
       initialQuery={initialQuery}

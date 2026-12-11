@@ -27,6 +27,8 @@ export interface FitProfileInput {
   intendedMajor?: string | null;
   intendedMajors?: string[] | null;
   budgetMaxUSD?: number | null;
+  targetCountries?: string[] | null;
+  needsScholarship?: boolean | null;
   achievements?: Array<{
     type: string;
     level: string;

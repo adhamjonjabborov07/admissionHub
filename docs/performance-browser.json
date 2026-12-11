@@ -1,0 +1,44 @@
+[
+  {
+    "route": "/",
+    "status": 200,
+    "gzipJS": 164214,
+    "ttfb": 110,
+    "interactionSample": null
+  },
+  {
+    "route": "/universities",
+    "status": 200,
+    "gzipJS": 175827,
+    "ttfb": 148,
+    "interactionSample": 96
+  },
+  {
+    "route": "/universities/mit",
+    "status": 200,
+    "gzipJS": 167087,
+    "ttfb": 121,
+    "interactionSample": 32
+  },
+  {
+    "route": "/calculator",
+    "status": 200,
+    "gzipJS": 177292,
+    "ttfb": 65,
+    "interactionSample": 24
+  },
+  {
+    "route": "/compare",
+    "status": 200,
+    "gzipJS": 168261,
+    "ttfb": 51,
+    "interactionSample": null
+  },
+  {
+    "route": "/profile",
+    "status": 200,
+    "gzipJS": 171610,
+    "ttfb": 72,
+    "interactionSample": 32
+  }
+]

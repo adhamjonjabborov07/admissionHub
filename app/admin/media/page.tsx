@@ -15,6 +15,12 @@ interface AdminMediaItem {
   storagePath: string;
   thumbPath: string | null;
   altTextUz: string;
+  altTextRu: string;
+  altTextEn: string;
+  title: string | null;
+  assetKey: string | null;
+  isPrimary: boolean;
+  permissionNote: string | null;
   caption: string | null;
   sourceUrl: string;
   licenseName: string;
@@ -41,6 +47,12 @@ export default function AdminMediaPage() {
   const [universityId, setUniversityId] = React.useState('');
   const [file, setFile] = React.useState<File | null>(null);
   const [altTextUz, setAltTextUz] = React.useState('');
+  const [altTextRu, setAltTextRu] = React.useState('');
+  const [altTextEn, setAltTextEn] = React.useState('');
+  const [title, setTitle] = React.useState('');
+  const [permissionNote, setPermissionNote] = React.useState('');
+  const [status, setStatus] = React.useState('PENDING');
+  const [nextCursor, setNextCursor] = React.useState<string | null>(null);
   const [sourceUrl, setSourceUrl] = React.useState('');
   const [licenseName, setLicenseName] = React.useState('CC BY-SA 4.0');
   const [licenseUrl, setLicenseUrl] = React.useState('https://creativecommons.org/licenses/by-sa/4.0/');
@@ -50,10 +62,11 @@ export default function AdminMediaPage() {
     setLoading(true);
     try {
       const [mRes, uRes] = await Promise.all([
-        fetch('/api/admin/media').then((r) => r.json()),
+        fetch(`/api/admin/media?status=${status}`).then((r) => r.json()),
         fetch('/api/admin/universities').then((r) => r.json()),
       ]);
       if (Array.isArray(mRes.items)) setItems(mRes.items);
+      setNextCursor(mRes.nextCursor ?? null);
       if (Array.isArray(uRes.items)) {
         setUnis(uRes.items);
         if (!universityId && uRes.items[0]) setUniversityId(uRes.items[0].id);
@@ -61,7 +74,7 @@ export default function AdminMediaPage() {
     } finally {
       setLoading(false);
     }
-  }, [universityId]);
+  }, [universityId, status]);
 
   React.useEffect(() => {
     void load();
@@ -78,8 +91,11 @@ export default function AdminMediaPage() {
       const fd = new FormData();
       fd.set('universityId', universityId);
       fd.set('file', file);
-      fd.set('altTextUz', altTextUz || 'Universitet kampusi surati');
-      fd.set('altTextEn', altTextUz || 'University campus photo');
+      fd.set('altTextUz', altTextUz);
+      fd.set('altTextRu', altTextRu);
+      fd.set('altTextEn', altTextEn);
+      fd.set('title', title);
+      fd.set('permissionNote', permissionNote);
       fd.set('sourceUrl', sourceUrl);
       fd.set('licenseName', licenseName);
       fd.set('licenseUrl', licenseUrl);
@@ -91,7 +107,7 @@ export default function AdminMediaPage() {
         toast(data.error || 'Upload failed', 'error');
         return;
       }
-      toast('Photo converted to WebP variants and approved', 'success');
+      toast('Photo queued for review', 'success');
       setFile(null);
       setAltTextUz('');
       setAuthorCredit('');
@@ -101,17 +117,17 @@ export default function AdminMediaPage() {
     }
   };
 
-  const toggleStatus = async (id: string, action: 'APPROVE' | 'HIDE') => {
+  const updatePhoto = async (id: string, action: string, fields: Record<string, string> = {}) => {
     const res = await fetch('/api/admin/media', {
       method: 'PATCH',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ id, action }),
+      body: JSON.stringify({ id, action, ...fields }),
     });
     if (!res.ok) {
-      toast('Failed to update media', 'error');
+      toast((await res.json().catch(() => null))?.error ?? 'Failed to update media', 'error');
       return;
     }
-    toast(`Media ${action === 'APPROVE' ? 'approved' : 'hidden'}`, 'success');
+    toast('Media updated', 'success');
     await load();
   };
 
@@ -123,7 +139,7 @@ export default function AdminMediaPage() {
       </div>
 
       <form onSubmit={handleUpload} className="bento-tile space-y-4">
-        <h2 className="font-display text-lg font-bold">Upload New Licensed Photo (WebP conversion)</h2>
+        <h2 className="font-display text-lg font-bold">Upload a licensed photo for review</h2>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           <div>
             <label className="bento-label mb-1 block">University</label>
@@ -163,6 +179,11 @@ export default function AdminMediaPage() {
               placeholder="https://commons.wikimedia.org/wiki/File:..."
             />
           </div>
+          <label className="text-xs">Photo title<Input required value={title} onChange={(event) => setTitle(event.target.value)} /></label>
+          <label className="text-xs">Alt text (RU)<Input required value={altTextRu} onChange={(event) => setAltTextRu(event.target.value)} /></label>
+          <label className="text-xs">Alt text (EN)<Input required value={altTextEn} onChange={(event) => setAltTextEn(event.target.value)} /></label>
+          <label className="text-xs sm:col-span-2">Reuse permission for press-kit or personal uploads
+            <Input value={permissionNote} onChange={(event) => setPermissionNote(event.target.value)} /></label>
           <div>
             <label className="bento-label mb-1 block">License Name</label>
             <Input
@@ -193,11 +214,17 @@ export default function AdminMediaPage() {
           <div className="flex items-end">
             <Button type="submit" disabled={uploading} className="w-full">
               <Upload className="h-4 w-4" strokeWidth={1.5} />
-              {uploading ? 'Processing...' : 'Upload WebP'}
+              {uploading ? 'Processing...' : 'Queue photo'}
             </Button>
           </div>
         </div>
       </form>
+      <label className="block max-w-72 text-sm">Review status
+        <Select value={status} onChange={(event) => setStatus(event.target.value)}>
+          <option value="PENDING">Pending review</option><option value="APPROVED">Approved</option>
+          <option value="REJECTED">Hidden or rejected</option><option value="">All photos</option>
+        </Select>
+      </label>
 
       {loading ? (
         <div className="bento-tile py-10 text-center text-sm text-muted-foreground">Loading media...</div>
@@ -209,10 +236,11 @@ export default function AdminMediaPage() {
                 {m.thumbPath && (
                   <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl border border-border bg-muted">
                     <Image
-                      src={m.thumbPath}
+                      src={`/api/admin/media/preview/${m.id}`}
                       alt={m.altTextUz}
                       fill
                       sizes="360px"
+                      unoptimized
                       className="object-cover"
                     />
                   </div>
@@ -239,21 +267,49 @@ export default function AdminMediaPage() {
                     {m.licenseName}
                   </a>
                 </p>
+                <a href={m.sourceUrl} className="break-words text-xs underline">{m.title || 'Original source page'}</a>
+                {m.permissionNote && <p className="text-xs text-muted-foreground">{m.permissionNote}</p>}
               </div>
-              <div className="flex gap-2">
-                <Button size="sm" variant="outline" className="flex-1" onClick={() => toggleStatus(m.id, 'APPROVE')}>
+              <div className="flex flex-wrap gap-2">
+                {!m.approved && <Button size="sm" variant="outline" onClick={() => updatePhoto(m.id, 'APPROVE')}>
                   <CheckCircle2 className="h-3.5 w-3.5 text-emerald-600" />
                   Approve
-                </Button>
-                <Button size="sm" variant="outline" className="flex-1" onClick={() => toggleStatus(m.id, 'HIDE')}>
+                </Button>}
+                {m.status !== 'REJECTED' && <Button size="sm" variant="outline" onClick={() => updatePhoto(m.id, 'HIDE')}>
                   <EyeOff className="h-3.5 w-3.5 text-amber-600" />
-                  Hide
-                </Button>
+                  {m.approved ? 'Take down' : 'Reject'}
+                </Button>}
+                {m.approved && m.kind === 'PHOTO' && (
+                  m.isPrimary ? <span className="self-center text-xs">Primary photo</span> : <>
+                    <Button size="sm" variant="outline" onClick={() => updatePhoto(m.id, 'PRIMARY')}>Set primary</Button>
+                    <Button size="sm" variant="outline" onClick={() => updatePhoto(m.id, 'MOVE_UP')}>Move earlier</Button>
+                    <Button size="sm" variant="outline" onClick={() => updatePhoto(m.id, 'MOVE_DOWN')}>Move later</Button>
+                  </>
+                )}
               </div>
+              <details className="text-sm">
+                <summary className="cursor-pointer">Edit photo description</summary>
+                <form className="mt-2 grid gap-2" onSubmit={(event) => {
+                  event.preventDefault();
+                  const values = new FormData(event.currentTarget);
+                  void updatePhoto(m.id, 'EDIT', Object.fromEntries(Array.from(values, ([key, value]) => [key, String(value)])));
+                }}>
+                  <label>Title<Input name="title" defaultValue={m.title ?? m.caption ?? m.altTextEn} required /></label>
+                  <label>UZ<Input name="altTextUz" defaultValue={m.altTextUz} required /></label>
+                  <label>RU<Input name="altTextRu" defaultValue={m.altTextRu} required /></label>
+                  <label>EN<Input name="altTextEn" defaultValue={m.altTextEn} required /></label>
+                  <Button type="submit" size="sm" variant="outline">Save description</Button>
+                </form>
+              </details>
             </div>
           ))}
         </div>
       )}
+      {!loading && nextCursor && <Button type="button" variant="outline" onClick={async () => {
+        const result = await fetch(`/api/admin/media?status=${status}&cursor=${encodeURIComponent(nextCursor)}`).then((response) => response.json());
+        if (Array.isArray(result.items)) setItems((previous) => [...previous, ...result.items]);
+        setNextCursor(result.nextCursor ?? null);
+      }}>Load more</Button>}
     </div>
   );
 }

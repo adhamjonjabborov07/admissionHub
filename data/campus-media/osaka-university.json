@@ -1,0 +1,42 @@
+[
+  {
+    "assetKey": "osaka-university/ccfa1f7ee49c99c0",
+    "title": "Ishibashi gate",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ishibashi_gate.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Ishibashi_gate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "authorCredit": "Masayuki (Yuki) Kawagishi",
+    "licenseName": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "attributionRequired": true,
+    "retrievedAt": "2026-12-10",
+    "altTextEn": "Campus building — University of Osaka (Osaka University)",
+    "altTextUz": "Kampus binosi — Osaka Universiteti (University of Osaka)",
+    "altTextRu": "Здание кампуса — Осакский университет (University of Osaka)",
+    "caption": "Ishibashi gate",
+    "approved": false,
+    "width": 1600,
+    "height": 1200,
+    "blurDataURL": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAAAQBQCdASoYABIAPwFssFErJaSisBgIAWAgCWMAnTOTgP1x/LSyw9fvKwBBpQeDggfAAP01wdCFWQNqw3v7EOLx3grR7j/PuyynXV4Ix9n7K6Hk2Tsa0DL4D5MN5S0oQ8wdtE9ZRl6nDebO9svj21aNFUgE9f5I6k73LcoHPx5MQ9etOcER1rYsEUl4V2PWSpUSWdiT5BGuHzKKVQTkx8AA",
+    "hash": "0000011110011011010010110010111000111110010011110000111111010110"
+  },
+  {
+    "assetKey": "osaka-university/0a5466e67051c18b",
+    "title": "Suita campus Osaka",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suita_campus_Osaka.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Suita_campus_Osaka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "authorCredit": "Ganesh0909",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attributionRequired": true,
+    "retrievedAt": "2026-12-10",
+    "altTextEn": "Campus photograph — University of Osaka (Osaka University)",
+    "altTextUz": "Kampus surati — Osaka Universiteti (University of Osaka)",
+    "altTextRu": "Фотография кампуса — Осакский университет (University of Osaka)",
+    "caption": "Suita campus Osaka",
+    "approved": false,
+    "width": 1600,
+    "height": 2133,
+    "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwBQCdASoYACAAPwFws1GrJiSiqAqpYCAJZwDIXGlf48alrMn2yUN6gBQrc4Ru9AGSAAD++l4s1h4Pr1aRFN0l7dbwjTbcjU6peWuI2caMbmt8HvdNVwwsbLrRGm+SYAA=",
+    "hash": "0010111100011110000111110001111100111111100111101100110011100000"
+  }
+]

@@ -36,6 +36,7 @@ export async function POST(req: Request) {
           intendedMajors: JSON.stringify(guestProfile.intendedMajors ?? []),
           targetCountries: JSON.stringify(guestProfile.targetCountries ?? []),
           budgetMaxUSD: guestProfile.budgetMaxUSD ?? null,
+          needsScholarship: guestProfile.needsScholarship ?? null,
           achievements: {
             create: (guestProfile.achievements ?? []).map((a) => ({
               type: a.type,

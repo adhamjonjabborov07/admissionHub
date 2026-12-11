@@ -1,6 +1,6 @@
 'use client';
 
-import { useTranslations, useLocale } from 'next-intl';
+import { useTranslations, useLocale } from '@/lib/client-locale';
 import { ShieldCheck, ShieldAlert, Clock } from 'lucide-react';
 import { isDataStale, formatDateShort, cn } from '@/lib/utils';
 
@@ -23,7 +23,7 @@ export function DataStatusBadge({
   return (
     <div className={cn('inline-flex flex-wrap items-center gap-1.5', className)}>
       {verified ? (
-        <span className="inline-flex items-center gap-1 rounded-full border border-emerald-300 bg-emerald-50 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-800 dark:border-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-200">
+        <span data-motion="sweep" className="motion-sweep inline-flex items-center gap-1 rounded-full border border-emerald-300 bg-emerald-50 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-800 dark:border-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-200">
           <ShieldCheck className="h-3 w-3 shrink-0" strokeWidth={1.5} aria-hidden="true" />
           <span>{t('verifiedBadge')}</span>
         </span>

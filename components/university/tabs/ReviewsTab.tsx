@@ -2,7 +2,7 @@
 
 import * as React from 'react';
 import Link from 'next/link';
-import { useSession } from 'next-auth/react';
+import { useSession } from '@/lib/session-client';
 import { Flag, MessageSquare, ShieldCheck, Star, ThumbsUp } from 'lucide-react';
 import type { UniversityReviewSummary } from '@/lib/types';
 import { formatDateShort } from '@/lib/utils';

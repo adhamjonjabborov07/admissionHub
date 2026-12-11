@@ -1,6 +1,5 @@
 'use client';
 
-import * as React from 'react';
 import { cn } from '@/lib/utils';
 
 const PALETTE_SWATCHES = [
@@ -39,7 +38,6 @@ function getSwatchIndex(slug: string): number {
 export function UniversityAvatar({
   slug,
   name,
-  logoUrl,
   size = 'md',
   className,
 }: {
@@ -49,36 +47,12 @@ export function UniversityAvatar({
   size?: 'sm' | 'md' | 'lg';
   className?: string;
 }) {
-  const [imgError, setImgError] = React.useState(false);
-
   const sizeClasses =
     size === 'lg'
       ? 'h-14 w-14 rounded-2xl text-base'
       : size === 'sm'
       ? 'h-9 w-9 rounded-xl text-xs'
       : 'h-11 w-11 rounded-2xl text-sm';
-
-  if (logoUrl && !imgError) {
-    return (
-      <div
-        className={cn(
-          'flex shrink-0 items-center justify-center overflow-hidden border border-border bg-background p-1',
-          sizeClasses,
-          className
-        )}
-      >
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={logoUrl}
-          alt={name}
-          loading="lazy"
-          decoding="async"
-          onError={() => setImgError(true)}
-          className="h-full w-full object-contain"
-        />
-      </div>
-    );
-  }
 
   const initials = getInitials(name);
   const swatch = PALETTE_SWATCHES[getSwatchIndex(slug)];

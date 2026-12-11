@@ -15,8 +15,7 @@ interface CalculatorPageProps {
 }
 
 export default async function CalculatorPage({ searchParams }: CalculatorPageProps) {
-  const sp = await searchParams;
-  const all = await getCompactUniversityIndex();
+  const [sp, all] = await Promise.all([searchParams, getCompactUniversityIndex()]);
   const uniParam = typeof sp.uni === 'string' ? sp.uni : '';
   const requestedSlugs = uniParam
     .split(',')

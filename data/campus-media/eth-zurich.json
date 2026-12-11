@@ -1,0 +1,42 @@
+[
+  {
+    "assetKey": "eth-zurich/a929129ba14c87c8",
+    "title": "Zürich ETH, Federal Institute of Technology Building (Ank Kumar) 09",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_ETH,_Federal_Institute_of_Technology_Building_(Ank_Kumar)_09.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Z%C3%BCrich_ETH%2C_Federal_Institute_of_Technology_Building_%28Ank_Kumar%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "authorCredit": "Ank Kumar",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attributionRequired": true,
+    "retrievedAt": "2026-12-10",
+    "altTextEn": "Campus building — ETH Zurich",
+    "altTextUz": "Kampus binosi — ETH Syurix (ETH Zurich)",
+    "altTextRu": "Здание кампуса — ETH Цюрих (ETH Zurich)",
+    "caption": "Zürich ETH, Federal Institute of Technology Building (Ank Kumar) 09",
+    "approved": false,
+    "width": 1600,
+    "height": 2133,
+    "blurDataURL": "data:image/webp;base64,UklGRvgAAABXRUJQVlA4IOwAAACwBQCdASoYACAAPwFsrE6rJiQiMAgBYCAJQBfJO4Fwnt9GWBUltD+J1xyPW0zeE6DlyCI83wAA/c60JLuxshJBTa275udc1hrD5O1MFhWmmOz5aoa+GU6Zc6wzRzK8guUG7VPQTf+Go8B5sSYPV/w5+mh2bZzYy1GbPqzpqqwzL+M4I2lCMDvEj/3ps7IX6YMafRHLSploXfWPYfOrcMoWVRx3koeWAPR1ywKuHTQ+XTlycYVWwGJQAQXou2H31ZbSMpYz2Zndhq7rIYcfLQzfV/X55A4qAmDwI0eEDkDsM7RyeltvPCafQrgAAA==",
+    "hash": "0001000000110000100011101000111010110110011100100001100100000001"
+  },
+  {
+    "assetKey": "eth-zurich/4e3d55a0d23d5002",
+    "title": "Cows in front of the campus ETH Hönggerberg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cows_in_front_of_the_campus_ETH_H%C3%B6nggerberg.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Cows_in_front_of_the_campus_ETH_H%C3%B6nggerberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "authorCredit": "Jean Schmitt",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attributionRequired": true,
+    "retrievedAt": "2026-12-10",
+    "altTextEn": "Campus photograph — ETH Zurich",
+    "altTextUz": "Kampus surati — ETH Syurix (ETH Zurich)",
+    "altTextRu": "Фотография кампуса — ETH Цюрих (ETH Zurich)",
+    "caption": "Cows in front of the campus ETH Hönggerberg",
+    "approved": false,
+    "width": 1600,
+    "height": 1068,
+    "blurDataURL": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAAAwBACdASoYABAAPwFqrE8rJiQiMAgBYCAJbACdMoMjbEo7ysz37Igih0YA/t+lf1HvVsw8jvm/i46A0t5a/vpjqPmR/aVQ/puTJd+B0eWD9gPZD9Ye13fRh4K+bDZV/3jxcgXDdUeHXCXAol2Awo4C3FLtGEwQWS7BQrq5KFj+29HmAjosZsKzn46jCcpOgAA=",
+    "hash": "1100111110110010011101011001011110011111001001010011111000001110"
+  }
+]

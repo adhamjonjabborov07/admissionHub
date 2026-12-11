@@ -1,6 +1,6 @@
 'use client';
 
-import { useTranslations } from 'next-intl';
+import { useTranslations } from '@/lib/client-locale';
 import { CheckCircle2, AlertCircle, XCircle, HelpCircle } from 'lucide-react';
 import type { OverallFit } from '@/lib/fit';
 import { cn } from '@/lib/utils';
@@ -48,6 +48,7 @@ export function FitBadge({
 
   return (
     <span
+      data-motion-state={fit}
       className={cn(
         'inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px] font-semibold uppercase tracking-[0.05em]',
         classes,

@@ -65,9 +65,9 @@ const config: Config = {
         "3xl": "1.5rem",
       },
       fontFamily: {
-        display: ["var(--font-inter-tight)", "var(--font-inter)", "sans-serif"],
+        display: ["var(--font-inter)", "sans-serif"],
         sans: ["var(--font-inter)", "sans-serif"],
-        mono: ["var(--font-jetbrains-mono)", "monospace"],
+        mono: ["ui-monospace", "SFMono-Regular", "Consolas", "monospace"],
       },
       letterSpacing: {
         tight: "-0.025em",

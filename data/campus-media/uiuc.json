@@ -1,0 +1,42 @@
+[
+  {
+    "assetKey": "uiuc/431dd517ae884c91",
+    "title": "UIUC Illini Union and Main Quad",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:UIUC_Illini_Union_and_Main_Quad.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/UIUC_Illini_Union_and_Main_Quad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "authorCredit": "Daniel Schwen",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attributionRequired": true,
+    "retrievedAt": "2026-12-10",
+    "altTextEn": "Campus grounds — University of Illinois Urbana-Champaign (UIUC)",
+    "altTextUz": "Kampus hududi — Illinoys Universiteti Urbana-Shampeyn (UIUC)",
+    "altTextRu": "Территория кампуса — Университет Иллинойса в Урбане-Шампейне (UIUC)",
+    "caption": "UIUC Illini Union and Main Quad",
+    "approved": false,
+    "width": 1600,
+    "height": 565,
+    "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAACwAwCdASoYAAgAPwFqrU6rJiQiMAgBYCAJQBOgA8fbGTw2XMfiAAD9vuRWKnekNlcxbQMNB8N3lR5QHV6bQGJAKIrMGa20buX/lc7e64kpROCWt0idYj/2d4FWbIEsuAAAAA==",
+    "hash": "0001001100000111001101110111101101001111000010110000110100011110"
+  },
+  {
+    "assetKey": "uiuc/70f0c5332eedff5b",
+    "title": "Grainger Library and Campus Instructional Facility (UIUC)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grainger_Library_and_Campus_Instructional_Facility_(UIUC).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Grainger_Library_and_Campus_Instructional_Facility_%28UIUC%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "authorCredit": "Robert Barthell",
+    "licenseName": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "attributionRequired": true,
+    "retrievedAt": "2026-12-10",
+    "altTextEn": "Campus library — University of Illinois Urbana-Champaign (UIUC)",
+    "altTextUz": "Kampus kutubxonasi — Illinoys Universiteti Urbana-Shampeyn (UIUC)",
+    "altTextRu": "Библиотека кампуса — Университет Иллинойса в Урбане-Шампейне (UIUC)",
+    "caption": "Grainger Library and Campus Instructional Facility (UIUC)",
+    "approved": false,
+    "width": 1600,
+    "height": 1200,
+    "blurDataURL": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAADwBACdASoYABIAPwFqrVErJaQisBgIAWAgCWYAwoALei7VSLCXZ9yAVhZHUlZ9+IAAyqEKvfLztt8olWQWPdhj+dF01+rwX+SLpIoN/2ZtZuOfEnPk/y8hv578SZF7g+h3mpud+HoMlFRM7N25QOkz9JEDGUTl/3+SPJa7ng8MiQSfXHrN+a7GJMAAAA==",
+    "hash": "1111100011101100101100001001000100001001000000010000000010000001"
+  }
+]

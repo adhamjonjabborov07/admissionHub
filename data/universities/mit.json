@@ -31,6 +31,17 @@
   "acceptanceRatePercent": 4.6,
   "worldRankingNote": "QS 2027 #1",
   "languageOfInstruction": "English",
+  "scholarships": [
+    {
+      "name": "MIT Scholarship",
+      "coverageType": "NEED_BASED",
+      "coverageText": "A grant toward the difference between the cost of attendance and the family's financial responsibility.",
+      "eligibilityText": "Awarded on financial need. Students who apply for financial aid and complete the CSS Profile are automatically considered.",
+      "criteria": { "requiresFinancialNeed": true, "requiresSeparateApplication": true },
+      "sourceUrl": "https://sfs.mit.edu/undergraduate-students/types-of-aid/mit-scholarships-grants/",
+      "lastVerifiedAt": "2026-12-10"
+    }
+  ],
   "scholarshipsText": "Need-blind & full-need for international students. 2026/2027 tuition $66,720 (2025/2026: $64,310). Families with income under $200,000 attend tuition-free; under $100,000 zero parent contribution.",
   "financialAidAvailable": true,
   "academicYear": "2026/2027",
@@ -38,6 +49,13 @@
   "lastVerifiedAt": "2026-12-02T00:00:00.000Z",
   "dataStatus": "VERIFIED",
   "fieldGroupsMeta": {
+    "acceptanceRate": {
+      "status": "VERIFIED",
+      "sourceUrl": "https://mitadmissions.org/apply/process/stats/",
+      "retrievedAt": "2026-12-10",
+      "academicYear": "2029",
+      "evidenceNote": "Class of 2029. MIT publishes that 4.6% of first-year applicants were admitted."
+    },
     "requirements": {
       "status": "VERIFIED",
       "sourceUrl": "https://mitadmissions.org/apply/firstyear/tests-scores/",

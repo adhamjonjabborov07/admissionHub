@@ -2,7 +2,7 @@
 
 import * as React from 'react';
 import Link from 'next/link';
-import { useLocale, useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from '@/lib/client-locale';
 import { Scale, X, ExternalLink } from 'lucide-react';
 import type { CompactUniversityIndexItem } from '@/lib/types';
 import {
@@ -15,11 +15,16 @@ import { useUserState } from '@/components/layout/Providers';
 import { Select } from '@/components/ui/select';
 import { EmptyState } from '@/components/ui/empty-state';
 import { DataStatusBadge } from '@/components/university/DataStatusBadge';
+import { localized } from '@/lib/localized';
+import { loadCatalog } from '@/lib/client-catalog';
+import type { ScholarshipEntry } from '@/lib/scholarship';
 
 export function CompareClient({
-  universities,
+  universities: initialUniversities,
+  scholarships,
 }: {
   universities: CompactUniversityIndexItem[];
+  scholarships: Array<ScholarshipEntry & { university: { slug: string } }>;
 }) {
   const t = useTranslations('compare');
   const tCommon = useTranslations('common');
@@ -27,6 +32,12 @@ export function CompareClient({
   const locale = useLocale() as 'uz' | 'ru' | 'en';
   const { compareSlugs, setCompareSlugs } = useUserState();
   const [highlightDiff, setHighlightDiff] = React.useState(true);
+  const [universities, setUniversities] = React.useState(initialUniversities);
+  const ensureCatalog = React.useCallback(() => {
+    loadCatalog().then(({ items }) => React.startTransition(() => setUniversities(items))).catch(() => {});
+  }, []);
+  React.useEffect(() => { if (compareSlugs.length) ensureCatalog(); }, [compareSlugs.length, ensureCatalog]);
+  const copy = (uz: string, ru: string, en: string) => localized(locale, uz, ru, en);
 
   const selected = React.useMemo(
     () =>
@@ -48,6 +59,7 @@ export function CompareClient({
   const rows: Array<{
     label: string;
     getValue: (u: CompactUniversityIndexItem) => string;
+    getSource?: (u: CompactUniversityIndexItem) => string | null | undefined;
   }> = [
     { label: tUni('country'), getValue: (u) => `${u.city}, ${u.country}` },
     {
@@ -92,14 +104,16 @@ export function CompareClient({
     },
     {
       label: tUni('acceptanceRate'),
-      getValue: (u) =>
-        u.acceptanceRatePercent !== null
-          ? `${u.acceptanceRatePercent}%`
-          : tCommon('unverifiedShort'),
+      getValue: (u) => u.acceptanceRate
+        ? `${u.acceptanceRate.percent}% · ${u.acceptanceRate.academicYear}`
+        : copy('Qabul foizi e’lon qilinmagan', 'Доля принятых не опубликована', 'Acceptance rate unpublished'),
+      getSource: (u) => u.acceptanceRate?.sourceUrl,
     },
     {
-      label: tCommon('freeOrGrant'),
-      getValue: (u) => (u.financialAidAvailable ? tCommon('yes') : tCommon('no')),
+      label: copy('Grantlar', 'Стипендии', 'Scholarships'),
+      getValue: (u) => scholarships.filter((award) => award.university.slug === u.slug)
+        .map((award) => `${award.name} · ${award.coverageText}`).join(' / ') || tCommon('unverifiedShort'),
+      getSource: (u) => scholarships.find((award) => award.university.slug === u.slug)?.sourceUrl,
     },
     {
       label: tUni('nextDeadline'),
@@ -141,6 +155,8 @@ export function CompareClient({
               <Select
                 aria-label={t('addUniversity')}
                 value=""
+                onFocus={ensureCatalog}
+                onPointerEnter={ensureCatalog}
                 onChange={(e) => addSlug(e.target.value)}
               >
                 <option value="">+ {t('addUniversity')}</option>
@@ -223,7 +239,9 @@ export function CompareClient({
                         key={selected[idx].id}
                         className="px-4 py-3 font-mono text-xs font-semibold text-foreground"
                       >
-                        {val}
+                        {row.getSource?.(selected[idx])
+                          ? <a className="underline underline-offset-4" href={row.getSource(selected[idx]) ?? undefined}>{val}</a>
+                          : val}
                       </td>
                     ))}
                   </tr>

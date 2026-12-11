@@ -1,6 +1,10 @@
 .next/
 node_modules/
+.lighthouseci/
+.local/
+prisma/schema.postgresql.prisma
 .env
 .env.*
 !.env.example
 *.tsbuildinfo
+prisma/dev.db

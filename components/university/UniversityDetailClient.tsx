@@ -3,8 +3,8 @@
 import * as React from 'react';
 import Link from 'next/link';
 import dynamic from 'next/dynamic';
-import { useSession } from 'next-auth/react';
-import { useLocale, useTranslations } from 'next-intl';
+import { useSession } from '@/lib/session-client';
+import { useLocale, useTranslations } from '@/lib/client-locale';
 import {
   Bookmark,
   Scale,
@@ -30,6 +30,7 @@ import {
   loadGuestChecklist,
   saveGuestChecklist,
   type GuestChecklistEntry,
+  recordRecentUniversity,
 } from '@/lib/guest-storage';
 import {
   daysUntil,
@@ -109,9 +110,11 @@ const TAB_ITEMS: Array<{ key: DetailTabKey; label: string }> = [
 export function UniversityDetailClient({
   university,
   initialTab = 'overview',
+  keyFacts,
 }: {
   university: UniversitySummary;
   initialTab?: DetailTabKey;
+  keyFacts?: React.ReactNode;
 }) {
   const locale = useLocale() as 'uz' | 'ru' | 'en';
   const tCommon = useTranslations('common');
@@ -120,6 +123,7 @@ export function UniversityDetailClient({
   const tFit = useTranslations('fit');
   const { status } = useSession();
   const { profile, savedSlugs, toggleSave, compareSlugs, toggleCompare } = useUserState();
+  React.useEffect(() => { recordRecentUniversity(university.slug); }, [university.slug]);
 
   const [activeTab, setActiveTab] = React.useState<DetailTabKey>(initialTab);
   const [livingEstimate, setLivingEstimate] = React.useState<number>(
@@ -381,6 +385,8 @@ export function UniversityDetailClient({
               <Button
                 size="sm"
                 variant={isSaved ? 'default' : 'outline'}
+                aria-pressed={isSaved}
+                data-motion-state={String(isSaved)}
                 onClick={() => toggleSave(university.id, university.slug)}
               >
                 <Bookmark className={`h-4 w-4 ${isSaved ? 'fill-current' : ''}`} strokeWidth={1.5} />
@@ -389,6 +395,8 @@ export function UniversityDetailClient({
               <Button
                 size="sm"
                 variant={isCompared ? 'default' : 'outline'}
+                aria-pressed={isCompared}
+                data-motion-state={String(isCompared)}
                 onClick={() => toggleCompare(university.slug)}
               >
                 <Scale className="h-4 w-4" strokeWidth={1.5} />
@@ -425,11 +433,12 @@ export function UniversityDetailClient({
         </section>
       </div>
 
+      {keyFacts}
       {/* 9-Tab Sticky Navigation Bar */}
       <div
         role="tablist"
         aria-label="University sections"
-        className="flex gap-1.5 overflow-x-auto rounded-3xl border border-border bg-card p-1.5"
+        className="sticky top-16 z-20 flex gap-1.5 overflow-x-auto rounded-3xl border border-border bg-card p-1.5"
       >
         {TAB_ITEMS.map((tab) => {
           const active = activeTab === tab.key;
@@ -479,11 +488,6 @@ export function UniversityDetailClient({
             <span className="bento-label">MIN GPA (4.0)</span>
             <div className={`font-mono text-3xl font-bold tracking-tight ${req?.minGPA ? 'text-foreground' : 'font-sans text-base font-medium text-muted-foreground'}`}>
               {req?.minGPA ? req.minGPA.toFixed(2) : tCommon('unverifiedShort')}
-            </div>
-            <div className="text-xs text-muted-foreground">
-              {university.acceptanceRatePercent !== null
-                ? `Qabul darajasi: ${university.acceptanceRatePercent}%`
-                : `Qabul darajasi: ${tCommon('unverifiedShort')}`}
             </div>
           </section>
 
@@ -899,6 +903,8 @@ export function UniversityDetailClient({
           <CampusLifeTab
             campusLife={university.campusLife}
             fallbackSourceUrl={university.sourceUrl}
+            photos={university.media}
+            locale={locale}
           />
           <SourceBox
             sourceUrl={university.campusLife?.sourceUrl ?? university.sourceUrl}
@@ -930,7 +936,7 @@ export function UniversityDetailClient({
           <GalleryTab
             slug={university.slug}
             name={name}
-            logoUrl={university.logoUrl}
+            website={university.campusLife?.sourceUrl ?? university.website}
             media={university.media ?? []}
             locale={locale}
           />

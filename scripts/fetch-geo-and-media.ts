@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
+import { createCampusThumbnail } from '../lib/media-thumbnail';
 
 const DATA_DIR = path.join(process.cwd(), 'data', 'universities');
 const MEDIA_ROOT = path.join(process.cwd(), 'public', 'media', 'universities');
@@ -129,7 +130,7 @@ async function fetchCommonsPhoto(slug: string, nameEn: string, city: string) {
 
       await sharp(buf).resize({ width: 1280, withoutEnlargement: true }).webp({ quality: 82 }).toFile(path.join(outDir, fullFile));
       await sharp(buf).resize({ width: 800, withoutEnlargement: true }).webp({ quality: 80 }).toFile(path.join(outDir, cardFile));
-      await sharp(buf).resize({ width: 400, withoutEnlargement: true }).webp({ quality: 78 }).toFile(path.join(outDir, thumbFile));
+      fs.writeFileSync(path.join(outDir, thumbFile), await createCampusThumbnail(buf));
 
       return {
         kind: 'PHOTO' as const,

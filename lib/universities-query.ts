@@ -1,6 +1,7 @@
 import { unstable_cache } from 'next/cache';
 import { cache } from 'react';
 import { prisma } from './db';
+import { factEvidence, publishedAcceptance } from './catalog-evidence';
 import { estimateReadingMinutes } from './moderation';
 import type {
   CompactUniversityIndexItem,
@@ -400,6 +401,20 @@ export const getCompactUniversityIndex = unstable_cache(
         sourceUrl: true,
         lastVerifiedAt: true,
         dataStatus: true,
+        fieldGroupsMeta: true,
+        studentsCount: true,
+        _count: { select: { scholarships: true } },
+        media: {
+          where: {
+            approved: true, status: 'APPROVED', kind: 'PHOTO',
+            OR: [{ thumbPath: { startsWith: '/media/' } }, { assetKey: { not: null } }],
+            licenseName: { not: '' }, licenseUrl: { startsWith: 'https://' }, authorCredit: { not: '' },
+          },
+          orderBy: [{ isPrimary: 'desc' }, { sortOrder: 'asc' }, { id: 'asc' }],
+          take: 1,
+          select: { thumbPath: true, sourceUrl: true, authorCredit: true, licenseName: true, licenseUrl: true,
+            title: true, assetKey: true, width: true, height: true, blurDataURL: true },
+        },
         requirement: {
           select: {
             minIELTS: true,
@@ -421,11 +436,10 @@ export const getCompactUniversityIndex = unstable_cache(
           },
         },
         deadlines: {
+          where: { closesAt: { gte: new Date() }, sourceUrl: { startsWith: 'https://' } },
           orderBy: { closesAt: 'asc' },
-          select: {
-            roundName: true,
-            closesAt: true,
-          },
+          take: 1,
+          select: { roundName: true, closesAt: true },
         },
         scoreRules: {
           select: {
@@ -445,7 +459,14 @@ export const getCompactUniversityIndex = unstable_cache(
 
     const nowMs = Date.now();
     return rows.map((u) => {
-      const upcoming = u.deadlines.find((d) => d.closesAt.getTime() >= nowMs) ?? u.deadlines[0] ?? null;
+      const upcoming = u.deadlines.find((d) => d.closesAt.getTime() >= nowMs) ?? null;
+      const groups = safeParseJsonRecord(u.fieldGroupsMeta);
+      const facts = Object.fromEntries(Object.keys(groups).flatMap((key) => {
+        const evidence = factEvidence(groups, key);
+        return evidence ? [[key, evidence]] : [];
+      }));
+      const acceptanceRate = publishedAcceptance(u.acceptanceRatePercent, groups, u.website);
+      const photo = u.media[0];
       const majorCategories = Array.from(
         new Set(u.programs.map((p) => p.majorCategory).filter(Boolean))
       );
@@ -475,7 +496,17 @@ export const getCompactUniversityIndex = unstable_cache(
         applicationFeeUSDAcademicYear: u.applicationFeeUSDAcademicYear,
         applicationFeeUZS: u.applicationFeeUZS,
         applicationFeeUZSAcademicYear: u.applicationFeeUZSAcademicYear,
-        acceptanceRatePercent: u.acceptanceRatePercent,
+        acceptanceRatePercent: acceptanceRate?.percent ?? null,
+        acceptanceRate,
+        studentsCount: u.studentsCount,
+        scholarshipsCount: u._count.scholarships,
+        facts,
+        thumbnail: photo?.thumbPath ? {
+          path: photo.thumbPath, credit: photo.authorCredit, licenseName: photo.licenseName,
+          licenseUrl: photo.licenseUrl, sourceUrl: photo.sourceUrl,
+          ...(photo.title ? { title: photo.title } : {}),
+          ...(photo.assetKey ? { assetKey: photo.assetKey, width: photo.width, height: photo.height, blurDataURL: photo.blurDataURL } : {}),
+        } : null,
         languageOfInstruction: u.languageOfInstruction,
         financialAidAvailable: u.financialAidAvailable,
         sourceUrl: u.sourceUrl,
@@ -497,7 +528,7 @@ export const getCompactUniversityIndex = unstable_cache(
       };
     });
   },
-  ['universities-compact-index-v2'],
+  ['universities-compact-index-v3'],
   { tags: ['universities'], revalidate: 3600 }
 );
 
@@ -624,7 +655,7 @@ export const getUniversityBySlug = cache(async (slug: string): Promise<Universit
           location: true,
           media: {
             where: { approved: true, status: 'APPROVED' },
-            orderBy: { createdAt: 'asc' },
+            orderBy: [{ isPrimary: 'desc' }, { sortOrder: 'asc' }, { createdAt: 'asc' }],
           },
           essayPrompts: { orderBy: { createdAt: 'asc' } },
           essaySamples: { orderBy: { createdAt: 'asc' } },

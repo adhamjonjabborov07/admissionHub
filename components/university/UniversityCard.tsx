@@ -2,10 +2,13 @@
 
 import * as React from 'react';
 import Link from 'next/link';
-import { useLocale, useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from '@/lib/client-locale';
 import { Bookmark, Scale, MapPin, ExternalLink, Award, ArrowUpRight } from 'lucide-react';
 import type { CompactUniversityIndexItem, UniversitySummary } from '@/lib/types';
-import { calculateFitForItem } from '@/lib/compact-fit';
+import { calculateFitForItem, getDisplayTuitionUSD } from '@/lib/compact-fit';
+import { localized } from '@/lib/localized';
+import { UniversityFacts } from '@/components/catalog/UniversityFacts';
+import { CampusPhoto } from './CampusPhoto';
 import {
   formatDateShort,
   formatTuitionLines,
@@ -50,6 +53,12 @@ export const UniversityCard = React.memo(function UniversityCard({
   const fit = profile ? calculateFitForItem(profile, university) : null;
   const tuitionLines = formatTuitionLines(university);
   const reqs = getReqs(university);
+  const [factsOpen, setFactsOpen] = React.useState(false);
+  const compact = 'thumbnail' in university ? university : null;
+  const copy = (uz: string, ru: string, en: string) => localized(locale, uz, ru, en);
+  const estimatedTuition = getDisplayTuitionUSD(university);
+  const budgetDelta = profile?.budgetMaxUSD != null && estimatedTuition != null
+    ? estimatedTuition - profile.budgetMaxUSD : null;
 
   const examLabel = reqs.minDTM
     ? tUni('minDtm')
@@ -68,6 +77,7 @@ export const UniversityCard = React.memo(function UniversityCard({
   return (
     <article className="bento-tile bento-tile-hover group flex flex-col justify-between gap-4 [content-visibility:auto] [contain-intrinsic-size:1px_340px]">
       <div className="space-y-4">
+        {compact && <CampusPhoto photo={compact.thumbnail} name={name} photoLabel={copy(`${name} kampusi`, `Кампус ${name}`, `${name} campus`)} href={`/universities/${university.slug}`} />}
         <div className="flex flex-wrap items-start justify-between gap-2">
           <DataStatusBadge
             dataStatus={university.dataStatus}
@@ -131,7 +141,10 @@ export const UniversityCard = React.memo(function UniversityCard({
           </div>
         </div>
 
-        <dl className="grid grid-cols-2 gap-3 rounded-2xl border border-border bg-background p-3.5">
+        {compact ? <details onToggle={(event) => setFactsOpen(event.currentTarget.open)} className="rounded-2xl border bg-background p-3">
+          <summary className="cursor-pointer text-xs font-semibold">{copy('Barcha asosiy ma’lumotlar', 'Все основные сведения', 'All key facts')} · {copy('Grantlar', 'Стипендии', 'Scholarships')} {compact.scholarshipsCount || '—'}</summary>
+          {factsOpen && <div className="mt-3"><UniversityFacts university={compact} locale={locale} /></div>}
+        </details> : <dl className="grid grid-cols-2 gap-3 rounded-2xl border border-border bg-background p-3.5">
           <div>
             <dt className="bento-label">{tUni('tuition')}</dt>
             <dd className="mt-1 font-mono text-sm font-bold text-foreground">
@@ -165,7 +178,22 @@ export const UniversityCard = React.memo(function UniversityCard({
               )}
             </dd>
           </div>
-        </dl>
+        </dl>}
+        {compact && <p className="text-xs font-semibold">
+          {tuitionLines[0]?.value ?? tCommon('unverifiedShort')} · {examValue ?? tCommon('unverifiedShort')}
+          {compact.acceptanceRate && ` · ${tUni('acceptanceRate')} ${compact.acceptanceRate.percent}%`}
+        </p>}
+        {profile && (
+          <ul className="flex flex-wrap gap-1.5 text-xs">
+            {budgetDelta !== null && <li className="rounded-lg border px-2 py-1">
+              {budgetDelta <= 0 ? copy('Byudjet ichida', 'В рамках бюджета', 'Within budget') : copy('Byudjetdan yuqori', 'Выше бюджета', 'Over budget')}
+              {' · '}${Math.abs(budgetDelta).toLocaleString(locale)}
+            </li>}
+            {([['IELTS', profile.ieltsOverall, reqs.minIELTS], ['SAT', profile.satTotal, reqs.minSAT]] as const)
+              .filter(([, score, minimum]) => score != null && minimum != null)
+              .map(([test, score, minimum]) => <li className="rounded-lg border px-2 py-1" key={test}>{test} {score! >= minimum! ? '✓' : `−${Number((minimum! - score!).toFixed(2))}`}</li>)}
+          </ul>
+        )}
       </div>
 
       <div className="space-y-3 border-t border-border pt-3.5">
@@ -198,6 +226,7 @@ export const UniversityCard = React.memo(function UniversityCard({
             onClick={() => toggleSave(university.id, university.slug)}
             aria-label={isSaved ? tCommon('saved') : tCommon('save')}
             aria-pressed={isSaved}
+            data-motion-state={String(isSaved)}
             className={`flex h-11 w-11 items-center justify-center rounded-2xl border transition-all active:scale-95 ${
               isSaved
                 ? 'border-primary bg-primary text-primary-foreground'
@@ -212,6 +241,7 @@ export const UniversityCard = React.memo(function UniversityCard({
             onClick={() => toggleCompare(university.slug)}
             aria-label={isCompared ? tCommon('compared') : tCommon('compare')}
             aria-pressed={isCompared}
+            data-motion-state={String(isCompared)}
             className={`flex h-11 w-11 items-center justify-center rounded-2xl border transition-all active:scale-95 ${
               isCompared
                 ? 'border-primary bg-primary text-primary-foreground'

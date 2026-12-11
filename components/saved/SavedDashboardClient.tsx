@@ -2,8 +2,8 @@
 
 import * as React from 'react';
 import Link from 'next/link';
-import { useSession } from 'next-auth/react';
-import { useLocale, useTranslations } from 'next-intl';
+import { useSession } from '@/lib/session-client';
+import { useLocale, useTranslations } from '@/lib/client-locale';
 import { Bookmark, Calendar, CheckSquare, Lightbulb } from 'lucide-react';
 import type { CompactUniversityIndexItem } from '@/lib/types';
 import { calculateFitForItem } from '@/lib/compact-fit';

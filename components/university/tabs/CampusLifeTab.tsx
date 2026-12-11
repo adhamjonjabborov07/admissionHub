@@ -1,19 +1,36 @@
 'use client';
 
-import type { UniversityCampusLifeSummary } from '@/lib/types';
+import type { UniversityCampusLifeSummary, UniversityMediaSummary } from '@/lib/types';
+import { CampusImage, PhotoCredit } from '../CampusImage';
 import { ExternalLink, Home, Shield, Trophy, Users, Utensils, CloudSun, Wallet } from 'lucide-react';
 
 export function CampusLifeTab({
   campusLife,
   fallbackSourceUrl,
+  photos = [],
+  locale = 'uz',
 }: {
   campusLife?: UniversityCampusLifeSummary | null;
   fallbackSourceUrl: string;
+  photos?: UniversityMediaSummary[];
+  locale?: 'uz' | 'ru' | 'en';
 }) {
   const empty = "Ma'lumot yo'q";
 
   return (
     <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {photos.filter((photo) => photo.kind === 'PHOTO' && photo.storagePath).slice(0, 3).map((photo) => (
+        <figure key={photo.id} className="bento-tile">
+          <div data-motion="clip" className="relative aspect-[16/10] overflow-hidden rounded-xl bg-muted">
+            <CampusImage asset={photo} path={photo.cardPath ?? photo.storagePath!}
+              alt={locale === 'ru' ? photo.altTextRu : locale === 'en' ? photo.altTextEn : photo.altTextUz}
+              sizes="(min-width: 1024px) 360px, (min-width: 640px) 45vw, 88vw"
+              className="absolute inset-0 h-full w-full object-cover" />
+          </div>
+          <figcaption className="mt-2"><PhotoCredit title={photo.title ?? photo.caption} author={photo.authorCredit}
+            license={photo.licenseName} licenseUrl={photo.licenseUrl} sourceUrl={photo.sourceUrl} /></figcaption>
+        </figure>
+      ))}
       <section className="bento-tile flex flex-col justify-between gap-2">
         <span className="bento-label flex items-center gap-1.5">
           <Home className="h-3.5 w-3.5 text-primary" strokeWidth={1.5} />

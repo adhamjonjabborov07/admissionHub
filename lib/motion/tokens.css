@@ -1,0 +1,99 @@
+:root {
+  --motion-fast: 150ms;
+  --motion-standard: 250ms;
+  --motion-slow: 400ms;
+  --motion-out: cubic-bezier(.2, .7, .25, 1);
+  --motion-spring: cubic-bezier(.2, .8, .3, 1.22);
+  --motion-settle: cubic-bezier(.22, .65, .25, 1.09);
+}
+
+@keyframes motion-clip { from { clip-path: inset(0 0 8% 0 round 1rem); opacity: .8; } to { clip-path: inset(0 round 1rem); opacity: 1; } }
+@keyframes motion-word { from { transform: translateY(.12em); opacity: .72; } to { transform: translateY(0); opacity: 1; } }
+@keyframes motion-pop { from { transform: scale(.95); opacity: .75; } to { transform: scale(1); opacity: 1; } }
+@keyframes motion-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes motion-sweep { from { transform: translateX(-110%) skewX(-13deg); opacity: .15; } to { transform: translateX(110%) skewX(-13deg); opacity: 0; } }
+@keyframes motion-fade { from { opacity: .85; } to { opacity: 1; } }
+@keyframes motion-caret { 50% { opacity: .2; } }
+@keyframes motion-drift { to { transform: translateY(10px); } }
+
+.motion-count { font-variant-numeric: tabular-nums; display: inline-grid; }
+.motion-count > span { grid-area: 1 / 1; }
+.motion-count > span:first-child { visibility: hidden; }
+[data-motion="clip"].motion-visible { animation: motion-clip var(--motion-slow) var(--motion-out) both; }
+[data-motion="words"].motion-visible > span {
+  animation: motion-word var(--motion-standard) var(--motion-out) both;
+  animation-delay: calc(var(--word-index) * 26ms);
+}
+[data-motion="line"].motion-visible [pathLength="1"] {
+  stroke-dasharray: 1; animation: motion-draw var(--motion-slow) var(--motion-out) both;
+}
+.motion-pop { animation: motion-pop var(--motion-standard) var(--motion-spring); }
+.motion-sweep { isolation: isolate; overflow: hidden; position: relative; }
+.motion-sweep::after {
+  position: absolute; inset: 0; content: ''; pointer-events: none; opacity: 0;
+  background: linear-gradient(100deg, transparent 25%, rgb(255 255 255 / .55), transparent 75%);
+}
+.motion-sweep.motion-visible::after { animation: motion-sweep var(--motion-slow) var(--motion-out) both; }
+.motion-caret { display: inline-block; width: .11em; height: 1em; margin-inline: .2em; background: currentColor; animation: motion-caret var(--motion-slow) steps(1) alternate infinite; }
+@supports not (view-transition-name: campus-photo) {
+  .motion-fade { animation: motion-fade var(--motion-standard) var(--motion-out); }
+}
+
+.motion-hero { position: relative; isolation: isolate; }
+.motion-hero::before {
+  position: absolute; z-index: -1; content: ''; inset: .25rem 0 auto auto; width: 40%; height: 55%;
+  background: radial-gradient(ellipse at 100% 0%, hsl(var(--primary) / .07), transparent 70%);
+  pointer-events: none;
+}
+@supports (animation-timeline: scroll()) {
+  .motion-hero::before { animation: motion-drift linear both; animation-timeline: scroll(root); animation-range: 0 420px; }
+}
+
+.featured-flip-sheet {
+  display: grid;
+  transform-style: preserve-3d;
+  transition: transform var(--motion-standard) var(--motion-out);
+}
+.featured-flip-sheet > * { grid-area: 1 / 1; backface-visibility: hidden; }
+.featured-flip-sheet > [data-featured-back] { transform: rotateY(180deg); }
+[data-featured-card]:has([aria-pressed="true"]) .featured-flip-sheet { transform: rotateY(180deg); }
+[data-featured-card]:has([aria-pressed="true"]) [data-featured-front],
+[data-featured-card]:not(:has([aria-pressed="true"])) [data-featured-back] { visibility: hidden; }
+.featured-controls { display: none; }
+@media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
+  :root:not([data-reduce-motion]) [data-featured] .featured-controls { display: flex; visibility: hidden; min-block-size: 44px; }
+  :root:not([data-reduce-motion]) [data-cylinder-ready] .featured-controls { visibility: visible; }
+  :root:not([data-reduce-motion]) [data-featured] .featured-window { min-block-size: 340px; }
+  :root:not([data-reduce-motion]) [data-cylinder-ready] .featured-window {
+    perspective: 1300px; overflow: clip; touch-action: pan-y; min-block-size: 340px;
+  }
+  :root:not([data-reduce-motion]) [data-cylinder-ready] .featured-track {
+    overflow: visible; position: relative; margin-inline: auto; inline-size: 300px; min-block-size: 320px;
+    transform-style: preserve-3d;
+    transform: translateZ(calc(-1 * var(--cylinder-depth))) rotateY(var(--cylinder-turn, 0deg));
+    transition: transform var(--motion-slow) var(--motion-settle);
+  }
+  :root:not([data-reduce-motion]) [data-cylinder-ready] [data-featured-card] {
+    position: absolute; inset: 0 auto auto 0; inline-size: 300px; backface-visibility: hidden;
+    transform: rotateY(var(--cylinder-angle)) translateZ(var(--cylinder-depth));
+  }
+}
+
+@view-transition { navigation: auto; }
+::view-transition-group(campus-photo) { animation-duration: var(--motion-slow); animation-timing-function: var(--motion-out); }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: var(--motion-standard); }
+:root:not([data-reduce-motion]) [data-shared-photo="active"] { view-transition-name: campus-photo; }
+
+:root[data-reduce-motion] *, :root[data-reduce-motion] *::before, :root[data-reduce-motion] *::after {
+  animation: none !important; transition: none !important; scroll-behavior: auto !important;
+}
+:root[data-reduce-motion] .featured-flip-sheet,
+:root[data-reduce-motion] .featured-flip-sheet > [data-featured-back] { transform: none !important; }
+:root[data-reduce-motion]::view-transition-group(*) { animation: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  [data-motion], [data-motion] > span, .motion-pop, .motion-fade, .motion-caret, .motion-hero::before,
+  .motion-sweep::after { animation: none !important; transition: none !important; }
+  .featured-flip-sheet, .featured-flip-sheet > [data-featured-back] { transform: none !important; transition: none !important; }
+  [data-shared-photo] { view-transition-name: none !important; }
+  ::view-transition-group(*) { animation: none !important; }
+}

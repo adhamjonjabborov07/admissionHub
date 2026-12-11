@@ -1,14 +1,15 @@
 'use client';
 
 import Link from 'next/link';
-import { usePathname } from 'next/navigation';
-import { useTranslations } from 'next-intl';
+import { usePathname, useRouter } from 'next/navigation';
+import { useTranslations } from '@/lib/client-locale';
 import { Home, GraduationCap, Compass, Calculator, Bookmark, User } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
 export function MobileTabBar() {
   const t = useTranslations('nav');
   const pathname = usePathname();
+  const router = useRouter();
 
   const tabs = [
     { href: '/', label: t('home'), icon: Home },
@@ -33,6 +34,9 @@ export function MobileTabBar() {
             <Link
               key={tab.href}
               href={tab.href}
+              prefetch={false}
+              onPointerEnter={(event) => { if (event.pointerType === 'mouse') router.prefetch(tab.href); }}
+              onFocus={() => router.prefetch(tab.href)}
               className={cn(
                 'flex min-h-[56px] flex-col items-center justify-center gap-0.5 px-0.5 py-1.5 text-[10px] font-semibold transition-colors',
                 active

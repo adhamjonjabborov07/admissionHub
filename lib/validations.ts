@@ -54,6 +54,7 @@ export const profileSchema = z.object({
   intendedMajors: z.array(z.string().trim().min(2).max(80)).max(3).optional().default([]),
   targetCountries: z.array(z.string().trim().min(2).max(60)).optional().default([]),
   budgetMaxUSD: z.coerce.number().min(0).max(500000).optional().nullable(),
+  needsScholarship: z.boolean().optional().nullable(),
   achievements: z.array(achievementSchema).optional().default([]),
 });
 

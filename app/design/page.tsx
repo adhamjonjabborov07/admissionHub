@@ -1,4 +1,3 @@
-import { notFound } from 'next/navigation';
 import { GraduationCap, ShieldCheck, Calendar, Award, Globe } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -9,16 +8,14 @@ import { FitBadge } from '@/components/university/FitBadge';
 import { DataStatusBadge } from '@/components/university/DataStatusBadge';
 import { RequirementRow } from '@/components/university/RequirementRow';
 import { Timeline, Stepper } from '@/components/university/Timeline';
+import { CountUp, MotionLine, MotionWords } from '@/components/motion/MotionPrimitives';
+import { AssistantLauncher } from '@/components/motion/AssistantLauncher';
 
 export default function DesignSystemPage() {
-  if (process.env.NODE_ENV === 'production') {
-    notFound();
-  }
-
   return (
     <div className="container mx-auto max-w-7xl space-y-10 px-4 py-10">
       <div className="border-b border-border pb-6">
-        <Badge>Design System · Dev Only</Badge>
+        <Badge>Design System</Badge>
         <h1 className="mt-3 font-display text-4xl font-extrabold tracking-tighter text-foreground">
           Bento + Neo-Swiss System
         </h1>
@@ -27,6 +24,30 @@ export default function DesignSystemPage() {
           Inter + JetBrains Mono, 1px hairline borders, rounded-3xl bento tiles, 1.5px stroke icons.
         </p>
       </div>
+
+      <section className="space-y-4">
+        <h2 className="text-2xl font-bold">Motion</h2>
+        <div className="grid gap-4 sm:grid-cols-2">
+          <div className="bento-tile space-y-4">
+            <h3 className="font-bold"><MotionWords text="Motion in the admissions catalog" /></h3>
+            <div className="font-mono text-3xl"><CountUp value={116} /></div>
+            <MotionLine />
+            <DataStatusBadge dataStatus="VERIFIED" />
+            <Skeleton className="h-8 w-full" />
+            <div data-motion="clip" className="rounded-2xl bg-primary p-5 font-semibold text-primary-foreground">Photo reveal</div>
+          </div>
+          <div className="bento-tile space-y-4">
+            <FitBadge fit="STRONG" className="motion-pop" />
+            <div data-featured-card className="space-y-2">
+              <div className="featured-flip-sheet"><span data-featured-front>Campus photo and name</span><span data-featured-back id="design-flip">IELTS · SAT · GPA</span></div>
+              <button type="button" aria-controls="design-flip" aria-pressed="false" data-featured-flip className="min-h-11 rounded-lg border px-3">Flip card</button>
+            </div>
+            <a className="block underline" href="/#featured-title">Featured carousel and shared photo transition</a>
+            <a className="block underline" href="/settings">Reduce motion settings</a>
+          </div>
+        </div>
+        <AssistantLauncher label="Preview a streamed answer" topics={[['/methodology', 'Where does the data come from?', 'UniPath uses official university pages and published rankings. Each verified admissions fact includes a source link.']]} />
+      </section>
 
       {/* Color & Type Tokens */}
       <section className="space-y-4">

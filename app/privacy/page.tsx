@@ -1,12 +1,21 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { PersonalizationControls } from '@/components/profile/PersonalizationControls';
+import { getLocale } from 'next-intl/server';
+import { localized } from '@/lib/localized';
 
 export const metadata: Metadata = {
   title: 'Maxfiylik siyosati',
 };
 
-export default function PrivacyPage() {
+export default async function PrivacyPage() {
+  const locale = await getLocale();
+  const details = localized(locale,
+    'So‘rovnoma javoblari, taqqoslash ro‘yxati va oxirgi sakkizta ko‘rilgan universitet brauzerda saqlanadi. Ro‘yxatdan o‘tganda mehmon profili, saqlangan universitetlar va hujjat ro‘yxatlari hisobga o‘tadi. Til cookie-faylda, mavzu brauzerda saqlanadi. Reklama trekerlari ishlatilmaydi.',
+    'Ответы анкеты, список сравнения и восемь последних просмотренных университетов хранятся в браузере. При регистрации гостевой профиль, сохранённые университеты и списки документов переносятся в аккаунт. Язык хранится в cookie, тема — в браузере. Рекламные трекеры не используются.',
+    'Quiz answers, the comparison list, and the eight most recently viewed universities stay in this browser. On signup, guest profile answers, saved universities, and checklists merge into your account. We store language in a cookie and theme in your browser. UniPath uses no advertising trackers.'
+  );
   return (
     <div className="container mx-auto max-w-4xl space-y-6 px-4 py-10">
       <div className="border-b border-border pb-6">
@@ -21,6 +30,7 @@ export default function PrivacyPage() {
           <CardTitle>Shaxsiy ma&apos;lumotlaringiz faqat sizga tegishli</CardTitle>
         </CardHeader>
         <CardContent className="space-y-3 text-sm leading-relaxed text-muted-foreground">
+          <p>{details}</p>
           <p>
             Mehmon rejimida kiritilgan barcha ballar, saqlangan universitetlar va hujjatlar ro&apos;yxati
             faqat sizning brauzeringizda (localStorage) saqlanadi va serverga yuborilmaydi.
@@ -46,6 +56,7 @@ export default function PrivacyPage() {
           </p>
         </CardContent>
       </Card>
+      <PersonalizationControls />
     </div>
   );
 }

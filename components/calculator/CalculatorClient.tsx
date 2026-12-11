@@ -1,10 +1,12 @@
 'use client';
 
+import { loadCatalog } from '@/lib/client-catalog';
+
 import * as React from 'react';
 import Link from 'next/link';
 import dynamic from 'next/dynamic';
 import { useSearchParams } from 'next/navigation';
-import { useLocale, useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from '@/lib/client-locale';
 import {
   Sliders,
   Lightbulb,
@@ -14,7 +16,6 @@ import {
   Search,
   ExternalLink,
 } from 'lucide-react';
-import { loadUniversityIndex } from '@/lib/university-index-client';
 import type { CompactUniversityIndexItem } from '@/lib/types';
 import { MAJOR_CATEGORIES } from '@/lib/major-categories';
 import { normalizeGpaTo4, type FitProfileInput } from '@/lib/fit';
@@ -22,6 +23,7 @@ import { calculateFitForItem } from '@/lib/compact-fit';
 import { evaluateUniversityScoreRules } from '@/lib/score-formulas';
 import { getLocalizedField } from '@/lib/utils';
 import { useUserState } from '@/components/layout/Providers';
+import { localized } from '@/lib/localized';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Skeleton } from '@/components/ui/skeleton';
@@ -59,8 +61,12 @@ export function CalculatorClient({
   const ensureFullIndex = React.useCallback(() => {
     if (fullLoadedRef.current) return;
     fullLoadedRef.current = true;
-    loadUniversityIndex()
-      .then((items) => React.startTransition(() => setUniversities(items)))
+    loadCatalog()
+      .then((data) => {
+        if (Array.isArray(data?.items) && data.items.length > 0) {
+          React.startTransition(() => setUniversities(data.items));
+        }
+      })
       .catch(() => {
         fullLoadedRef.current = false;
       });
@@ -83,6 +89,7 @@ export function CalculatorClient({
   const [selectAll, setSelectAll] = React.useState(false);
   const [uniFilterQuery, setUniFilterQuery] = React.useState('');
   const [copiedShare, setCopiedShare] = React.useState(false);
+  const [showChart, setShowChart] = React.useState(false);
 
   const [selectedSlugs, setSelectedSlugs] = React.useState<string[]>(() => {
     if (preselectedParam) {
@@ -504,8 +511,12 @@ export function CalculatorClient({
                 </p>
               ) : null}
             </CardHeader>
-            <CardContent className="h-64">
-              <CalculatorChart data={chartData} />
+            <CardContent className={showChart ? 'h-64' : undefined}>
+              {showChart ? <CalculatorChart data={chartData} /> : (
+                <Button type="button" variant="outline" onClick={() => setShowChart(true)}>
+                  {localized(locale, 'Diagrammani ko‘rish', 'Показать диаграмму', 'Show chart')}
+                </Button>
+              )}
             </CardContent>
           </Card>
         </div>

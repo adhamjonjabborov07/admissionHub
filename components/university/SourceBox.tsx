@@ -1,6 +1,6 @@
 'use client';
 
-import { useLocale, useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from '@/lib/client-locale';
 import { ExternalLink, AlertTriangle, ShieldCheck } from 'lucide-react';
 import { formatDateShort, isDataStale } from '@/lib/utils';
 

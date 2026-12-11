@@ -1,0 +1,42 @@
+[
+  {
+    "assetKey": "caltech/8bfbbe17d4216e24",
+    "title": "Caltech Campus",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caltech_Campus.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Caltech_Campus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "authorCredit": "Boothsift",
+    "licenseName": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attributionRequired": true,
+    "retrievedAt": "2026-12-10",
+    "altTextEn": "Campus photograph — California Institute of Technology (Caltech)",
+    "altTextUz": "Kampus surati — Kaliforniya Texnologiya Instituti (Caltech)",
+    "altTextRu": "Фотография кампуса — Калифорнийский технологический институт (Caltech)",
+    "caption": "Caltech Campus",
+    "approved": false,
+    "width": 1600,
+    "height": 1200,
+    "blurDataURL": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAABQBQCdASoYABIAPwFyslIrJqSiqAqpYCAJZwDE2f6sZ+oqa49rE02PwgB/tkoZjc8p8IAA9m5vAToFD6NEcFEOg6N3p3lTf5khrg9kJQByMNml7of29QE/ziZoVIKcoQGx17XgzfF9Vsuhq+2ailmmXdXr8wbaD0nkk7bm42plIh2vw8bFpbfGtXQ6PQ3RmKEc1+RCdp2Ki2azEHBIQKBL/4M1HhhfCibFF/1tAAA=",
+    "hash": "1001001011000110110000111100011011001010000001110100010101011101"
+  },
+  {
+    "assetKey": "caltech/65d4aaae51ac61fe",
+    "title": "California Institute of Technology, Pasadena, California (14516438274)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:California_Institute_of_Technology,_Pasadena,_California_(14516438274).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/California_Institute_of_Technology%2C_Pasadena%2C_California_%2814516438274%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "authorCredit": "Ken Lund from Reno, Nevada, USA",
+    "licenseName": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attributionRequired": true,
+    "retrievedAt": "2026-12-10",
+    "altTextEn": "Campus photograph — California Institute of Technology (Caltech)",
+    "altTextUz": "Kampus surati — Kaliforniya Texnologiya Instituti (Caltech)",
+    "altTextRu": "Фотография кампуса — Калифорнийский технологический институт (Caltech)",
+    "caption": "California Institute of Technology, Pasadena, California (14516438274)",
+    "approved": false,
+    "width": 1600,
+    "height": 1200,
+    "blurDataURL": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAACwBACdASoYABIAPwForlGrJSQisBgIAWAgCWUALv/ANLrLzQNQ49dUNhu3cpEAAP7v3b2UQzkiecz1ApECyDGQQxAlnLs3DlYmQTxVi0r0qgPScPul/LaamzHg289QsTZNOQNXkJYT2MWI1vb0fLkRUQKscKmtZUG5B4CekdnsnFXtEtPs++D5TORTEdXNj7QAAA==",
+    "hash": "0101101001111110011011101010011001010111010001111110000011011011"
+  }
+]
